@@ -1,0 +1,46 @@
+{
+  "evidence_id": "DV-20261204-001",
+  "decision": "HOLD",
+  "source": {
+    "archive_bytes": 270175727,
+    "sha256": "e94daeb6bae3bfe5b621db2f52f5bde33860b9fa5cc8af1a0bc2a4f809a38234",
+    "files": 382,
+    "source_hashes_verified": 381
+  },
+  "candidate": {
+    "archive_bytes": 96531408,
+    "sha256": "1b5f9d9c912c2089e638995f1c816515b82b9007abcf7011bb8191cdec9ce8a2",
+    "retained_source_files": 259,
+    "excluded_source_files": 123,
+    "excluded": {
+      "validation_stills": 92,
+      "derived_videos": 30,
+      "old_player": 1
+    },
+    "original_video_count": 49,
+    "original_video_bytes": 98328240,
+    "trial_count": 53,
+    "outcomes": {
+      "pass": 34,
+      "failed": 17,
+      "diagnostic": 2
+    }
+  },
+  "verification": {
+    "source_hashes": "PASS",
+    "original_video_sha256": "49/49 PASS",
+    "ffprobe_metadata": "49/49 PASS",
+    "ffmpeg_full_decode": "49/49 PASS",
+    "comparison_html": "generated from full CSV; paths verified",
+    "browser_playback": "BLOCKED: file and localhost navigation restricted",
+    "github_original_video_upload": "NOT RUN: no container binary upload bridge",
+    "github_retrieval": "NOT RUN for original videos",
+    "independent_session": "NOT RUN",
+    "still_image_exact_regeneration": "NOT RUN"
+  },
+  "limits": [
+    "元ZIPは保持する。静止画の再生成が完全に一致するとは未確認。",
+    "前回の小型MP4取得検証と、今回の原録画取得は別。",
+    "削減版ZIPはローカル生成であり、GitHubに登録済みではない。"
+  ]
+}
