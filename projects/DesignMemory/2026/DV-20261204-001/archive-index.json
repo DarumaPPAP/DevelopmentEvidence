@@ -626,14 +626,44 @@
       "drive_sha256": "ae86828765f0ca543f4925b7c9a28490171cb5e8576bf0b1cf654b01012d3e34",
       "bytes": 8014360,
       "status": "verified"
+    },
+    {
+      "id": 15825330518,
+      "name": "zzz-pacing-trial-1",
+      "run_id": 47302085271,
+      "drive_id": "1gZcnftKBosWro5LlCNfVEJWvLVDPRX_t",
+      "drive_url": "https://drive.google.com/file/d/1gZcnftKBosWro5LlCNfVEJWvLVDPRX_t/view?usp=drivesdk",
+      "sha256": "5ceac1508fd65a422fd857755b00f56ac85f31abc52c2733b7794d4fbf6ce435",
+      "drive_sha256": "5ceac1508fd65a422fd857755b00f56ac85f31abc52c2733b7794d4fbf6ce435",
+      "bytes": 14437510,
+      "status": "verified"
+    },
+    {
+      "id": 15823938270,
+      "name": "zzz-pacing-trial-2",
+      "run_id": 47302085271,
+      "drive_id": "1phN0OYhJg93Qade0DPMczq6OeYdq2lrV",
+      "drive_url": "https://drive.google.com/file/d/1phN0OYhJg93Qade0DPMczq6OeYdq2lrV/view?usp=drivesdk",
+      "sha256": "bcb3e1c7e9bd15323f7b0379aa2f67de0dfec2933057516d54f736c373c10c00",
+      "drive_sha256": "bcb3e1c7e9bd15323f7b0379aa2f67de0dfec2933057516d54f736c373c10c00",
+      "bytes": 14142957,
+      "status": "verified"
+    },
+    {
+      "id": 15825511321,
+      "name": "zzz-pacing-trial-3",
+      "run_id": 47302085271,
+      "drive_id": "17Bl4tXTcHMIjVtgmxeLE86U47K0yCwgX",
+      "drive_url": "https://drive.google.com/file/d/17Bl4tXTcHMIjVtgmxeLE86U47K0yCwgX/view?usp=drivesdk",
+      "sha256": "4037cf662a699b0f56e7949c13f3383a6ede18af7bc923ab23a37f5c5d949aa7",
+      "drive_sha256": "4037cf662a699b0f56e7949c13f3383a6ede18af7bc923ab23a37f5c5d949aa7",
+      "bytes": 14058208,
+      "status": "verified"
     }
   ],
   "pending_explicit_artifact_ids": [
     15802614818,
     15801978181,
-    15825330518,
-    15823938270,
-    15825511321,
     15818155176,
     15817492401,
     15816802641
