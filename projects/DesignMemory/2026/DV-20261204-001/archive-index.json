@@ -296,10 +296,64 @@
       "drive_sha256": "b07077d3ba9fbfe05bce77757ae913c828388a9e2db554b960223e1cb9a861ae",
       "bytes": 20195636,
       "status": "verified"
+    },
+    {
+      "id": 15764072581,
+      "name": "deterministic-120",
+      "run_id": 47183974763,
+      "drive_id": "1W89Qy6WjyhEJ_v6dOWX7m5aBibfU54qp",
+      "drive_url": "https://drive.google.com/file/d/1W89Qy6WjyhEJ_v6dOWX7m5aBibfU54qp/view?usp=drivesdk",
+      "sha256": "0ce118965884e4c25101ef2f25ed2f69f2c7beb399b45421763400dcdaf43962",
+      "drive_sha256": "0ce118965884e4c25101ef2f25ed2f69f2c7beb399b45421763400dcdaf43962",
+      "bytes": 2606165,
+      "status": "verified"
+    },
+    {
+      "id": 15763159717,
+      "name": "native-scroll-speed",
+      "run_id": 47184954368,
+      "drive_id": "1V5bYxLry9NFGpA1fMc1s1mM4oWiMRqbj",
+      "drive_url": "https://drive.google.com/file/d/1V5bYxLry9NFGpA1fMc1s1mM4oWiMRqbj/view?usp=drivesdk",
+      "sha256": "d08ab8b0502d64f76b861143db5d301cfcdc555cf1ec495f5d2258d0fde3c8d4",
+      "drive_sha256": "d08ab8b0502d64f76b861143db5d301cfcdc555cf1ec495f5d2258d0fde3c8d4",
+      "bytes": 10820969,
+      "status": "verified"
+    },
+    {
+      "id": 15767100527,
+      "name": "human-reference-30fps-trial-1",
+      "run_id": 47187895028,
+      "drive_id": "1GD4YVDwR_s2MR7rWb4aCUFGlNVw1jNaz",
+      "drive_url": "https://drive.google.com/file/d/1GD4YVDwR_s2MR7rWb4aCUFGlNVw1jNaz/view?usp=drivesdk",
+      "sha256": "9fc4e9b1b2d3b0c82d063ada3ba88927053aec72130797a2541ae6a8f711eb48",
+      "drive_sha256": "9fc4e9b1b2d3b0c82d063ada3ba88927053aec72130797a2541ae6a8f711eb48",
+      "bytes": 7393,
+      "status": "verified"
+    },
+    {
+      "id": 15767225524,
+      "name": "human-reference-30fps-trial-2",
+      "run_id": 47187895028,
+      "drive_id": "11cGYWnbV0WcbkYUkjDRGoiSWG-hHXUGQ",
+      "drive_url": "https://drive.google.com/file/d/11cGYWnbV0WcbkYUkjDRGoiSWG-hHXUGQ/view?usp=drivesdk",
+      "sha256": "b56d708332b3e7936e0b2d288640a918da59bc7aa0017b3e99b40c71fa687d68",
+      "drive_sha256": "b56d708332b3e7936e0b2d288640a918da59bc7aa0017b3e99b40c71fa687d68",
+      "bytes": 7411,
+      "status": "verified"
+    },
+    {
+      "id": 15767275827,
+      "name": "human-reference-30fps-trial-2",
+      "run_id": 47188292605,
+      "drive_id": "1SDcSazi2lbb5iPH0sZJ0V9veVKLHZEGR",
+      "drive_url": "https://drive.google.com/file/d/1SDcSazi2lbb5iPH0sZJ0V9veVKLHZEGR/view?usp=drivesdk",
+      "sha256": "81781494ec5ff9ea4c710418ef57ffc2d291a60955bd4b46a9db754c5c5063dd",
+      "drive_sha256": "81781494ec5ff9ea4c710418ef57ffc2d291a60955bd4b46a9db754c5c5063dd",
+      "bytes": 2198,
+      "status": "verified"
     }
   ],
   "pending_explicit_artifact_ids": [
-    15763159717,
     15765867395,
     15766044581,
     15792610175,
@@ -332,11 +386,7 @@
     15806778455,
     15806677448,
     15806422719,
-    15806338405,
-    15767275827,
-    15767225524,
-    15767100527,
-    15764072581
+    15806338405
   ],
   "limitations": [
     "未回収Artifactあり。PRコメント由来の全Workflow実行物や全ログの棚卸し未完了。DesignMemory削除不可。",
