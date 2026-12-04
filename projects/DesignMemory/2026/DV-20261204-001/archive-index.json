@@ -461,14 +461,66 @@
       "drive_sha256": "a972792fae27fd6f40c44aadf6f4e6c70a5894be26cd073b6c54c9e9a61519a9",
       "bytes": 8357080,
       "status": "verified"
+    },
+    {
+      "id": 15807783476,
+      "name": "backend-trial-3",
+      "run_id": 47262501009,
+      "drive_id": "1uDNrovm7l27IsgyfU8q-yJxsZ2Q5qT8G",
+      "drive_url": "https://drive.google.com/file/d/1uDNrovm7l27IsgyfU8q-yJxsZ2Q5qT8G/view?usp=drivesdk",
+      "sha256": "ef69a3d2f4efd916ca0e95f80c4f2f6ab25b7b844d2f81bc57d53f3871cc92da",
+      "drive_sha256": "ef69a3d2f4efd916ca0e95f80c4f2f6ab25b7b844d2f81bc57d53f3871cc92da",
+      "bytes": 27531824,
+      "status": "verified"
+    },
+    {
+      "id": 15806898135,
+      "name": "backend-trial-2",
+      "run_id": 47262501009,
+      "drive_id": "1UadXM4TCcK_k3aETgvrHnrm4oXc_OBQF",
+      "drive_url": "https://drive.google.com/file/d/1UadXM4TCcK_k3aETgvrHnrm4oXc_OBQF/view?usp=drivesdk",
+      "sha256": "968795476eea5ad5e45ea8d3fa2b5ef8a600db079774100bff3ba6f420353f77",
+      "drive_sha256": "968795476eea5ad5e45ea8d3fa2b5ef8a600db079774100bff3ba6f420353f77",
+      "bytes": 27621066,
+      "status": "verified"
+    },
+    {
+      "id": 15806778455,
+      "name": "backend-cap-preflight",
+      "run_id": 47262501009,
+      "drive_id": "1nRulP2k74UvN7IZOGJgAQvaRXK9bGaV1",
+      "drive_url": "https://drive.google.com/file/d/1nRulP2k74UvN7IZOGJgAQvaRXK9bGaV1/view?usp=drivesdk",
+      "sha256": "1aedfd152842b8dee2607de0a01ae2206a30991ca08bd6e6b625ece691e33e06",
+      "drive_sha256": "1aedfd152842b8dee2607de0a01ae2206a30991ca08bd6e6b625ece691e33e06",
+      "bytes": 2939,
+      "status": "verified"
+    },
+    {
+      "id": 15807562600,
+      "name": "cap-native-result",
+      "run_id": 47263432338,
+      "drive_id": "1w3PsA7xVJX4Iiof5zupEUaGudwaDOr7d",
+      "drive_url": "https://drive.google.com/file/d/1w3PsA7xVJX4Iiof5zupEUaGudwaDOr7d/view?usp=drivesdk",
+      "sha256": "5fd9f39113d6bd87d7f91d8c2992689d7b09a8aba98015d91d138d74a70d90c6",
+      "drive_sha256": "5fd9f39113d6bd87d7f91d8c2992689d7b09a8aba98015d91d138d74a70d90c6",
+      "bytes": 3350177,
+      "status": "verified"
+    },
+    {
+      "id": 15809931682,
+      "name": "zzz-environment-trial-3",
+      "run_id": 47267881441,
+      "drive_id": "1Zl7aYBGvwEKMOcgjdJ2zam29axMGrX8r",
+      "drive_url": "https://drive.google.com/file/d/1Zl7aYBGvwEKMOcgjdJ2zam29axMGrX8r/view?usp=drivesdk",
+      "sha256": "2a624c14368882093c9e507440be7db0c1e2e3e8160b3aebff82f4e034289563",
+      "drive_sha256": "2a624c14368882093c9e507440be7db0c1e2e3e8160b3aebff82f4e034289563",
+      "bytes": 22780852,
+      "status": "verified"
     }
   ],
   "pending_explicit_artifact_ids": [
     15802614818,
     15801978181,
-    15806898135,
-    15807783476,
-    15807562600,
     15819006346,
     15819507136,
     15819681980,
@@ -483,10 +535,8 @@
     15818155176,
     15817492401,
     15816802641,
-    15809931682,
     15808818804,
-    15808809751,
-    15806778455
+    15808809751
   ],
   "limitations": [
     "未回収Artifactあり。PRコメント由来の全Workflow実行物や全ログの棚卸し未完了。DesignMemory削除不可。",
