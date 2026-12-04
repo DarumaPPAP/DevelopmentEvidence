@@ -1,0 +1,11 @@
+{
+  "kind": "retrieval_probe",
+  "source": "videos/fixture/l3/trial-01.mp4",
+  "source_sha256": "0e4f846cde0a4b207f4ba6e161d2d99f5300890f58b59a9145f37a380e0e3494",
+  "source_size": 370226,
+  "probe_sha256": "f5347ab13053db52c9ae25dcc00f9a3064e714a5800b6144a4ab8bfc8378d633",
+  "probe_size": 1944,
+  "description": "元録画から生成した低解像度の取得検証用クリップ。元動画ではなく、画質・性能の評価には使用不可。",
+  "encoding": "video/mp4",
+  "path": "probe.mp4"
+}
