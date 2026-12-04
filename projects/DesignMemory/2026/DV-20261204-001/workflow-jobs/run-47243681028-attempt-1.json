@@ -1,0 +1,121 @@
+{
+  "total_count": 1,
+  "jobs": [
+    {
+      "id": 144740927392,
+      "run_id": 47243681028,
+      "workflow_name": "Dynamic Skill analysis validation",
+      "head_branch": "test/dynamic-skill-e2e",
+      "run_url": "https://api.github.com/repos/DarumaPPAP/DesignMemory/actions/runs/47243681028",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWCUhcc8AAAAhsztHoA",
+      "head_sha": "0bbcdb4d2b1316546c8af3ccc3273b3ae41d57ed7929eea7547524cc918b345d",
+      "url": "https://api.github.com/repos/DarumaPPAP/DesignMemory/actions/jobs/144740927392",
+      "html_url": "https://github.com/DarumaPPAP/DesignMemory/actions/runs/47243681028/job/144740927392",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "created_at": "2026-12-04T01:28:01Z",
+      "started_at": "2026-12-04T01:28:07Z",
+      "completed_at": "2026-12-04T01:36:26Z",
+      "name": "validate-motion",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-04T01:28:08Z",
+          "completed_at": "2026-12-04T01:28:10Z"
+        },
+        {
+          "name": "Run actions/checkout@v6.0.3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-04T01:28:10Z",
+          "completed_at": "2026-12-04T01:28:16Z"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-04T01:28:16Z",
+          "completed_at": "2026-12-04T01:28:16Z"
+        },
+        {
+          "name": "Run python -m pip install -r tools/requirements.txt",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-04T01:28:16Z",
+          "completed_at": "2026-12-04T01:28:19Z"
+        },
+        {
+          "name": "Run command -v ffmpeg && command -v ffprobe || (sudo apt-get update && sudo apt-get install -y ffmpeg)",
+          "status": "completed",
+          "conclusion": "cancelled",
+          "number": 5,
+          "started_at": "2026-12-04T01:28:19Z",
+          "completed_at": "2026-12-04T01:36:22Z"
+        },
+        {
+          "name": "Run actions/download-artifact@v4",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 6,
+          "started_at": "2026-12-04T01:36:22Z",
+          "completed_at": "2026-12-04T01:36:22Z"
+        },
+        {
+          "name": "Run python tools/dynamic-skill-verify.py",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-12-04T01:36:22Z",
+          "completed_at": "2026-12-04T01:36:22Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-04T01:36:22Z",
+          "completed_at": "2026-12-04T01:36:22Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 15,
+          "started_at": "2026-12-04T01:36:22Z",
+          "completed_at": "2026-12-04T01:36:22Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v6.0.3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-04T01:36:22Z",
+          "completed_at": "2026-12-04T01:36:22Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-04T01:36:22Z",
+          "completed_at": "2026-12-04T01:36:22Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/DarumaPPAP/DesignMemory/check-runs/144740927392",
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "runner_id": 1000009218,
+      "runner_name": "GitHub Actions 1000009218",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    }
+  ]
+}
