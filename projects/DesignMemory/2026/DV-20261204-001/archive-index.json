@@ -571,6 +571,61 @@
       "drive_sha256": "8d8bd99c8be26509df212d20dcba17e1e0ca329c7cdcd2b9a1a1f865f1a0fe59",
       "bytes": 25175397,
       "status": "verified"
+    },
+    {
+      "id": 15823400447,
+      "name": "voxl-build",
+      "run_id": 47297116585,
+      "drive_id": "1qnwIm_39HUUWeUDH-syJ4MYsQP2iAcll",
+      "drive_url": "https://drive.google.com/file/d/1qnwIm_39HUUWeUDH-syJ4MYsQP2iAcll/view?usp=drivesdk",
+      "sha256": "f04e406da8c2c6d521089f122f2a9a30652fdeec33814477d7f34a8af253d871",
+      "drive_sha256": "f04e406da8c2c6d521089f122f2a9a30652fdeec33814477d7f34a8af253d871",
+      "bytes": 10689869,
+      "status": "verified"
+    },
+    {
+      "id": 15822718606,
+      "name": "zzz-voxl-trial-1",
+      "run_id": 47297116585,
+      "drive_id": "1UGnrV-BqS4-kdyGGLZp3c50FUxSLVB8A",
+      "drive_url": "https://drive.google.com/file/d/1UGnrV-BqS4-kdyGGLZp3c50FUxSLVB8A/view?usp=drivesdk",
+      "sha256": "118621503c2f31212cce8e11f17f92af76f2b40587bd6d629bc543de1e88963c",
+      "drive_sha256": "118621503c2f31212cce8e11f17f92af76f2b40587bd6d629bc543de1e88963c",
+      "bytes": 14462106,
+      "status": "verified"
+    },
+    {
+      "id": 15823142967,
+      "name": "zzz-voxl-trial-3",
+      "run_id": 47297116585,
+      "drive_id": "1xphO7IE6zIahwKVggQaMjdyAbzybhj2i",
+      "drive_url": "https://drive.google.com/file/d/1xphO7IE6zIahwKVggQaMjdyAbzybhj2i/view?usp=drivesdk",
+      "sha256": "d6486d8e8584b06da37b415d14214f28244b8430d5d6978cc3be3919298b3572",
+      "drive_sha256": "d6486d8e8584b06da37b415d14214f28244b8430d5d6978cc3be3919298b3572",
+      "bytes": 18776352,
+      "status": "verified"
+    },
+    {
+      "id": 15822088971,
+      "name": "zzz-voxl-trial-2",
+      "run_id": 47297116585,
+      "drive_id": "1qR44Rx9tN3P5OnO_oMaZIBmJBJ4Cyro3",
+      "drive_url": "https://drive.google.com/file/d/1qR44Rx9tN3P5OnO_oMaZIBmJBJ4Cyro3/view?usp=drivesdk",
+      "sha256": "37a4c57b94bd0e255bbf9bb7ec643eb9e1fd7c1312e6c7f119063a33c91396bf",
+      "drive_sha256": "37a4c57b94bd0e255bbf9bb7ec643eb9e1fd7c1312e6c7f119063a33c91396bf",
+      "bytes": 18771764,
+      "status": "verified"
+    },
+    {
+      "id": 15825401526,
+      "name": "zzz-pacing-trial-4",
+      "run_id": 47302085271,
+      "drive_id": "1KEQqcG31_3FRs50kV-dCmz3Up03y9ykz",
+      "drive_url": "https://drive.google.com/file/d/1KEQqcG31_3FRs50kV-dCmz3Up03y9ykz/view?usp=drivesdk",
+      "sha256": "ae86828765f0ca543f4925b7c9a28490171cb5e8576bf0b1cf654b01012d3e34",
+      "drive_sha256": "ae86828765f0ca543f4925b7c9a28490171cb5e8576bf0b1cf654b01012d3e34",
+      "bytes": 8014360,
+      "status": "verified"
     }
   ],
   "pending_explicit_artifact_ids": [
@@ -579,11 +634,6 @@
     15825330518,
     15823938270,
     15825511321,
-    15825401526,
-    15823400447,
-    15823142967,
-    15822718606,
-    15822088971,
     15818155176,
     15817492401,
     15816802641
