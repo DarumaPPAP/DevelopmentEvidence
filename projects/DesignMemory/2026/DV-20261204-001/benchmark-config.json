@@ -1,0 +1,52 @@
+{
+  "url": "https://zenless.hoyoverse.com/ja-jp/main",
+  "width": 1920,
+  "height": 946,
+  "input": {
+    "x": 960,
+    "y": 473,
+    "distance": 1106,
+    "speed": 4320,
+    "downMs": 800,
+    "upMs": 4000,
+    "source": "mouse",
+    "preventFling": true
+  },
+  "durationMs": 7000,
+  "repetitions": 3,
+  "limits": {
+    "videoBytes": 20971520,
+    "comparableFinalPx": 20,
+    "pts30Ms": 40,
+    "pts60Ms": 20
+  },
+  "orders": [
+    [
+      "b0",
+      "l1",
+      "l3",
+      "l5-30",
+      "l2",
+      "l5-60",
+      "l4"
+    ],
+    [
+      "l5-60",
+      "l2",
+      "l4",
+      "l5-30",
+      "l3",
+      "l1",
+      "b0"
+    ],
+    [
+      "l3",
+      "l5-30",
+      "b0",
+      "l4",
+      "l1",
+      "l5-60",
+      "l2"
+    ]
+  ]
+}

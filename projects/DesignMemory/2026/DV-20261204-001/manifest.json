@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "DV-20261204-001",
+  "project": "DesignMemory",
+  "title": "ローカル録画方式比較（ZZZ・Fixture・過去Actions）",
+  "source_date": "2026-12-04",
+  "ingest_date": "2026-12-05",
+  "ingest_mode": "retrospective",
+  "skill_used_for_original": false,
+  "tags": [
+    "capture",
+    "recording",
+    "benchmark",
+    "Playwright",
+    "OBS",
+    "AMF",
+    "Chrome Native",
+    "ZZZ",
+    "frame pacing"
+  ],
+  "source_repository": "https://github.com/DarumaPPAP/DesignMemory",
+  "source_prs": [
+    58,
+    60,
+    61
+  ],
+  "original_archive": {
+    "filename": "designmemory-local-recording-benchmark-20261204-1911.zip",
+    "size_bytes": 270175727,
+    "sha256": "e94daeb6bae3bfe5b621db2f52f5bde33860b9fa5cc8af1a0bc2a4f809a38234",
+    "library_file_id": "file_0000000091808209b2f27e2e4ff63d93",
+    "library_path": "/designmemory-local-recording-benchmark-20261204-1911.zip",
+    "member_prefix": "designmemory-local-recording-benchmark/",
+    "member_hash_count": 381,
+    "storage_status": "existing_library_file; external GitHub/LFS durability not established"
+  },
+  "original_result": {
+    "originalCount": 49,
+    "mp4Count": 67,
+    "outcomes": {
+      "pass": 34,
+      "failed": 17,
+      "diagnostic": 2
+    },
+    "tentativeRecommendation": "l3",
+    "humanViewing": "pending"
+  },
+  "decision": "HOLD",
+  "reason": "元レポートはL3暫定推奨。G11人間連続視聴・手動対照L6未実施。正式採用未確認。",
+  "metrics": {
+    "path": "metrics-selected.csv",
+    "kind": "selected_columns",
+    "source": "metrics.csv",
+    "original_csv_sha256": "969da0b539039a3a94f909e6ecdd8b327781ce17904b055501f43a151d56d0ab",
+    "columns": [
+      "id",
+      "suite",
+      "method",
+      "trial",
+      "bench_status",
+      "effective_fps",
+      "pts_max_ms",
+      "raf_p95_ms",
+      "original",
+      "sha256"
+    ],
+    "row_count": 53
+  },
+  "limits": [
+    "後付け登録。事前の評価契約を再作成しない。",
+    "異なる実行環境の差をGPU単独の効果と断定しない。",
+    "実サイトの一意描画回数は未測定。",
+    "元ZIPと全381メンバーのハッシュは前回検証済み。今回は選択列を転記しており、元CSV全列・全メンバー一覧・動画はGitHub未登録。",
+    "動画の再デコード・再測定・視聴は未実施。"
+  ]
+}
