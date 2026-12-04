@@ -1,0 +1,26 @@
+[
+  {
+    "pr": 40,
+    "id": 15722460619,
+    "status": "failed",
+    "error": "INVALID_ARGUMENT: Error code: INVALID_ARGUMENT; Error: ValueError: file_uri must be a connector file reference object returned by a fetch/upload action."
+  },
+  {
+    "pr": 40,
+    "id": 15721858663,
+    "status": "failed",
+    "error": "INVALID_ARGUMENT: Error code: INVALID_ARGUMENT; Error: ValueError: file_uri must be a connector file reference object returned by a fetch/upload action."
+  },
+  {
+    "pr": 41,
+    "id": 15730238663,
+    "status": "failed",
+    "error": "INVALID_ARGUMENT: Error code: INVALID_ARGUMENT; Error: ValueError: file_uri must be a connector file reference object returned by a fetch/upload action."
+  },
+  {
+    "pr": 43,
+    "id": 15732972904,
+    "status": "failed",
+    "error": "INVALID_ARGUMENT: Error code: INVALID_ARGUMENT; Error: ValueError: file_uri must be a connector file reference object returned by a fetch/upload action."
+  }
+]
