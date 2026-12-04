@@ -32,7 +32,8 @@
     "library_path": "/designmemory-local-recording-benchmark-20261204-1911.zip",
     "member_prefix": "designmemory-local-recording-benchmark/",
     "member_hash_count": 381,
-    "storage_status": "existing_library_file; external GitHub/LFS durability not established"
+    "storage_status": "private_drive_verified_restore",
+    "archive_index": "archive-index.json"
   },
   "original_result": {
     "originalCount": 49,
@@ -70,7 +71,8 @@
     "後付け登録。事前の評価契約を再作成しない。",
     "異なる実行環境の差をGPU単独の効果と断定しない。",
     "実サイトの一意描画回数は未測定。",
-    "元ZIPと全381メンバーのハッシュは前回検証済み。今回は選択列を転記しており、元CSV全列・全メンバー一覧・動画はGitHub未登録。",
+    "元ZIPは非公開Driveから再取得・復元済み。元CSV全列、全ファイル、動画は復元ZIP内に保持。GitHubには選択列を保存。",
     "動画の再デコード・再測定・視聴は未実施。"
-  ]
+  ],
+  "archive_index": "archive-index.json"
 }

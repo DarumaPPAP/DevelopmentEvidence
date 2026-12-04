@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "evidence_id": "DV-20261204-001",
-  "state": "artifacts_verified_source_retention_required",
+  "state": "verified_artifacts_and_logs_cleanup_pending_review",
   "storage": "GitHubの索引・PR記録 + 非公開Google Driveのバイナリ",
   "drive_folder": "https://drive.google.com/drive/folders/1J4dV7bwvVREFSh5azPx2IRcOZnfz-QoV",
   "slides": "https://docs.google.com/presentation/d/14kaAcjbnCxYWe-B2qo1Ctz5WDL3XdNkGisJbnmzveJ8/edit",
@@ -798,9 +798,11 @@
   ],
   "pending_explicit_artifact_ids": [],
   "limitations": [
-    "現存の対象Artifactは照合済み。Jobログ・PR全コメント・差分・復元検証の完了までは削除不可。",
-    "Google Slidesの動画オブジェクトは確認済み。実際のブラウザ連続再生は未検証。",
-    "バイナリは非公開Driveに依存し、GitHubだけでは復元できない。"
+    "過去に消失済みのArtifact・実行は復元対象外。PR差分はGitHub APIが返した内容を保存。全ソースリポジトリのGit履歴の複製ではない。",
+    "バイナリは非公開Google Driveに依存しGitHub単独では復元できない。",
+    "全56件のDriveからの独立再ダウンロードは未実施（15件実施）。",
+    "Google Slides上の動画オブジェクトは確認済み。再生はユーザー環境で確認。",
+    "DesignMemoryの実験ブランチ・PRは移管PRのレビュー完了まで削除しない。"
   ],
   "artifact_inventory_scope": {
     "source": "全2ページ・PR head branchによる照合",
@@ -811,6 +813,48 @@
     "artifact_count": 56,
     "missing": [],
     "extra_verified_ids": [],
-    "not_complete_reason": "過去に削除済みの実行は確認不可。全Jobログとソース差分の保全は別途。"
+    "not_complete_reason": "既に削除された実行・ArtifactはAPIから確認不能。現存する対象27 PR・71実行の照合は完了。"
+  },
+  "verification": {
+    "artifact_count": 56,
+    "artifact_bytes": 911610747,
+    "source_pr_count": 27,
+    "workflow_runs": 71,
+    "job_inventory_files": 72,
+    "job_logs_archived": 106,
+    "skipped_jobs": 4,
+    "log_batch_files": 14,
+    "all_artifact_zip_crc": "PASS（56件の取得済みZIP）",
+    "provider_sha256": "PASS（全56件、分割ファイルは全パート）",
+    "readback_restore": {
+      "local_archive": {
+        "bytes": 270175727,
+        "sha256": "e94daeb6bae3bfe5b621db2f52f5bde33860b9fa5cc8af1a0bc2a4f809a38234",
+        "zip_entries": 382,
+        "mp4": 67,
+        "status": "PASS"
+      },
+      "split_artifact_ids": [
+        15802614818,
+        15801978181,
+        15818155176,
+        15817492401,
+        15816802641
+      ],
+      "early_unsplit_artifact_ids": [
+        15722281088,
+        15722460619,
+        15721858663,
+        15730238663,
+        15732972904,
+        15733238224,
+        15732793148,
+        15739617432,
+        15740196442,
+        15796890402
+      ],
+      "result": "15 ArtifactとローカルZIPをDriveから再取得しSHA-256・CRCを確認。残41件は取得時原本のCRCとDrive SHA-256照合。"
+    },
+    "pr40_missing_patch_files": "7 PNG・WebM・分析Indexの9ファイルをArtifact 15721858663から読み出し、元PRのGit SHA-256 blob IDと一致。"
   }
 }
