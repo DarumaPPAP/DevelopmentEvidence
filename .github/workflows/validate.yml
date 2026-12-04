@@ -1,0 +1,11 @@
+name: Validate Evidence
+on: [pull_request, push]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/reuse.py validate
+      - run: python3 tools/reuse.py report DV-20261204-001
