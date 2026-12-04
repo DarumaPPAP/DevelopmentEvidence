@@ -1,0 +1,14 @@
+{
+  "id": 47254475851,
+  "jobs": [
+    {
+      "id": 144778180152,
+      "name": "compare",
+      "status": "completed",
+      "conclusion": "skipped",
+      "run_id": 47254475851,
+      "logs_url": null,
+      "steps": null
+    }
+  ]
+}
