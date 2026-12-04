@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "evidence_id": "DV-20261204-001",
-  "state": "partial_archive_do_not_delete_source",
+  "state": "artifacts_verified_source_retention_required",
   "storage": "GitHubの索引・PR記録 + 非公開Google Driveのバイナリ",
   "drive_folder": "https://drive.google.com/drive/folders/1J4dV7bwvVREFSh5azPx2IRcOZnfz-QoV",
   "slides": "https://docs.google.com/presentation/d/14kaAcjbnCxYWe-B2qo1Ctz5WDL3XdNkGisJbnmzveJ8/edit",
@@ -798,13 +798,19 @@
   ],
   "pending_explicit_artifact_ids": [],
   "limitations": [
-    "未回収Artifactあり。PRコメント由来の全Workflow実行物や全ログの棚卸し未完了。DesignMemory削除不可。",
-    "Google Slides上の動画オブジェクトは確認済み。実際のブラウザ連続再生は未検証。",
-    "Driveのアクセス権は維持し公開共有しない。GitHubだけでバイナリは復元できない。"
+    "現存の対象Artifactは照合済み。Jobログ・PR全コメント・差分・復元検証の完了までは削除不可。",
+    "Google Slidesの動画オブジェクトは確認済み。実際のブラウザ連続再生は未検証。",
+    "バイナリは非公開Driveに依存し、GitHubだけでは復元できない。"
   ],
   "artifact_inventory_scope": {
-    "source": "repository artifact listing, page 1; name filter for recording-related artifacts",
-    "count": 56,
-    "not_complete_reason": "page 2 and source PR/run/log inventory not yet reconciled"
+    "source": "全2ページ・PR head branchによる照合",
+    "repository_run_count": 159,
+    "repository_artifact_count": 109,
+    "pr_count": 27,
+    "run_count": 71,
+    "artifact_count": 56,
+    "missing": [],
+    "extra_verified_ids": [],
+    "not_complete_reason": "過去に削除済みの実行は確認不可。全Jobログとソース差分の保全は別途。"
   }
 }
