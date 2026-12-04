@@ -208,17 +208,97 @@
       "drive_sha256": "2a2b9d541f8a4bbf014513d939cd1c395065832bde858f7a0f23758561a6fae1",
       "bytes": "12147069",
       "status": "verified"
+    },
+    {
+      "id": 15763911681,
+      "name": "deterministic-120",
+      "run_id": 47181958033,
+      "drive_id": "17JY8Q54h8dIcXuuFSiJM5BsFRKGGuj4y",
+      "drive_url": "https://drive.google.com/file/d/17JY8Q54h8dIcXuuFSiJM5BsFRKGGuj4y/view?usp=drivesdk",
+      "sha256": "a7a391be4c37bcd2c21573ac3c82d42a1a29caeffa62d98e4b8bf4a84f76ec2f",
+      "drive_sha256": "a7a391be4c37bcd2c21573ac3c82d42a1a29caeffa62d98e4b8bf4a84f76ec2f",
+      "bytes": 13488,
+      "status": "verified"
+    },
+    {
+      "id": 15763687151,
+      "name": "deterministic-60",
+      "run_id": 47181958033,
+      "drive_id": "1B7sxhDal6_CuUw1ifk87qR58rSFiHypg",
+      "drive_url": "https://drive.google.com/file/d/1B7sxhDal6_CuUw1ifk87qR58rSFiHypg/view?usp=drivesdk",
+      "sha256": "12495395b48359f9f4804a53d98b7cc7c1923c024a9099235029cc378874d54f",
+      "drive_sha256": "12495395b48359f9f4804a53d98b7cc7c1923c024a9099235029cc378874d54f",
+      "bytes": 8619,
+      "status": "verified"
+    },
+    {
+      "id": 15763510490,
+      "name": "deterministic-120",
+      "run_id": 47181358924,
+      "drive_id": "1R6RWCANCChbiJmPkXGoCzvfh-tytV-CR",
+      "drive_url": "https://drive.google.com/file/d/1R6RWCANCChbiJmPkXGoCzvfh-tytV-CR/view?usp=drivesdk",
+      "sha256": "66da43a3896d78ff21b319ecc2497dd6a41a4178de52cb0fed42255fc1c601f4",
+      "drive_sha256": "66da43a3896d78ff21b319ecc2497dd6a41a4178de52cb0fed42255fc1c601f4",
+      "bytes": 14165,
+      "status": "verified"
+    },
+    {
+      "id": 15762467364,
+      "name": "native-cdp-trial-3",
+      "run_id": 47179019313,
+      "drive_id": "1ZIyy5P6i8fhLLEL-JJXPzkhudEIAkUPP",
+      "drive_url": "https://drive.google.com/file/d/1ZIyy5P6i8fhLLEL-JJXPzkhudEIAkUPP/view?usp=drivesdk",
+      "sha256": "4b443f6484bd7e97cba38e930b8b94f1fec4eebe986127df9e3996ca500f0a4f",
+      "drive_sha256": "4b443f6484bd7e97cba38e930b8b94f1fec4eebe986127df9e3996ca500f0a4f",
+      "bytes": 13665387,
+      "status": "verified"
+    },
+    {
+      "id": 15762158035,
+      "name": "native-cdp-trial-2",
+      "run_id": 47179019313,
+      "drive_id": "1gn8RF_pGDtE2nrznI12228iSX_tAz3Jc",
+      "drive_url": "https://drive.google.com/file/d/1gn8RF_pGDtE2nrznI12228iSX_tAz3Jc/view?usp=drivesdk",
+      "sha256": "62daa9c83dd662d0d0b026e3a2f0992902e5b0b631d4b5041859d9437caf85fd",
+      "drive_sha256": "62daa9c83dd662d0d0b026e3a2f0992902e5b0b631d4b5041859d9437caf85fd",
+      "bytes": 14306549,
+      "status": "verified"
+    },
+    {
+      "id": 15749300624,
+      "name": "section02-trial-2",
+      "run_id": 47150363266,
+      "drive_id": "13512ucAKLBz5Nr85TdFMCCRMNBnTo189",
+      "drive_url": "https://drive.google.com/file/d/13512ucAKLBz5Nr85TdFMCCRMNBnTo189/view?usp=drivesdk",
+      "sha256": "e6ce5278b141b4b4744c758ef1ad53a5312b936872178956e9eda80623a3660d",
+      "drive_sha256": "e6ce5278b141b4b4744c758ef1ad53a5312b936872178956e9eda80623a3660d",
+      "bytes": 18824400,
+      "status": "verified"
+    },
+    {
+      "id": 15749250265,
+      "name": "section02-trial-3",
+      "run_id": 47150363266,
+      "drive_id": "1fiN3ZrfDj1l9gtILjpFWTZr3Yg670___",
+      "drive_url": "https://drive.google.com/file/d/1fiN3ZrfDj1l9gtILjpFWTZr3Yg670___/view?usp=drivesdk",
+      "sha256": "b3fd2c054140b6a7150d394c0a85b77e67276bbd15bc3a168ec436209af13091",
+      "drive_sha256": "b3fd2c054140b6a7150d394c0a85b77e67276bbd15bc3a168ec436209af13091",
+      "bytes": 19502299,
+      "status": "verified"
+    },
+    {
+      "id": 15748168775,
+      "name": "section02-trial-1",
+      "run_id": 47150363266,
+      "drive_id": "1kcGqDfLb6sDsGtcIe0F5ChAYrtif3tlS",
+      "drive_url": "https://drive.google.com/file/d/1kcGqDfLb6sDsGtcIe0F5ChAYrtif3tlS/view?usp=drivesdk",
+      "sha256": "b07077d3ba9fbfe05bce77757ae913c828388a9e2db554b960223e1cb9a861ae",
+      "drive_sha256": "b07077d3ba9fbfe05bce77757ae913c828388a9e2db554b960223e1cb9a861ae",
+      "bytes": 20195636,
+      "status": "verified"
     }
   ],
   "pending_explicit_artifact_ids": [
-    15748168775,
-    15749300624,
-    15749250265,
-    15762158035,
-    15762467364,
-    15763687151,
-    15763911681,
-    15763510490,
     15763159717,
     15765867395,
     15766044581,
@@ -238,11 +318,34 @@
     15825330518,
     15823938270,
     15825511321,
-    15825401526
+    15825401526,
+    15823400447,
+    15823142967,
+    15822718606,
+    15822088971,
+    15818155176,
+    15817492401,
+    15816802641,
+    15809931682,
+    15808818804,
+    15808809751,
+    15806778455,
+    15806677448,
+    15806422719,
+    15806338405,
+    15767275827,
+    15767225524,
+    15767100527,
+    15764072581
   ],
   "limitations": [
     "未回収Artifactあり。PRコメント由来の全Workflow実行物や全ログの棚卸し未完了。DesignMemory削除不可。",
     "Google Slides上の動画オブジェクトは確認済み。実際のブラウザ連続再生は未検証。",
     "Driveのアクセス権は維持し公開共有しない。GitHubだけでバイナリは復元できない。"
-  ]
+  ],
+  "artifact_inventory_scope": {
+    "source": "repository artifact listing, page 1; name filter for recording-related artifacts",
+    "count": 56,
+    "not_complete_reason": "page 2 and source PR/run/log inventory not yet reconciled"
+  }
 }
