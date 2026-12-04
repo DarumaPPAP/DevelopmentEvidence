@@ -1,0 +1,68 @@
+{
+  "source_repository": "DarumaPPAP/DesignMemory",
+  "pull_requests": [
+    {
+      "pr": 18,
+      "title": "短尺録画を用いた動的デザイン分析 v4",
+      "url": "https://github.com/DarumaPPAP/DesignMemory/pull/18",
+      "body": "## 整理結果 — 2026-12-03\n\n[統合PR #21](https://github.com/DarumaPPAP/DesignMemory/pull/21) に集約したためClose（個別Mergeなし）。比較APIで当PRの最終HEADが統合HEADの祖先であること（behind=0、merge_base一致）を確認済み。統合後の現行ツリーはユーザー承認済みPC/Mobile分離・登録ライブラリ初期化を反映し、旧登録データを復活させない。Git履歴・ブランチは保持する。\n\n当PR最終HEAD: `768db3cea81d6d88939d73acffeb71c71b70c26fa4f0d7fb37e3c43c0d21580f`\n統合HEAD: `1c1298ddae77d3add1ddccfbd84ec0e593d16287e7fbdfde85bd8024baf3f9a7`\n\n---\n\n## 目的\nLayout / UI / Effect / Visual Designの4分類を維持し、登録済みWebページの短尺録画に基づくMotion・操作・状態・Effect・SFXの分析を可能にする。\n\n## 実装\n- ローカルMP4/WebMのprobe、実フレーム番号とPTS由来時刻、サンプルPNG抽出。\n- v4 recorded-sequence Runを分析Indexへ追記。元動画と派生PNGを既存assets/に保持し、再分析時に元動画を再利用。\n- 操作ログ、時系列観測、試聴確認、解釈、応用方法、制約をジャンル別に生成。タイトルIndexの別録画Run・read_analysis.py・Distillとの連携。\n- Hash・時刻・再decodeしたRGBピクセル・登録状態不変・再適用・改変検出を回帰テスト。\n- 静的v1/v2/v3・既存PNG・既存Run・本人評価・登録Metadataを維持。\n\n## 依存と限界\nPR #17に依存。初期実装は録画済み素材の取り込みであり、自動ブラウザ録画、音声収録、音声認識、操作ログ同期、Easing推定は未実装。SFXは実際の試聴が必須。20 MiB/30秒/1920×1080相当/1800フレーム/2〜12サンプルは暫定予算。実サイト録画による意味的分析検証は別途必要。\n\n## 検証\n最終HEAD `768db3cea81d6d88939d73acffeb71c71b70c26fa4f0d7fb37e3c43c0d21580f` の [CI](https://github.com/DarumaPPAP/DesignMemory/actions/runs/46834449564) 成功。登録Validator 44件、分析Validator 6資料・44 Run、単体テスト48/48 PASS（動的テスト5件を含む）。FFmpeg/ffprobe 8.0.1-3ubuntu2。MP4（音声あり/なし）・WebMの実デコード、フレームPTS・ピクセル照合、静的Runとの共存、再適用、元動画再利用、選択取得、改変・不正時刻・未承認・音声欠落・別originの終了URL拒否を確認。音声の試聴記録は区間を必須とし、連続再生未確認時の表示を追加した。差分21ファイル、library/差分0。合成録画による回帰テストであり実サイトの操作・録画・試聴や技法の意味的品質、動的Distillの実運用は未検証。Mergeしない。",
+      "head": "feature/dynamic-design-analysis"
+    },
+    {
+      "pr": 19,
+      "title": "実サイト動的録画・操作時刻取得の隔離検証",
+      "url": "https://github.com/DarumaPPAP/DesignMemory/pull/19",
+      "body": "## 整理結果 — 2026-12-03\n\nClose（未Merge）。実験Workflow [46840780224](https://github.com/DarumaPPAP/DesignMemory/actions/runs/46840780224) は `python -m playwright install --with-deps chromium` にて `Playwright does not support chromium on ubuntu26.04-x64` で失敗。録画処理は実行されず、Artifactなし。通常CI [46840780409](https://github.com/DarumaPPAP/DesignMemory/actions/runs/46840780409) は成功。実サイトの取得結果は未検証。実験コード・ブランチ・履歴は保持し、[統合PR #21](https://github.com/DarumaPPAP/DesignMemory/pull/21) には含めない。再検証は統合後の基点から互換性を確認した環境で行う。\n\n---\n\n## 目的\nPR #18を基点にGitHub-hosted runnerから学マス公式サイトを正規UIで操作し、CDPフレームとDOMクリックの時刻を記録する実験。Idol切替、Road to A+開閉、Mobileメニュー遷移を試す。\n\n## 安全・制約\nPrivate repository内の一時Artifact（保持1日）のみ。登録資料、元画像、本人評価、既存Skill、v4正本は変更しない。Cookie同意・DOM改変・強制クリックなし。セレクタ不一致や操作失敗はBLOCKED。録画は目視承認前のため登録しない。音声収録、厳密な同期、意味的分析、Distill、API Token実測は未実装・未検証。録画の再配布許諾は未確認のため外部公開しない。\n\n## 判定\n既存Validator/CIと別の実験Workflowの結果を区別する。結果が得られるまでDraft、Merge禁止。",
+      "head": "test/dynamic-live-capture"
+    },
+    {
+      "pr": 37,
+      "title": "検証専用 — Zenless PC Home 動的録画",
+      "url": "https://github.com/DarumaPPAP/DesignMemory/pull/37",
+      "body": "検証専用PR。初回録画にブラウザUI混入を発見したため除外。再録画Workflow 47110637889 success、実Viewport1440×900、10秒250フレーム。正式なCookie契約修正は#38、分析データは#40。検証用スクリプト/WorkflowはMergeしない。",
+      "head": "test/zenless-home-motion-capture"
+    },
+    {
+      "pr": 38,
+      "title": "動的分析 — 通常画面のCookie確認契約を静的登録と統一",
+      "url": "https://github.com/DarumaPPAP/DesignMemory/pull/38",
+      "body": "実ページ録画検証 #37 / [Workflow 47109934567](https://github.com/DarumaPPAP/DesignMemory/actions/runs/47109934567) で通常UIのCookie同意 accepted が実際に発生。静的登録では承認済みの値だが動的v4のみ拒否する不整合を確認した。accepted をCookie確認値として追加し、normal・overlay・Hash・URL・音声等の既存Gateは維持。未承認/unknownは引き続き拒否。テスト、規約、Skillを揃える。画像/トークン予算、保存構造、既存Runは変更しない。録画の実データ分析は別PR。Mergeしない。",
+      "head": "fix/dynamic-cookie-review-contract"
+    },
+    {
+      "pr": 39,
+      "title": "検証専用 — 実録画の動的分析CLI・品質Gate",
+      "url": "https://github.com/DarumaPPAP/DesignMemory/pull/39",
+      "body": "検証専用PR。Workflow 47111532944 / Validate DesignMemory 47111532766 success。実録画のv4 CLI適用、両Validator、再適用、負例、再利用、改変検出、検索検証を通過。正式成果は#40（#38依存）へ分離済み。本PRはMergeしない。",
+      "head": "test/zenless-home-motion-analysis"
+    },
+    {
+      "pr": 40,
+      "title": "ゼンレスゾーンゼロ PC Home — 実録画による動的分析 Run 3",
+      "url": "https://github.com/DarumaPPAP/DesignMemory/pull/40",
+      "body": "## 採用判断（2026-12-03 JST）\nユーザー判断により一括ホイール入力の録画品質は不採用。正式Runとしてmainへ統合しない。CLI/E2Eの成功は過去の検証証跡として維持するが、動的取得の品質合格を意味しない。後続の適切な録画で再分析する。\n\n---\n\n## 実運用・品質検証\n#38 に依存。実サイトの正常画面をChromium 159.0.8154.6 / Xvfb / FFmpeg x11grabで取得。初回録画はブラウザUI混入を理由に除外、再録画は実Viewport原点(0,87)・1440×900のみを取得。実スクロール0→720→0。録画10秒、250フレーム、1,405,060 B、SHA-256 d3b016272b87d32b121eb9cb0b038e68ce6c66c7a9d5916c707287584b4cfaeb、音声なし。FFmpeg/ffprobe 6.1.1-3ubuntu5。\n\n- Run `aea95b36-6459-4447-a70a-d3d5ca913287`：v4/recipe 1、UI 2要素（章ナビ・ヘッダーロゴ）、Effect 1要素（人物・背景面・見出し・名前の段階的出現）。選択7フレーム。実素材の16サンプルを目視し、選択フレームの再decode画素一致を確認。\n- playback_reviewed=false（連続再生の直接視聴未実施）、audio_reviewed=false。実操作ログはPTS未同期のためactions=[]・trigger=null、実装Duration/Easing・正確な操作時刻・SFX/BGMは断定しない。対象は冒頭〜キャラクター紹介の往復のみ。\n- 正式CLI dry-run / apply / 再適用UNCHANGED、両Validator、実動画再利用、改変フレーム拒否、未承認・Cookie unknown・音声なし試聴・範囲外フレームの負例、選択的Effect検索PASS。静的Run 2件、既存41画像、登録Metadata維持。元動画+7 PNG=8,173,510 B、動画の二重保存なし。変更13ファイルはlibraryのみ。\n- [実録画Workflow](https://github.com/DarumaPPAP/DesignMemory/actions/runs/47110637889) / [録画Artifact](https://github.com/DarumaPPAP/DesignMemory/actions/runs/47110637889/artifacts/15722460619) / [分析E2E](https://github.com/DarumaPPAP/DesignMemory/actions/runs/47111532944) / [分析Artifact](https://github.com/DarumaPPAP/DesignMemory/actions/runs/47111532944/artifacts/15721858663)。Artifactは期限付き。元動画と選択画像は正式Runに保存。\n- Privateの参照・検証用途。公開/再配布の権利は主張しない。実トークン、連続再生、音声、操作ログ同期、他章・端末は未検証。Mergeしない。#38 Merge後にBaseをmainに変更する。",
+      "head": "data/zenless-home-motion-analysis"
+    },
+    {
+      "pr": 41,
+      "title": "検証専用 — 実スクロール入力の比較計測",
+      "url": "https://github.com/DarumaPPAP/DesignMemory/pull/41",
+      "body": "## 採用判断（2026-12-03 JST）\nユーザーの実録画確認により single・notched・continuous の3方式すべて不採用。途中位置数・最大stepの改善だけでは映像の滑らかさやAI分析品質を保証しない。下記は不採用案の比較Baselineであり採用推奨を撤回する。検証データ・履歴は保持し、正式基盤・libraryには取り込まない。\n\n---\n\n## 実測結果（検証専用、Merge禁止）\n同一Runnerで single / notched / continuous を各2回、下・上の計12操作。全操作が実scrollY 0↔720に到達。6録画すべて1440×900 / 25fps / 250frames / 10秒、Viewport位置(0,87)、元動画Hash照合・デコード確認済み。\n\n| 指標（各4操作中央値） | single 720×1 | notched 120×6 | continuous 24×30 |\n|---|---:|---:|---:|\n| 最大観測step | 720px | 120px | 24px |\n| 異なる途中位置 | 0 | 5 | 29 |\n| 10→90% | 0ms（観測分解能以下） | 870ms | 1790ms |\n| 95%到達 | 55ms | 918ms | 2093ms |\n| 入力間隔実測（各操作中央値の中央値） | — | 161ms | 74ms |\n| 位置計測間隔（各操作中央値の中央値） | 25ms | 27ms | 51ms |\n| 元動画サイズ範囲 | 1.416–1.428MB | 2.060–2.146MB | 1.563–1.621MB |\n| 最大フレーム間RGB平均差（2試行範囲、縮小中央領域） | 99.12–105.46 | 88.20–89.34 | 39.69–56.33 |\n\n連続入力はスクロール途中の観測に有利。一括入力は章に到達した直後の演出観測に使える。40msの指定入力間隔は66–84ms（操作別中央値）となり、入力送信・位置計測・録画の負荷を分離した再検証が必要。録画PTSと入力時刻の厳密同期は未確立（raw demux開始時刻の起動時刻との差は約75–103ms）。25fps・2試行/方式・一つのPCページに限定し、60fpsの滑らかさ、実装Duration、連続再生、音声、他ページ・端末は未検証。\n\n[Workflow](https://github.com/DarumaPPAP/DesignMemory/actions/runs/47123827542) / [元録画6件・計測ログ・コンタクトシートArtifact](https://github.com/DarumaPPAP/DesignMemory/actions/runs/47123827542/artifacts/15730238663)。Artifactは期限付き。静的データ・正式動的Run・保存上限は変更していない。#40は比較完了後も未Mergeとし、正式な取得方式の変更・再分析は別の変更としてレビューする。",
+      "head": "test/scroll-input-comparison"
+    },
+    {
+      "pr": 42,
+      "title": "動的分析 — 取得品質・AI分析精度の比較検証規約",
+      "url": "https://github.com/DarumaPPAP/DesignMemory/pull/42",
+      "body": "ユーザーの実動画確認により #41 の3方式すべて不採用、#40の正式動的Runも不採用（両PR Close）。#38の独立したCookie修正は維持。比較検証規約・観測手順・Skillに、独立した正解、CaptureとAI入力方式の分離、同条件の反復、連続再生Gate、Precision/Recall/F1、状態順・時刻誤差、再利用性、解析容易性・実トークン/容量/実行時間を追加。個別数値閾値は次回の試験前に定義。今回は手順整備のみ、新しいCapture方式の実測・AI比較は未実施。保存構造・既存予算・コード・素材は変更しない。Mergeしない。",
+      "head": "docs/dynamic-capture-quality-benchmark"
+    },
+    {
+      "pr": 43,
+      "title": "検証専用 — ブラウザNative Scroll・30/60fps・計測負荷",
+      "url": "https://github.com/DarumaPPAP/DesignMemory/pull/43",
+      "body": "## 実測結果（2026-12-03 JST、採用保留）\n\n3 Runner×5条件、15条件・30方向の操作を実施。全操作の実移動量720px、document height 4835。PC Homeのみ。全録画は試験素材で、採用なし。\n\n| 条件 | 最大観測step（6操作中央値・範囲） | 途中位置（中央値） | rAF p95（操作別中央値） | 録画時刻Gate |\n|---|---|---|---|---|\n| CDP/録画なし | 36px (20–63) | 39 | 50.05ms | N/A |\n| CDP/30fps | 53.5px (24–111) | 24 | 91.65ms | 1/3 PASS |\n| CDP/60fps | 73.5px (36–124) | 19 | 100.05ms | 0/3 PASS |\n| CDP/60fps/計測なし | 未計測 | 未計測 | 未計測 | 0/3 PASS |\n| smooth描画対照/60fps | 411.5px (197–583) | 8 | 33.4ms | 0/3 PASS |\n\n- 同一PTS: CDP/30fps 0/7/5回、CDP/60fps 26/120/118回、CDP/60fps計測なし 27/124/41回、smooth対照13/34/83回。60fpsの一部は438/490フレームに減少。全9本の60fps録画を現行Validatorで拒否。30fpsも2/3拒否。\n- X11 demux入力PTSは全12録画で単調増加、encoder入力の非増加数が出力の同一PTS数と一致。ログに encoder time_base 1/60、1/30への変換を確認。時刻丸め衝突と実描画負荷を分離する必要あり。実サイトへの再試験は未実施。\n- 追加ローカル制御fixture（実サイトではない、Chromium headless、録画なし）：CDP 3/3で720px、最大step12px、途中位置89–90、rAF最大16.8ms。smooth対照3/3で最大111px、途中25点。Runner上で実サイトの条件と混同しない。\n- FFmpeg 7.1.5 ローカル合成時刻fixture（120フレーム、意図的に不均一な入力PTS）：-enc_time_base 1:60で40衝突、1:1000で0衝突。これは時刻変換の改善候補でありFFmpeg6.1.1 Runner・実サイトで未検証。既存Validatorは変更しない。フレーム補間・CFRでの補填を品質改善と扱わない。\n- AI入力の観測可能性の予備校正：独立の既知イベント6個×合成動画3本（10秒/60fps）を同一元動画内で比較。等間隔6枚 1/18、等間隔12枚 11/18、画素差ピーク前後選択12枚 9/18のイベントを少なくとも1枚観測可能。単純変化量選択が等間隔に勝つとは限らない。これは観測可能性のみ、AIのPrecision/Recall/F1実測ではない。実動画の連続視聴、人間基準録画、独立AI評価・トークン実測は未実施。\n- 事前品質Gate未達。3候補不採用の判断を覆さない。CDPは制御fixtureでは有望だが実サイトの正式取得には採用しない。次はローカル実機/人間操作基準、タイムベース保持、低負荷エンコーダ、録画なし対照を優先。正式library・コード・保存上限を変更しない。\n\n[Workflow](https://github.com/DarumaPPAP/DesignMemory/actions/runs/47128641350) — 3 jobs failure（時刻Gateによる意図した拒否）。期限付き[Trial 1](https://github.com/DarumaPPAP/DesignMemory/actions/runs/47128641350/artifacts/15732972904) / [Trial 2](https://github.com/DarumaPPAP/DesignMemory/actions/runs/47128641350/artifacts/15733238224) / [Trial 3](https://github.com/DarumaPPAP/DesignMemory/actions/runs/47128641350/artifacts/15732793148)。\n\n---\n\n#42の評価規約に基づく検証。旧3方式は不採用のまま。CDP Input.synthesizeScrollGesture (mouse,720px,480px/s)を1要求で実行。scrollBy smoothは入力方式ではなく描画対照のみ。3 Runnerで各条件をペアにし順序変更。録画なし/30/60fps、60fps計測なし、smooth描画対照。rAFで位置をブラウザ内記録しhostの逐次pollを廃止。10秒、1440×900、元動画、PTS間隔、縮小フレーム差、rAF間隔、到達位置を計測。事前Gate: 720±2px往復、最大観測step≤24px、途中位置≥40、rAF p95≤33.4ms、60fps候補の実効fps≥55かつPTS p95≤33.4ms、連続再生の人間確認必須。数値閾値は暫定。人間基準録画・独立正解は現時点で未取得、採用は保留。AI比較は同じ動画と独立正解が確保できた場合のみ。予算・正式library変更なし、Merge禁止。",
+      "head": "test/native-scroll-recording-benchmark"
+    }
+  ]
+}
