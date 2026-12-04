@@ -1,0 +1,161 @@
+﻿2026-12-04T03:53:32.7158046Z Current runner version: '2.338.2'
+2026-12-04T03:53:32.7181620Z ##[group]Runner Image Provisioner
+2026-12-04T03:53:32.7182448Z Hosted Compute Agent
+2026-12-04T03:53:32.7182990Z Version: 20261111.635
+2026-12-04T03:53:32.7183604Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-04T03:53:32.7184248Z Build Date: 2026-11-11T01:49:01Z
+2026-12-04T03:53:32.7184832Z Worker ID: {0facec78-3ace-44f8-a879-a33f46a97c59}
+2026-12-04T03:53:32.7185492Z Region: westus3
+2026-12-04T03:53:32.7185972Z Cloud: Azure
+2026-12-04T03:53:32.7186437Z ##[endgroup]
+2026-12-04T03:53:32.7187923Z ##[group]Operating System
+2026-12-04T03:53:32.7188482Z Ubuntu
+2026-12-04T03:53:32.7188996Z 24.04.5
+2026-12-04T03:53:32.7189494Z LTS
+2026-12-04T03:53:32.7189943Z ##[endgroup]
+2026-12-04T03:53:32.7190517Z ##[group]Runner Image
+2026-12-04T03:53:32.7191044Z Image: ubuntu-24.04
+2026-12-04T03:53:32.7191548Z Version: 20261129.29.1
+2026-12-04T03:53:32.7192677Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+2026-12-04T03:53:32.7193973Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+2026-12-04T03:53:32.7194777Z ##[endgroup]
+2026-12-04T03:53:32.7195766Z ##[group]GITHUB_TOKEN Permissions
+2026-12-04T03:53:32.7197788Z Contents: read
+2026-12-04T03:53:32.7198367Z Metadata: read
+2026-12-04T03:53:32.7198873Z ##[endgroup]
+2026-12-04T03:53:32.7200895Z Secret source: Actions
+2026-12-04T03:53:32.7201836Z Cache mode: write
+2026-12-04T03:53:32.7202438Z Prepare workflow directory
+2026-12-04T03:53:32.7497628Z Prepare all required actions
+2026-12-04T03:53:32.7570532Z Getting action download info
+2026-12-04T03:53:33.0512122Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-04T03:53:33.5971385Z Complete job name: cap-preflight
+2026-12-04T03:53:33.6622953Z ##[group]Run set -eu
+2026-12-04T03:53:33.6623555Z [36;1mset -eu[0m
+2026-12-04T03:53:33.6624032Z [36;1mout="$RUNNER_TEMP/cap-preflight"[0m
+2026-12-04T03:53:33.6624618Z [36;1mmkdir -p "$out"[0m
+2026-12-04T03:53:33.6625952Z [36;1mcurl -fL --max-time 90 --max-filesize 250000000 --proto '=https' --proto-redir '=https' -o "$RUNNER_TEMP/cap.deb" -w '%{url_effective}\n' https://cdn.crabnebula.app/asset/01M768AXCBH9C5TJD3K8J3HG2N > "$out/download-url.txt"[0m
+2026-12-04T03:53:33.6627585Z [36;1msha256sum "$RUNNER_TEMP/cap.deb" > "$out/package-sha256.txt"[0m
+2026-12-04T03:53:33.6628677Z [36;1mecho "44cfcce7f87c7b4d8c139e36b0ce811a8253fa62a15837d91bea61dbdae30a9b  $RUNNER_TEMP/cap.deb" | sha256sum -c -[0m
+2026-12-04T03:53:33.6629714Z [36;1mdpkg-deb -f "$RUNNER_TEMP/cap.deb" > "$out/package.txt"[0m
+2026-12-04T03:53:33.6630416Z [36;1mdpkg-deb -c "$RUNNER_TEMP/cap.deb" > "$out/files.txt"[0m
+2026-12-04T03:53:33.6631182Z [36;1mdpkg-deb -x "$RUNNER_TEMP/cap.deb" "$RUNNER_TEMP/cap-extract"[0m
+2026-12-04T03:53:33.6632035Z [36;1mfind "$RUNNER_TEMP/cap-extract" -iname '*cap*cli*' -type f > "$out/cli-paths.txt"[0m
+2026-12-04T03:53:33.6632846Z [36;1mcli="$(head -1 "$out/cli-paths.txt")"[0m
+2026-12-04T03:53:33.6633406Z [36;1mtest -n "$cli" || exit 2[0m
+2026-12-04T03:53:33.6634423Z [36;1msudo apt-get update && sudo apt-get install -y libpipewire-0.3-0t64 libva2 libva-drm2 libxkbcommon-x11-0 libasound2-plugins pulseaudio-utils[0m
+2026-12-04T03:53:33.6635459Z [36;1mldd "$cli" > "$out/ldd.txt" || true[0m
+2026-12-04T03:53:33.6636305Z [36;1mif grep -q 'not found' "$out/ldd.txt"; then echo 'CLI dependencies missing' > "$out/blocker.txt"; exit 3; fi[0m
+2026-12-04T03:53:33.6637637Z [36;1mexport HOME="$RUNNER_TEMP/cap-home" XDG_CONFIG_HOME="$RUNNER_TEMP/cap-home/config" XDG_DATA_HOME="$RUNNER_TEMP/cap-home/data"[0m
+2026-12-04T03:53:33.6638829Z [36;1mmkdir -p "$HOME"[0m
+2026-12-04T03:53:33.6639361Z [36;1mtimeout 15 "$cli" --help > "$out/help.txt" 2>&1[0m
+2026-12-04T03:53:33.6640051Z [36;1mtimeout 15 "$cli" version --json > "$out/version.json" 2>&1[0m
+2026-12-04T03:53:33.6640812Z [36;1mtimeout 15 "$cli" record start --help > "$out/record-help.txt" 2>&1[0m
+2026-12-04T03:53:33.6684521Z shell: /usr/bin/bash -e {0}
+2026-12-04T03:53:33.6685311Z ##[endgroup]
+2026-12-04T03:53:33.6999297Z   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+2026-12-04T03:53:33.7001137Z                                  Dload  Upload   Total   Spent    Left  Speed
+2026-12-04T03:53:33.7001835Z 
+2026-12-04T03:53:34.3970370Z   0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-12-04T03:53:35.3306612Z  31 93.1M   31 29.4M    0     0  46.6M      0  0:00:01 --:--:--  0:00:01 46.5M
+2026-12-04T03:53:36.1319433Z  70 93.1M   70 65.4M    0     0  40.0M      0  0:00:02  0:00:01  0:00:01 40.0M
+2026-12-04T03:53:36.1320601Z 100 93.1M  100 93.1M    0     0  38.2M      0  0:00:02  0:00:02 --:--:-- 38.2M
+2026-12-04T03:53:36.2646363Z /home/runner/work/_temp/cap.deb: OK
+2026-12-04T03:53:45.0919167Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+2026-12-04T03:53:45.1253032Z Get:3 https://packages.microsoft.com/ubuntu/24.04/prod noble InRelease [3600 B]
+2026-12-04T03:53:45.1561820Z Hit:2 http://azure.archive.ubuntu.com/ubuntu noble InRelease
+2026-12-04T03:53:45.1600669Z Get:4 http://azure.archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+2026-12-04T03:53:45.1658682Z Get:5 http://azure.archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+2026-12-04T03:53:45.1749604Z Get:6 http://azure.archive.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+2026-12-04T03:53:45.2503871Z Get:7 https://packages.microsoft.com/ubuntu/24.04/prod noble/main amd64 Packages [898 kB]
+2026-12-04T03:53:45.2695950Z Get:8 https://packages.microsoft.com/ubuntu/24.04/prod noble/main arm64 Packages [821 kB]
+2026-12-04T03:53:45.3635853Z Get:9 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1510 kB]
+2026-12-04T03:53:45.3759247Z Get:10 http://azure.archive.ubuntu.com/ubuntu noble-updates/main Translation-en [323 kB]
+2026-12-04T03:53:45.3818285Z Get:11 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [1728 kB]
+2026-12-04T03:53:45.4171360Z Get:12 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe Translation-en [348 kB]
+2026-12-04T03:53:45.4238785Z Get:13 http://azure.archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [2010 kB]
+2026-12-04T03:53:45.4479701Z Get:14 http://azure.archive.ubuntu.com/ubuntu noble-updates/restricted Translation-en [455 kB]
+2026-12-04T03:53:45.4569172Z Get:15 http://azure.archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [59.6 kB]
+2026-12-04T03:53:45.4608484Z Get:16 http://azure.archive.ubuntu.com/ubuntu noble-updates/multiverse Translation-en [15.1 kB]
+2026-12-04T03:53:45.4628465Z Get:17 http://azure.archive.ubuntu.com/ubuntu noble-backports/universe amd64 Packages [31.2 kB]
+2026-12-04T03:53:45.5109636Z Get:18 http://azure.archive.ubuntu.com/ubuntu noble-security/main amd64 Packages [1263 kB]
+2026-12-04T03:53:45.5655272Z Get:19 http://azure.archive.ubuntu.com/ubuntu noble-security/main Translation-en [250 kB]
+2026-12-04T03:53:45.5689814Z Get:20 http://azure.archive.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1256 kB]
+2026-12-04T03:53:45.5820044Z Get:21 http://azure.archive.ubuntu.com/ubuntu noble-security/universe Translation-en [256 kB]
+2026-12-04T03:53:45.5868739Z Get:22 http://azure.archive.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [1916 kB]
+2026-12-04T03:53:45.6054402Z Get:23 http://azure.archive.ubuntu.com/ubuntu noble-security/restricted Translation-en [435 kB]
+2026-12-04T03:53:45.6105797Z Get:24 http://azure.archive.ubuntu.com/ubuntu noble-security/multiverse amd64 Packages [54.3 kB]
+2026-12-04T03:53:45.6128379Z Get:25 http://azure.archive.ubuntu.com/ubuntu noble-security/multiverse Translation-en [13.2 kB]
+2026-12-04T03:53:49.7683874Z Fetched 14.0 MB in 1s (10.2 MB/s)
+2026-12-04T03:53:50.9192026Z Reading package lists...
+2026-12-04T03:53:50.9535310Z Reading package lists...
+2026-12-04T03:53:51.2206344Z Building dependency tree...
+2026-12-04T03:53:51.2228440Z Reading state information...
+2026-12-04T03:53:51.3642308Z The following additional packages will be installed:
+2026-12-04T03:53:51.3643265Z   i965-va-driver intel-media-va-driver libasyncns0 libavcodec60 libavutil58
+2026-12-04T03:53:51.3644256Z   libcodec2-1.2 libdav1d7 libflac12t64 libgsm1 libhwy1t64 libigdgmm12
+2026-12-04T03:53:51.3645165Z   libjack-jackd2-0 libjxl0.7 libmp3lame0 libmpg123-0t64 libopus0
+2026-12-04T03:53:51.3657884Z   libpipewire-0.3-common libpulse0 librav1e0 librsvg2-2 librsvg2-common
+2026-12-04T03:53:51.3658833Z   libsamplerate0 libshine3 libsndfile1 libsoxr0 libspa-0.2-modules libspeex1
+2026-12-04T03:53:51.3659469Z   libspeexdsp1 libsvtav1enc1d1 libswresample4 libtheora0 libtwolame0
+2026-12-04T03:53:51.3659852Z   libva-x11-2 libvdpau1 libvorbisenc2 libvpl2 libvpx9
+2026-12-04T03:53:51.3660243Z   libwebrtc-audio-processing1 libx264-164 libx265-199 libxcb-xkb1 libxvidcore4
+2026-12-04T03:53:51.3660687Z   libzvbi-common libzvbi0t64 mesa-va-drivers mesa-vdpau-drivers
+2026-12-04T03:53:51.3661018Z   ocl-icd-libopencl1 va-driver-all vdpau-driver-all
+2026-12-04T03:53:51.3661285Z Suggested packages:
+2026-12-04T03:53:51.3661563Z   i965-va-driver-shaders libcuda1 libnvcuvid1 libnvidia-encode1 jackd2
+2026-12-04T03:53:51.3661949Z   opus-tools pipewire pulseaudio librsvg2-bin speex opencl-icd avahi-daemon
+2026-12-04T03:53:51.3662257Z   libvdpau-va-gl1
+2026-12-04T03:53:51.3979034Z The following NEW packages will be installed:
+2026-12-04T03:53:51.3980536Z   i965-va-driver intel-media-va-driver libasound2-plugins libasyncns0
+2026-12-04T03:53:51.3981634Z   libavcodec60 libavutil58 libcodec2-1.2 libdav1d7 libflac12t64 libgsm1
+2026-12-04T03:53:51.3982592Z   libhwy1t64 libigdgmm12 libjack-jackd2-0 libjxl0.7 libmp3lame0 libmpg123-0t64
+2026-12-04T03:53:51.3983459Z   libopus0 libpipewire-0.3-0t64 libpipewire-0.3-common libpulse0 librav1e0
+2026-12-04T03:53:51.3984983Z   librsvg2-2 librsvg2-common libsamplerate0 libshine3 libsndfile1 libsoxr0
+2026-12-04T03:53:51.3985974Z   libspa-0.2-modules libspeex1 libspeexdsp1 libsvtav1enc1d1 libswresample4
+2026-12-04T03:53:51.3986906Z   libtheora0 libtwolame0 libva-drm2 libva-x11-2 libva2 libvdpau1 libvorbisenc2
+2026-12-04T03:53:51.3987979Z   libvpl2 libvpx9 libwebrtc-audio-processing1 libx264-164 libx265-199
+2026-12-04T03:53:51.3989014Z   libxcb-xkb1 libxkbcommon-x11-0 libxvidcore4 libzvbi-common libzvbi0t64
+2026-12-04T03:53:51.3989798Z   mesa-va-drivers mesa-vdpau-drivers ocl-icd-libopencl1 pulseaudio-utils
+2026-12-04T03:53:51.3990420Z   va-driver-all vdpau-driver-all
+2026-12-04T03:53:51.4279584Z 0 upgraded, 55 newly installed, 0 to remove and 53 not upgraded.
+2026-12-04T03:53:51.4280392Z Need to get 35.4 MB of archives.
+2026-12-04T03:53:51.4283376Z After this operation, 115 MB of additional disk space will be used.
+2026-12-04T03:53:51.4284242Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+2026-12-04T03:54:21.0702383Z Get:2 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 libva2 amd64 2.20.0-2ubuntu0.2 [66.4 kB]
+2026-12-04T03:54:22.0853061Z Get:3 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 libigdgmm12 amd64 22.3.17+ds1-1ubuntu1 [145 kB]
+2026-12-04T03:54:24.3863070Z Get:4 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 intel-media-va-driver amd64 24.1.0+dfsg1-1ubuntu0.2 [3163 kB]
+2026-12-04T03:55:19.4063584Z Get:5 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 libva-drm2 amd64 2.20.0-2ubuntu0.2 [7124 B]
+2026-12-04T03:55:19.7981088Z Get:6 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 libva-x11-2 amd64 2.20.0-2ubuntu0.2 [12.0 kB]
+2026-12-04T03:55:20.1949472Z Get:7 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libvdpau1 amd64 1.5-2build1 [27.8 kB]
+2026-12-04T03:55:20.9102638Z Get:8 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libvpl2 amd64 2023.3.0-1build1 [99.8 kB]
+2026-12-04T03:55:23.1836691Z Get:9 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 ocl-icd-libopencl1 amd64 2.3.2-1build1 [38.5 kB]
+2026-12-04T03:55:24.1436085Z Get:10 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libavutil58 amd64 7:6.1.1-3ubuntu5 [401 kB]
+2026-12-04T03:55:32.9598050Z Get:11 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libcodec2-1.2 amd64 1.2.0-2build1 [8998 kB]
+2026-12-04T03:58:43.9900851Z ##[error]The operation was canceled.
+2026-12-04T03:58:44.0023501Z ##[group]Run actions/upload-artifact@v4
+2026-12-04T03:58:44.0023764Z with:
+2026-12-04T03:58:44.0023956Z   name: backend-cap-preflight
+2026-12-04T03:58:44.0024209Z   path: /home/runner/work/_temp/cap-preflight/
+2026-12-04T03:58:44.0024460Z   retention-days: 2
+2026-12-04T03:58:44.0024643Z   if-no-files-found: warn
+2026-12-04T03:58:44.0024837Z   compression-level: 6
+2026-12-04T03:58:44.0025023Z   overwrite: false
+2026-12-04T03:58:44.0025203Z   include-hidden-files: false
+2026-12-04T03:58:44.0025406Z ##[endgroup]
+2026-12-04T03:58:44.5528920Z (node:2360) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-04T03:58:44.5667897Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-04T03:58:44.5671397Z With the provided path, there will be 5 files uploaded
+2026-12-04T03:58:44.5671968Z Artifact name is valid!
+2026-12-04T03:58:44.5672320Z Root directory input is valid!
+2026-12-04T03:58:44.8542823Z Beginning upload of artifact content to blob storage
+2026-12-04T03:58:44.8799090Z (node:2360) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-04T03:58:45.0827285Z Uploaded bytes 2939
+2026-12-04T03:58:45.1416366Z Finished uploading artifact content to blob storage!
+2026-12-04T03:58:45.1417733Z SHA256 digest of uploaded artifact zip is 1aedfd152842b8dee2607de0a01ae2206a30991ca08bd6e6b625ece691e33e06
+2026-12-04T03:58:45.1419899Z Finalizing artifact upload
+2026-12-04T03:58:45.5614958Z Artifact backend-cap-preflight.zip successfully finalized. Artifact ID 15806778455
+2026-12-04T03:58:45.5615998Z Artifact backend-cap-preflight has been successfully uploaded! Final size is 2939 bytes. Artifact ID is 15806778455
+2026-12-04T03:58:45.5621495Z Artifact download URL: https://github.com/DarumaPPAP/DesignMemory/actions/runs/47262501009/artifacts/15806778455
+2026-12-04T03:58:45.5798051Z Cleaning up orphan processes
+2026-12-04T03:58:45.6030623Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
