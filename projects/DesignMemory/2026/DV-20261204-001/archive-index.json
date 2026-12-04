@@ -351,16 +351,66 @@
       "drive_sha256": "81781494ec5ff9ea4c710418ef57ffc2d291a60955bd4b46a9db754c5c5063dd",
       "bytes": 2198,
       "status": "verified"
+    },
+    {
+      "id": 15766044581,
+      "name": "human-reference-30fps-trial-2",
+      "run_id": 47188626367,
+      "drive_id": "12FJ03gN353KtOfagTYsSgWWL-wCdgjYC",
+      "drive_url": "https://drive.google.com/file/d/12FJ03gN353KtOfagTYsSgWWL-wCdgjYC/view?usp=drivesdk",
+      "sha256": "efd38915aa2103ef9a635064b85315809189d3c21f95d35bf0e09017b4a99990",
+      "drive_sha256": "efd38915aa2103ef9a635064b85315809189d3c21f95d35bf0e09017b4a99990",
+      "bytes": 11365927,
+      "status": "verified"
+    },
+    {
+      "id": 15765867395,
+      "name": "human-reference-30fps-trial-1",
+      "run_id": 47188626367,
+      "drive_id": "1JU73bIh82CeyMs4oyjAAXAEh9NE47N-8",
+      "drive_url": "https://drive.google.com/file/d/1JU73bIh82CeyMs4oyjAAXAEh9NE47N-8/view?usp=drivesdk",
+      "sha256": "59cf0fbef9383551cb579c7c0656092ccba615f3b971bbb4fc87908f3fe0f1c3",
+      "drive_sha256": "59cf0fbef9383551cb579c7c0656092ccba615f3b971bbb4fc87908f3fe0f1c3",
+      "bytes": 11264189,
+      "status": "verified"
+    },
+    {
+      "id": 15792610175,
+      "name": "dynamic-skill-capture",
+      "run_id": 47242675754,
+      "drive_id": "1yEjaI9iu8ulCtOeH4cNOyTT9mqXUBheN",
+      "drive_url": "https://drive.google.com/file/d/1yEjaI9iu8ulCtOeH4cNOyTT9mqXUBheN/view?usp=drivesdk",
+      "sha256": "236b5d836eb868ceea9da9b005531f34d68ce24493fcf766b2a9a16386174341",
+      "drive_sha256": "236b5d836eb868ceea9da9b005531f34d68ce24493fcf766b2a9a16386174341",
+      "bytes": 11075842,
+      "status": "verified"
+    },
+    {
+      "id": 15793253473,
+      "name": "dynamic-skill-analysis",
+      "run_id": 47243681028,
+      "drive_id": "14kh2I0mqeXFCi53r_yg_xfZfsdMe-f3A",
+      "drive_url": "https://drive.google.com/file/d/14kh2I0mqeXFCi53r_yg_xfZfsdMe-f3A/view?usp=drivesdk",
+      "sha256": "a6604e603a54ed06bfb1153f7fef36af6bf3edb0e740a5aa2782786812e485f5",
+      "drive_sha256": "a6604e603a54ed06bfb1153f7fef36af6bf3edb0e740a5aa2782786812e485f5",
+      "bytes": 9041343,
+      "status": "verified"
+    },
+    {
+      "id": 15801424701,
+      "name": "render-pacing-trace",
+      "run_id": 47253619306,
+      "drive_id": "1qeLhXj4t9imNW0Sm5_-OL9aKqBinlS9A",
+      "drive_url": "https://drive.google.com/file/d/1qeLhXj4t9imNW0Sm5_-OL9aKqBinlS9A/view?usp=drivesdk",
+      "sha256": "e2b709c32220110fadd120bfa1ee4a06a8c948e42ded25849ce62bee9f537de8",
+      "drive_sha256": "e2b709c32220110fadd120bfa1ee4a06a8c948e42ded25849ce62bee9f537de8",
+      "bytes": 8016365,
+      "status": "verified"
     }
   ],
   "pending_explicit_artifact_ids": [
-    15765867395,
-    15766044581,
-    15792610175,
-    15793253473,
     15802614818,
     15801978181,
-    15801424701,
     15802738464,
     15806663216,
     15806898135,
