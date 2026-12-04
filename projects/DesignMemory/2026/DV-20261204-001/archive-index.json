@@ -659,15 +659,144 @@
       "drive_sha256": "4037cf662a699b0f56e7949c13f3383a6ede18af7bc923ab23a37f5c5d949aa7",
       "bytes": 14058208,
       "status": "verified"
+    },
+    {
+      "id": 15818155176,
+      "name": "zzz-tuning-trial-3",
+      "run_id": 47285204340,
+      "sha256": "378602573ed56b7905e86aa27c3547df31cd0e3d2a2bbdca41e43dcdd06c14ec",
+      "bytes": 46653901,
+      "parts": [
+        {
+          "order": 1,
+          "name": "artifact-15818155176.zip.part001",
+          "drive_id": "1MxhiEk1Fa8uMSozeVF_0BV5-GHaIOSdl",
+          "drive_url": "https://drive.google.com/file/d/1MxhiEk1Fa8uMSozeVF_0BV5-GHaIOSdl/view?usp=drivesdk",
+          "sha256": "1383656497393103b25ab9e7dd3bbe733a84ba9acb7b4d33df2d63d63a6c9ac5",
+          "bytes": 33554432
+        },
+        {
+          "order": 2,
+          "name": "artifact-15818155176.zip.part002",
+          "drive_id": "1eMbrug4mpys6ddm_oLCbw8Bfnvg79yR7",
+          "drive_url": "https://drive.google.com/file/d/1eMbrug4mpys6ddm_oLCbw8Bfnvg79yR7/view?usp=drivesdk",
+          "sha256": "dbf4ed9ec433ebfbe1c2cad820268c719a584eda7e1c59b008e7c101bcad4ab7",
+          "bytes": 13099469
+        }
+      ],
+      "storage": "ordered_binary_parts",
+      "status": "verified"
+    },
+    {
+      "id": 15817492401,
+      "name": "zzz-tuning-trial-1",
+      "run_id": 47285204340,
+      "sha256": "afda2526f3bc95fb98b451829098d2502509f1430650e50f5399b7d5a694f97a",
+      "bytes": 46157506,
+      "parts": [
+        {
+          "order": 1,
+          "name": "artifact-15817492401.zip.part001",
+          "drive_id": "1krwfOpO2hgTB-dPODhjedvmE9PY6af_v",
+          "drive_url": "https://drive.google.com/file/d/1krwfOpO2hgTB-dPODhjedvmE9PY6af_v/view?usp=drivesdk",
+          "sha256": "0cff74ee63bfb53de9f7c32830faf040027d4c3f8c3a478a5e3db0f1f491fa39",
+          "bytes": 33554432
+        },
+        {
+          "order": 2,
+          "name": "artifact-15817492401.zip.part002",
+          "drive_id": "1uPrIKabP_X7-pFo7yiShBN9TmwZooOVS",
+          "drive_url": "https://drive.google.com/file/d/1uPrIKabP_X7-pFo7yiShBN9TmwZooOVS/view?usp=drivesdk",
+          "sha256": "47bbf2f5f8ebece2aac1f0e6e9433086775ad0fb751e3f87bebcfce72186b659",
+          "bytes": 12603074
+        }
+      ],
+      "storage": "ordered_binary_parts",
+      "status": "verified"
+    },
+    {
+      "id": 15816802641,
+      "name": "zzz-tuning-trial-2",
+      "run_id": 47285204340,
+      "sha256": "d1d260e3734e9ef83a2347da594b7592e31608073f7928dfba994d5ddda0ffa8",
+      "bytes": 45115951,
+      "parts": [
+        {
+          "order": 1,
+          "name": "artifact-15816802641.zip.part001",
+          "drive_id": "14tH3Vf39wsMPZLGVpmcNhyc6SdA-APLk",
+          "drive_url": "https://drive.google.com/file/d/14tH3Vf39wsMPZLGVpmcNhyc6SdA-APLk/view?usp=drivesdk",
+          "sha256": "5a5260c7696c485b924b2b772c2917e3d5aeb38125c4207087875e3a679824ea",
+          "bytes": 33554432
+        },
+        {
+          "order": 2,
+          "name": "artifact-15816802641.zip.part002",
+          "drive_id": "1vIeEcpLhOIzjYqajSgekjlFAMG0CjEo7",
+          "drive_url": "https://drive.google.com/file/d/1vIeEcpLhOIzjYqajSgekjlFAMG0CjEo7/view?usp=drivesdk",
+          "sha256": "c340dd830b092de33d7f1a5e5f99812583f8ff9e1eacbb78b5d620c140c35ce6",
+          "bytes": 11561519
+        }
+      ],
+      "storage": "ordered_binary_parts",
+      "status": "verified"
+    },
+    {
+      "id": 15802614818,
+      "name": "render-pacing-1",
+      "run_id": 47253619306,
+      "sha256": "b73ff44f1886ad90ddfe587f6cf9d8ac811aa0200614181cde67a62f9310841c",
+      "bytes": 34089545,
+      "parts": [
+        {
+          "order": 1,
+          "name": "artifact-15802614818.zip.part001",
+          "drive_id": "1Vo22wn8S3ICTXNG1MR6pCpHNwQ1ys49U",
+          "drive_url": "https://drive.google.com/file/d/1Vo22wn8S3ICTXNG1MR6pCpHNwQ1ys49U/view?usp=drivesdk",
+          "sha256": "fa4382763333696568f57267025289ddc18efaf8f931d53884a13f1ce17f5e3b",
+          "bytes": 33554432
+        },
+        {
+          "order": 2,
+          "name": "artifact-15802614818.zip.part002",
+          "drive_id": "1UsHqvEs9QMsv2yn89qOSo0BmECH9O4nj",
+          "drive_url": "https://drive.google.com/file/d/1UsHqvEs9QMsv2yn89qOSo0BmECH9O4nj/view?usp=drivesdk",
+          "sha256": "5a77d038bd3de46a1c69f7c1e862101aadb705b61633e73eec07cee6ca74a20d",
+          "bytes": 535113
+        }
+      ],
+      "storage": "ordered_binary_parts",
+      "status": "verified"
+    },
+    {
+      "id": 15801978181,
+      "name": "render-pacing-2",
+      "run_id": 47253619306,
+      "sha256": "9ee0b30c6e0dead88d6cd79f899d7314ca201b38a6196eefe6297835cc4b4737",
+      "bytes": 34163665,
+      "parts": [
+        {
+          "order": 1,
+          "name": "artifact-15801978181.zip.part001",
+          "drive_id": "14FLHnQIsUOKigbYtHTiHiA13PFJURJpQ",
+          "drive_url": "https://drive.google.com/file/d/14FLHnQIsUOKigbYtHTiHiA13PFJURJpQ/view?usp=drivesdk",
+          "sha256": "3b13a14c6bc444597afbb6d5c70f2ed13c9d90dbc055bc889f0c1c67b7a24fa0",
+          "bytes": 33554432
+        },
+        {
+          "order": 2,
+          "name": "artifact-15801978181.zip.part002",
+          "drive_id": "1qU4Y1wn15us6mrZwVUB-d15ps3t89zEg",
+          "drive_url": "https://drive.google.com/file/d/1qU4Y1wn15us6mrZwVUB-d15ps3t89zEg/view?usp=drivesdk",
+          "sha256": "2fcfa6ce3727051cee72af9c4374d6c7e40f99a929e66b6ebeec62d8ebe21721",
+          "bytes": 609233
+        }
+      ],
+      "storage": "ordered_binary_parts",
+      "status": "verified"
     }
   ],
-  "pending_explicit_artifact_ids": [
-    15802614818,
-    15801978181,
-    15818155176,
-    15817492401,
-    15816802641
-  ],
+  "pending_explicit_artifact_ids": [],
   "limitations": [
     "未回収Artifactあり。PRコメント由来の全Workflow実行物や全ログの棚卸し未完了。DesignMemory削除不可。",
     "Google Slides上の動画オブジェクトは確認済み。実際のブラウザ連続再生は未検証。",
