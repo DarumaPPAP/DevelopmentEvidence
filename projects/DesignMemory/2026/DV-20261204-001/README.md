@@ -31,7 +31,7 @@ python tools/restore_evidence.py verify --index compact-index.json --manifest me
 
 57元ZIPのサイズ・SHA-256と旧索引を照合。31パック全1,389原本のCRC/SHA-256、Drive側パックのSHA-256一致。Drive再取得5パックを用いてPR #37初回録画22ファイル、ローカルGPU L4 Trial 01の復元・SHA-256一致。全31パックの独立再取得までは実施していない。
 
-archive-index.json・artifacts-batch-*.jsonの旧ZIP参照は履歴であり、現在の取得先ではない。旧ZIPは新パック照合後のみ整理可能。永久削除は別途承認とする。
+archive-index.json・artifacts-batch-*.jsonの旧ZIP参照は履歴であり、現在の取得先ではない。旧ZIP・分割片70件（1,181,786,474 bytes）は新パック照合後にゴミ箱へ移動済み。通常フォルダには残っていない。永久削除は未実施で、ゴミ箱内は容量を消費するため、実割当の削減には対象70件の永久削除が必要。
 
 ## DesignMemory整理のGate
 

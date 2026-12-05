@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "evidence_id": "DV-20261204-001",
-  "state": "compact_storage_active_legacy_cleanup_pending",
+  "state": "compact_storage_active_legacy_trashed",
   "storage": "非公開DriveのSHA-256単位の重複排除パック（compact-index.jsonが正本）",
   "drive_folder": "https://drive.google.com/drive/folders/1J4dV7bwvVREFSh5azPx2IRcOZnfz-QoV",
   "slides": "https://docs.google.com/presentation/d/14kaAcjbnCxYWe-B2qo1Ctz5WDL3XdNkGisJbnmzveJ8/edit",
@@ -864,7 +864,9 @@
     "restore_tool": "tools/restore_evidence.py"
   },
   "legacy_storage": {
-    "state": "superseded_pending_recoverable_trash",
-    "note": "旧Drive ZIP IDは過去の原本保全記録。新規取得はcompact-indexを使用。元ZIPのバイト同一復元ではなく原本メンバー単位の復元。旧ZIPを再保存しない。"
+    "state": "superseded_trashed_recoverable",
+    "note": "旧Drive ZIP IDは過去の原本保全記録。新規取得はcompact-indexを使用。元ZIPのバイト同一復元ではなく原本メンバー単位の復元。旧ZIPを再保存しない。 旧70ファイルはゴミ箱へ移動済み。永久削除は未実施。ゴミ箱内の容量は引き続き割当を消費する。",
+    "trashed_files": 70,
+    "trashed_bytes": 1181786474
   }
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "evidence_id": "DV-20261204-001",
-  "state": "verified_compact_storage_legacy_pending_cleanup",
+  "state": "compact_storage_active_legacy_trashed",
   "storage_mode": "member_content_addressed",
   "drive_folder": "https://drive.google.com/drive/folders/1J4dV7bwvVREFSh5azPx2IRcOZnfz-QoV",
   "member_index": {
@@ -609,5 +609,13 @@
     "独立した撮影画像・全計測データ・固有録画・失敗証跡は保持。",
     "発表資料参照中の動画3件とPPTXは容量比較・旧ZIP削除の対象外。"
   ],
-  "restore_tool": "tools/restore_evidence.py"
+  "restore_tool": "tools/restore_evidence.py",
+  "legacy_cleanup": {
+    "state": "trashed_recoverable",
+    "files": 70,
+    "bytes": 1181786474,
+    "remaining_in_active_folder": 0,
+    "permanently_deleted": false,
+    "active_storage_verified": true
+  }
 }
