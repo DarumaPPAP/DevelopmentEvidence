@@ -292,7 +292,28 @@
     "all_packs_local_crc_and_members_sha256_match": true,
     "all_packs_drive_sha256_size_match": true,
     "drive_index_sha256_size_match": true,
-    "independent_drive_restore": "pending"
+    "independent_drive_restore": {
+      "status": "PASS",
+      "downloaded_packs": [
+        1,
+        5,
+        6,
+        7,
+        31
+      ],
+      "member_index_sha256": "89ac7c82102789935fe241824d721439e8f102bbc8467673761694d02e086e60",
+      "initial_source": {
+        "id": "15722281088",
+        "restored_members": 22,
+        "omitted": 0
+      },
+      "local_example": {
+        "path": "designmemory-local-recording-benchmark/videos/zzz/l4/trial-01.mp4",
+        "sha256": "d356a1ab98ce6a6c76484f41a09a4d2c8dbccf8af10329169fc6545c23f42db6"
+      },
+      "offline_full_verification": "57 sources, 31 packs, 1389 unique retained objects PASS",
+      "scope": "Drive再取得は5パック。全31パックは生成時全メンバーSHA-256とDrive側SHA-256一致。"
+    }
   },
   "source_archive_fingerprint_sha256": "ad462d81f66723dc855a16c249fcd013a6797691e431daf475cc189dd4131dcb",
   "sources": [
@@ -587,5 +608,6 @@
     "元動画が残るローカル視聴用MP4 30件は再生成対象。再生成したMP4のバイト同一性は保証しない。",
     "独立した撮影画像・全計測データ・固有録画・失敗証跡は保持。",
     "発表資料参照中の動画3件とPPTXは容量比較・旧ZIP削除の対象外。"
-  ]
+  ],
+  "restore_tool": "tools/restore_evidence.py"
 }

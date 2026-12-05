@@ -32,8 +32,9 @@
     "library_path": "/designmemory-local-recording-benchmark-20261204-1911.zip",
     "member_prefix": "designmemory-local-recording-benchmark/",
     "member_hash_count": 381,
-    "storage_status": "private_drive_verified_restore",
-    "archive_index": "archive-index.json"
+    "storage_status": "compact_member_storage_verified",
+    "archive_index": "compact-index.json",
+    "legacy_note": "元ZIPのSHA-256は出典記録。復元単位は原本メンバー。視聴用派生30件は生成手順と旧Hashのみ保持。"
   },
   "original_result": {
     "originalCount": 49,
@@ -72,7 +73,8 @@
     "異なる実行環境の差をGPU単独の効果と断定しない。",
     "実サイトの一意描画回数は未測定。",
     "元ZIPは非公開Driveから再取得・復元済み。元CSV全列、全ファイル、動画は復元ZIP内に保持。GitHubには選択列を保存。",
-    "動画の再デコード・再測定・視聴は未実施。"
+    "動画の再デコード・再測定・視聴は未実施。",
+    "保管容量最適化後、元ZIPの外装・視聴用派生動画はバイト完全復元を保証しない。原本メンバー・測定値・独立画像は保持。"
   ],
   "archive_index": "archive-index.json"
 }

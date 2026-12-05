@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "evidence_id": "DV-20261204-001",
-  "state": "verified_artifacts_and_logs_cleanup_pending_review",
-  "storage": "GitHubの索引・PR記録 + 非公開Google Driveのバイナリ",
+  "state": "compact_storage_active_legacy_cleanup_pending",
+  "storage": "非公開DriveのSHA-256単位の重複排除パック（compact-index.jsonが正本）",
   "drive_folder": "https://drive.google.com/drive/folders/1J4dV7bwvVREFSh5azPx2IRcOZnfz-QoV",
   "slides": "https://docs.google.com/presentation/d/14kaAcjbnCxYWe-B2qo1Ctz5WDL3XdNkGisJbnmzveJ8/edit",
   "pptx_drive_id": "1EwdhCfNyJTyZ6xX6WeTDvSGe9YPf_k3L",
@@ -802,7 +802,8 @@
     "バイナリは非公開Google Driveに依存しGitHub単独では復元できない。",
     "全56件のDriveからの独立再ダウンロードは未実施（15件実施）。",
     "Google Slides上の動画オブジェクトは確認済み。再生はユーザー環境で確認。",
-    "DesignMemoryの実験ブランチ・PRは移管PRのレビュー完了まで削除しない。"
+    "DesignMemoryの実験ブランチ・PRは移管PRのレビュー完了まで削除しない。",
+    "重複排除後はcompact-index.jsonが取得先の正本。元ZIP外装の同一バイト復元および視聴用派生MP4の元バイト復元は非対象。"
   ],
   "artifact_inventory_scope": {
     "source": "全2ページ・PR head branchによる照合",
@@ -856,5 +857,14 @@
       "result": "15 ArtifactとローカルZIPをDriveから再取得しSHA-256・CRCを確認。残41件は取得時原本のCRCとDrive SHA-256照合。"
     },
     "pr40_missing_patch_files": "7 PNG・WebM・分析Indexの9ファイルをArtifact 15721858663から読み出し、元PRのGit SHA-256 blob IDと一致。"
+  },
+  "active_storage": {
+    "index": "compact-index.json",
+    "mode": "member_content_addressed",
+    "restore_tool": "tools/restore_evidence.py"
+  },
+  "legacy_storage": {
+    "state": "superseded_pending_recoverable_trash",
+    "note": "旧Drive ZIP IDは過去の原本保全記録。新規取得はcompact-indexを使用。元ZIPのバイト同一復元ではなく原本メンバー単位の復元。旧ZIPを再保存しない。"
   }
 }
