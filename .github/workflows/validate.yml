@@ -9,3 +9,5 @@ jobs:
       - uses: actions/checkout@v4
       - run: python3 tools/reuse.py validate
       - run: python3 tools/reuse.py report DV-20261204-001
+      - run: python3 tools/cache.py validate
+      - run: python3 -m unittest discover -s tools -p 'test_cache.py'
