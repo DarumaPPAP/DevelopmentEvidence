@@ -1,0 +1,2411 @@
+﻿2026-12-03T18:54:17.6024535Z Current runner version: '2.338.2'
+2026-12-03T18:54:17.6053179Z ##[group]Runner Image Provisioner
+2026-12-03T18:54:17.6054139Z Hosted Compute Agent
+2026-12-03T18:54:17.6054777Z Version: 20261111.635
+2026-12-03T18:54:17.6055471Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-03T18:54:17.6056292Z Build Date: 2026-11-11T01:49:01Z
+2026-12-03T18:54:17.6057066Z Worker ID: {905e31a3-dde6-43db-b638-12b65533f35f}
+2026-12-03T18:54:17.6057852Z Region: westus
+2026-12-03T18:54:17.6058465Z Cloud: Azure
+2026-12-03T18:54:17.6059072Z ##[endgroup]
+2026-12-03T18:54:17.6061470Z ##[group]Operating System
+2026-12-03T18:54:17.6062227Z Ubuntu
+2026-12-03T18:54:17.6062769Z 24.04.5
+2026-12-03T18:54:17.6063379Z LTS
+2026-12-03T18:54:17.6063966Z ##[endgroup]
+2026-12-03T18:54:17.6064608Z ##[group]Runner Image
+2026-12-03T18:54:17.6065295Z Image: ubuntu-24.04
+2026-12-03T18:54:17.6065885Z Version: 20261129.29.1
+2026-12-03T18:54:17.6067374Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+2026-12-03T18:54:17.6069137Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+2026-12-03T18:54:17.6070472Z ##[endgroup]
+2026-12-03T18:54:17.6071675Z ##[group]GITHUB_TOKEN Permissions
+2026-12-03T18:54:17.6073819Z Contents: read
+2026-12-03T18:54:17.6074438Z Metadata: read
+2026-12-03T18:54:17.6075121Z ##[endgroup]
+2026-12-03T18:54:17.6077306Z Secret source: Actions
+2026-12-03T18:54:17.6078421Z Cache mode: write
+2026-12-03T18:54:17.6079148Z Prepare workflow directory
+2026-12-03T18:54:17.6480227Z Prepare all required actions
+2026-12-03T18:54:17.6564198Z Getting action download info
+2026-12-03T18:54:18.1423454Z Download action repository 'actions/checkout@v6.0.3' (SHA:df4cb1c069e1874edd31b4311f1884172cec0e10)
+2026-12-03T18:54:18.3559358Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+2026-12-03T18:54:18.4576615Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-03T18:54:18.6806916Z Complete job name: compare (3)
+2026-12-03T18:54:18.7719429Z ##[group]Run actions/checkout@v6.0.3
+2026-12-03T18:54:18.7720585Z with:
+2026-12-03T18:54:18.7721240Z   ref: 39330ae6fbea3a299a49f8b6336a7d57e7cf29412c36534f8650275602b2716e
+2026-12-03T18:54:18.7722010Z   persist-credentials: false
+2026-12-03T18:54:18.7722576Z   repository: DarumaPPAP/DesignMemory
+2026-12-03T18:54:18.7726667Z   token: ***
+2026-12-03T18:54:18.7727129Z   ssh-strict: true
+2026-12-03T18:54:18.7727576Z   ssh-user: git
+2026-12-03T18:54:18.7728018Z   clean: true
+2026-12-03T18:54:18.7728472Z   sparse-checkout-cone-mode: true
+2026-12-03T18:54:18.7729002Z   fetch-depth: 1
+2026-12-03T18:54:18.7729450Z   fetch-tags: false
+2026-12-03T18:54:18.7730042Z   show-progress: true
+2026-12-03T18:54:18.7730508Z   lfs: false
+2026-12-03T18:54:18.7730935Z   submodules: false
+2026-12-03T18:54:18.7731401Z   set-safe-directory: true
+2026-12-03T18:54:18.7732150Z ##[endgroup]
+2026-12-03T18:54:19.1254872Z Syncing repository: DarumaPPAP/DesignMemory
+2026-12-03T18:54:19.1260866Z ##[group]Getting Git version info
+2026-12-03T18:54:19.1266328Z Working directory is '/home/runner/work/DesignMemory/DesignMemory'
+2026-12-03T18:54:19.1320965Z [command]/usr/bin/git version
+2026-12-03T18:54:19.1528815Z git version 2.56.1
+2026-12-03T18:54:19.1536568Z ##[endgroup]
+2026-12-03T18:54:19.1562169Z Temporarily overriding HOME='/home/runner/work/_temp/093a3be9-0379-4c1c-99d0-c9290907aca7' before making global git config changes
+2026-12-03T18:54:19.1565434Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-03T18:54:19.1573995Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/DesignMemory/DesignMemory
+2026-12-03T18:54:19.1744268Z Deleting the contents of '/home/runner/work/DesignMemory/DesignMemory'
+2026-12-03T18:54:19.1796826Z ##[group]Determining repository object format
+2026-12-03T18:54:19.1798599Z Detected SHA-256 repository object format
+2026-12-03T18:54:19.1801609Z ##[endgroup]
+2026-12-03T18:54:19.1804607Z ##[group]Initializing the repository
+2026-12-03T18:54:19.1806511Z [command]/usr/bin/git init --object-format=sha256 /home/runner/work/DesignMemory/DesignMemory
+2026-12-03T18:54:19.1956394Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-03T18:54:19.1960804Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-03T18:54:19.1963201Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-03T18:54:19.1965582Z hint: call:
+2026-12-03T18:54:19.1966679Z hint:
+2026-12-03T18:54:19.1968157Z hint: 	git config --global init.defaultBranch <name>
+2026-12-03T18:54:19.1970505Z hint:
+2026-12-03T18:54:19.1972209Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-03T18:54:19.1975097Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-03T18:54:19.1976817Z hint:
+2026-12-03T18:54:19.1977896Z hint: 	git branch -m <name>
+2026-12-03T18:54:19.1983205Z hint:
+2026-12-03T18:54:19.1985659Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-03T18:54:19.1992454Z Initialized empty Git repository in /home/runner/work/DesignMemory/DesignMemory/.git/
+2026-12-03T18:54:19.2033728Z [command]/usr/bin/git remote add origin https://github.com/DarumaPPAP/DesignMemory
+2026-12-03T18:54:19.2038073Z ##[endgroup]
+2026-12-03T18:54:19.2040039Z ##[group]Disabling automatic garbage collection
+2026-12-03T18:54:19.2041628Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-03T18:54:19.2111752Z ##[endgroup]
+2026-12-03T18:54:19.2115612Z ##[group]Setting up auth
+2026-12-03T18:54:19.2144874Z Removing SSH command configuration
+2026-12-03T18:54:19.2182564Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-03T18:54:19.2245047Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-03T18:54:19.2907636Z Removing HTTP extra header
+2026-12-03T18:54:19.2910543Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-03T18:54:19.2959713Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-03T18:54:19.3225366Z Removing includeIf entries pointing to credentials config files
+2026-12-03T18:54:19.3229248Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-03T18:54:19.3283222Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-03T18:54:19.3574957Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-4b728261-865e-47ee-9669-a5d843b39fbf.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-03T18:54:19.3641502Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/DesignMemory/DesignMemory/.git.path /home/runner/work/_temp/git-credentials-4b728261-865e-47ee-9669-a5d843b39fbf.config
+2026-12-03T18:54:19.3693330Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/DesignMemory/DesignMemory/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-4b728261-865e-47ee-9669-a5d843b39fbf.config
+2026-12-03T18:54:19.3748458Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-4b728261-865e-47ee-9669-a5d843b39fbf.config
+2026-12-03T18:54:19.3795041Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-4b728261-865e-47ee-9669-a5d843b39fbf.config
+2026-12-03T18:54:19.3839300Z ##[endgroup]
+2026-12-03T18:54:19.3842370Z ##[group]Fetching the repository
+2026-12-03T18:54:19.3853104Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin 39330ae6fbea3a299a49f8b6336a7d57e7cf29412c36534f8650275602b2716e
+2026-12-03T18:54:22.7023309Z From https://github.com/DarumaPPAP/DesignMemory
+2026-12-03T18:54:22.7042758Z  * branch            39330ae6fbea3a299a49f8b6336a7d57e7cf29412c36534f8650275602b2716e -> FETCH_HEAD
+2026-12-03T18:54:22.7046320Z [command]/usr/bin/git rev-parse --verify --quiet 39330ae6fbea3a299a49f8b6336a7d57e7cf29412c36534f8650275602b2716e^{object}
+2026-12-03T18:54:22.7100877Z 39330ae6fbea3a299a49f8b6336a7d57e7cf29412c36534f8650275602b2716e
+2026-12-03T18:54:22.7126095Z ##[endgroup]
+2026-12-03T18:54:22.7127304Z ##[group]Determining the checkout info
+2026-12-03T18:54:22.7128647Z ##[endgroup]
+2026-12-03T18:54:22.7129723Z [command]/usr/bin/git sparse-checkout disable
+2026-12-03T18:54:22.7230972Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-03T18:54:22.7292093Z ##[group]Checking out the ref
+2026-12-03T18:54:22.7301307Z [command]/usr/bin/git checkout --progress --force 39330ae6fbea3a299a49f8b6336a7d57e7cf29412c36534f8650275602b2716e
+2026-12-03T18:54:22.9025377Z Note: switching to '39330ae6fbea3a299a49f8b6336a7d57e7cf29412c36534f8650275602b2716e'.
+2026-12-03T18:54:22.9048372Z 
+2026-12-03T18:54:22.9049454Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-03T18:54:22.9051045Z changes and commit them, and you can discard any commits you make in this
+2026-12-03T18:54:22.9052288Z state without impacting any branches by switching back to a branch.
+2026-12-03T18:54:22.9053244Z 
+2026-12-03T18:54:22.9053822Z If you want to create a new branch to retain commits you create, you may
+2026-12-03T18:54:22.9054938Z do so (now or later) by using -c with the switch command. Example:
+2026-12-03T18:54:22.9055922Z 
+2026-12-03T18:54:22.9056435Z   git switch -c <new-branch-name>
+2026-12-03T18:54:22.9057213Z 
+2026-12-03T18:54:22.9057673Z Or undo this operation with:
+2026-12-03T18:54:22.9058195Z 
+2026-12-03T18:54:22.9058551Z   git switch -
+2026-12-03T18:54:22.9059067Z 
+2026-12-03T18:54:22.9060295Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-03T18:54:22.9061183Z 
+2026-12-03T18:54:22.9061866Z HEAD is now at 39330ae Benchmark Chromium native CDP tab recording versus X11 capture
+2026-12-03T18:54:22.9065085Z ##[endgroup]
+2026-12-03T18:54:22.9135764Z [command]/usr/bin/git log -1 --format=%H
+2026-12-03T18:54:22.9173033Z 39330ae6fbea3a299a49f8b6336a7d57e7cf29412c36534f8650275602b2716e
+2026-12-03T18:54:22.9186907Z ##[group]Removing auth
+2026-12-03T18:54:22.9187717Z Removing SSH command configuration
+2026-12-03T18:54:22.9188752Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-03T18:54:22.9369091Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-03T18:54:22.9534301Z Removing HTTP extra header
+2026-12-03T18:54:22.9540763Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-03T18:54:22.9592799Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-03T18:54:22.9855251Z Removing includeIf entries pointing to credentials config files
+2026-12-03T18:54:22.9871159Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-03T18:54:22.9908519Z includeif.gitdir:/home/runner/work/DesignMemory/DesignMemory/.git.path
+2026-12-03T18:54:22.9910226Z includeif.gitdir:/home/runner/work/DesignMemory/DesignMemory/.git/worktrees/*.path
+2026-12-03T18:54:22.9920892Z includeif.gitdir:/github/workspace/.git.path
+2026-12-03T18:54:22.9928132Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-03T18:54:22.9931358Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/DesignMemory/DesignMemory/.git.path
+2026-12-03T18:54:22.9977814Z /home/runner/work/_temp/git-credentials-4b728261-865e-47ee-9669-a5d843b39fbf.config
+2026-12-03T18:54:22.9993364Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/DesignMemory/DesignMemory/.git.path /home/runner/work/_temp/git-credentials-4b728261-865e-47ee-9669-a5d843b39fbf.config
+2026-12-03T18:54:23.0047179Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/DesignMemory/DesignMemory/.git/worktrees/*.path
+2026-12-03T18:54:23.0083334Z /home/runner/work/_temp/git-credentials-4b728261-865e-47ee-9669-a5d843b39fbf.config
+2026-12-03T18:54:23.0097241Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/DesignMemory/DesignMemory/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-4b728261-865e-47ee-9669-a5d843b39fbf.config
+2026-12-03T18:54:23.0146691Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+2026-12-03T18:54:23.0211264Z /github/runner_temp/git-credentials-4b728261-865e-47ee-9669-a5d843b39fbf.config
+2026-12-03T18:54:23.0215783Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-4b728261-865e-47ee-9669-a5d843b39fbf.config
+2026-12-03T18:54:23.0272426Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-03T18:54:23.0311543Z /github/runner_temp/git-credentials-4b728261-865e-47ee-9669-a5d843b39fbf.config
+2026-12-03T18:54:23.0320914Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-4b728261-865e-47ee-9669-a5d843b39fbf.config
+2026-12-03T18:54:23.0374412Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-03T18:54:23.0640661Z Removing credentials config '/home/runner/work/_temp/git-credentials-4b728261-865e-47ee-9669-a5d843b39fbf.config'
+2026-12-03T18:54:23.0653487Z ##[endgroup]
+2026-12-03T18:54:23.0963290Z ##[group]Run actions/setup-python@v5
+2026-12-03T18:54:23.0963669Z with:
+2026-12-03T18:54:23.0963917Z   python-version: 3.12
+2026-12-03T18:54:23.0964187Z   check-latest: false
+2026-12-03T18:54:23.0967246Z   token: ***
+2026-12-03T18:54:23.0967498Z   update-environment: true
+2026-12-03T18:54:23.0967766Z   allow-prereleases: false
+2026-12-03T18:54:23.0968022Z   freethreaded: false
+2026-12-03T18:54:23.0968275Z ##[endgroup]
+2026-12-03T18:54:23.2761015Z ##[group]Installed versions
+2026-12-03T18:54:23.2940149Z (node:2180) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-03T18:54:23.2941301Z Successfully set up CPython (3.12.16)
+2026-12-03T18:54:23.2961054Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-03T18:54:23.2962167Z ##[endgroup]
+2026-12-03T18:54:23.3243408Z ##[group]Run python -m pip install -r tools/requirements.txt
+2026-12-03T18:54:23.3244264Z [36;1mpython -m pip install -r tools/requirements.txt[0m
+2026-12-03T18:54:23.3345633Z shell: /usr/bin/bash -e {0}
+2026-12-03T18:54:23.3346026Z env:
+2026-12-03T18:54:23.3346512Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-03T18:54:23.3347315Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-03T18:54:23.3348099Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-03T18:54:23.3348795Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-03T18:54:23.3349483Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-03T18:54:23.3350341Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-03T18:54:23.3350929Z ##[endgroup]
+2026-12-03T18:54:24.3607230Z Collecting PyYAML<7,>=6 (from -r tools/requirements.txt (line 1))
+2026-12-03T18:54:24.4162099Z   Downloading pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+2026-12-03T18:54:24.6610519Z Collecting Pillow<13,>=10 (from -r tools/requirements.txt (line 2))
+2026-12-03T18:54:24.6654764Z   Downloading pillow-12.3.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+2026-12-03T18:54:24.7114020Z Collecting playwright<2,>=1.50 (from -r tools/requirements.txt (line 3))
+2026-12-03T18:54:24.7164260Z   Downloading playwright-1.65.3-py3-none-manylinux1_x86_64.whl.metadata (3.3 kB)
+2026-12-03T18:54:24.8671059Z Collecting greenlet<4.0.0,>=3.1.1 (from playwright<2,>=1.50->-r tools/requirements.txt (line 3))
+2026-12-03T18:54:24.8716787Z   Downloading greenlet-3.5.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+2026-12-03T18:54:24.8859155Z Downloading pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (849 kB)
+2026-12-03T18:54:24.9035964Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 849.2/849.2 kB 83.4 MB/s  0:00:00
+2026-12-03T18:54:24.9068417Z Downloading pillow-12.3.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (6.9 MB)
+2026-12-03T18:54:24.9540285Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.9/6.9 MB 162.6 MB/s  0:00:00
+2026-12-03T18:54:24.9583322Z Downloading playwright-1.65.3-py3-none-manylinux1_x86_64.whl (54.4 MB)
+2026-12-03T18:54:25.1439005Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54.4/54.4 MB 296.1 MB/s  0:00:00
+2026-12-03T18:54:25.1488086Z Downloading greenlet-3.5.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (621 kB)
+2026-12-03T18:54:25.1540598Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 621.4/621.4 kB 124.8 MB/s  0:00:00
+2026-12-03T18:54:25.2666493Z Installing collected packages: PyYAML, Pillow, greenlet, playwright
+2026-12-03T18:54:26.6749564Z 
+2026-12-03T18:54:26.6762853Z Successfully installed Pillow-12.3.0 PyYAML-6.0.4 greenlet-3.5.6 playwright-1.65.3
+2026-12-03T18:54:26.7397795Z ##[group]Run python -m playwright install --with-deps chromium
+2026-12-03T18:54:26.7398369Z [36;1mpython -m playwright install --with-deps chromium[0m
+2026-12-03T18:54:26.7441364Z shell: /usr/bin/bash -e {0}
+2026-12-03T18:54:26.7441652Z env:
+2026-12-03T18:54:26.7441961Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-03T18:54:26.7442474Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-03T18:54:26.7442979Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-03T18:54:26.7443430Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-03T18:54:26.7443873Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-03T18:54:26.7444317Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-03T18:54:26.7444700Z ##[endgroup]
+2026-12-03T18:54:27.1649237Z Installing dependencies...
+2026-12-03T18:54:27.1769357Z Switching to root user to install dependencies...
+2026-12-03T18:54:27.3023617Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+2026-12-03T18:54:27.3524477Z Get:6 https://packages.microsoft.com/ubuntu/24.04/prod noble InRelease [3600 B]
+2026-12-03T18:54:27.3934354Z Hit:2 http://azure.archive.ubuntu.com/ubuntu noble InRelease
+2026-12-03T18:54:27.4027496Z Get:3 http://azure.archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+2026-12-03T18:54:27.4074350Z Get:4 http://azure.archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+2026-12-03T18:54:27.4180877Z Get:5 http://azure.archive.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+2026-12-03T18:54:27.5090547Z Get:7 https://packages.microsoft.com/ubuntu/24.04/prod noble/main amd64 Packages [888 kB]
+2026-12-03T18:54:27.5305651Z Get:8 https://packages.microsoft.com/ubuntu/24.04/prod noble/main arm64 Packages [811 kB]
+2026-12-03T18:54:27.6563983Z Get:9 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1510 kB]
+2026-12-03T18:54:27.6690964Z Get:10 http://azure.archive.ubuntu.com/ubuntu noble-updates/main Translation-en [323 kB]
+2026-12-03T18:54:27.6733070Z Get:11 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [1728 kB]
+2026-12-03T18:54:27.6958537Z Get:12 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe Translation-en [348 kB]
+2026-12-03T18:54:27.7000873Z Get:13 http://azure.archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [2010 kB]
+2026-12-03T18:54:27.7202023Z Get:14 http://azure.archive.ubuntu.com/ubuntu noble-updates/restricted Translation-en [455 kB]
+2026-12-03T18:54:27.7250939Z Get:15 http://azure.archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [59.6 kB]
+2026-12-03T18:54:27.7270759Z Get:16 http://azure.archive.ubuntu.com/ubuntu noble-updates/multiverse Translation-en [15.1 kB]
+2026-12-03T18:54:27.7370846Z Get:17 http://azure.archive.ubuntu.com/ubuntu noble-backports/universe amd64 Packages [31.2 kB]
+2026-12-03T18:54:27.8259457Z Get:18 http://azure.archive.ubuntu.com/ubuntu noble-security/main amd64 Packages [1263 kB]
+2026-12-03T18:54:27.9415233Z Get:19 http://azure.archive.ubuntu.com/ubuntu noble-security/main Translation-en [250 kB]
+2026-12-03T18:54:27.9480785Z Get:20 http://azure.archive.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1256 kB]
+2026-12-03T18:54:27.9540947Z Get:21 http://azure.archive.ubuntu.com/ubuntu noble-security/universe Translation-en [256 kB]
+2026-12-03T18:54:27.9568062Z Get:22 http://azure.archive.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [1916 kB]
+2026-12-03T18:54:27.9678364Z Get:23 http://azure.archive.ubuntu.com/ubuntu noble-security/restricted Translation-en [435 kB]
+2026-12-03T18:54:27.9756072Z Get:24 http://azure.archive.ubuntu.com/ubuntu noble-security/multiverse amd64 Packages [54.3 kB]
+2026-12-03T18:54:27.9771899Z Get:25 http://azure.archive.ubuntu.com/ubuntu noble-security/multiverse Translation-en [13.2 kB]
+2026-12-03T18:54:33.0229432Z Fetched 14.0 MB in 2s (8380 kB/s)
+2026-12-03T18:54:34.4698952Z Reading package lists...
+2026-12-03T18:54:35.0685662Z Reading package lists...
+2026-12-03T18:54:35.3606765Z Building dependency tree...
+2026-12-03T18:54:35.3616136Z Reading state information...
+2026-12-03T18:54:35.5156252Z libatk-bridge2.0-0t64 is already the newest version (2.52.0-1build1).
+2026-12-03T18:54:35.5157379Z libatk-bridge2.0-0t64 set to manually installed.
+2026-12-03T18:54:35.5158333Z libatk1.0-0t64 is already the newest version (2.52.0-1build1).
+2026-12-03T18:54:35.5159244Z libatk1.0-0t64 set to manually installed.
+2026-12-03T18:54:35.5160227Z libatspi2.0-0t64 is already the newest version (2.52.0-1build1).
+2026-12-03T18:54:35.5161178Z libatspi2.0-0t64 set to manually installed.
+2026-12-03T18:54:35.5161955Z libcairo2 is already the newest version (1.18.0-3build1).
+2026-12-03T18:54:35.5162737Z libcairo2 set to manually installed.
+2026-12-03T18:54:35.5163530Z libcups2t64 is already the newest version (2.4.7-1.2ubuntu7.14).
+2026-12-03T18:54:35.5164361Z libcups2t64 set to manually installed.
+2026-12-03T18:54:35.5165158Z libdbus-1-3 is already the newest version (1.14.10-4ubuntu4.1).
+2026-12-03T18:54:35.5166044Z libdbus-1-3 set to manually installed.
+2026-12-03T18:54:35.5166843Z libdrm2 is already the newest version (2.4.125-1ubuntu0.1~24.04.2).
+2026-12-03T18:54:35.5167704Z libdrm2 set to manually installed.
+2026-12-03T18:54:35.5168512Z libgbm1 is already the newest version (25.2.8-0ubuntu0.24.04.5).
+2026-12-03T18:54:35.5169338Z libgbm1 set to manually installed.
+2026-12-03T18:54:35.5170340Z libglib2.0-0t64 is already the newest version (2.80.0-6ubuntu3.10).
+2026-12-03T18:54:35.5171252Z libglib2.0-0t64 set to manually installed.
+2026-12-03T18:54:35.5172170Z libnspr4 is already the newest version (2:4.35-1.1build1).
+2026-12-03T18:54:35.5172975Z libnspr4 set to manually installed.
+2026-12-03T18:54:35.5173734Z libnss3 is already the newest version (2:3.98-1ubuntu0.3).
+2026-12-03T18:54:35.5174492Z libnss3 set to manually installed.
+2026-12-03T18:54:35.5175220Z libpango-1.0-0 is already the newest version (1.52.1+ds-1build1).
+2026-12-03T18:54:35.5175894Z libpango-1.0-0 set to manually installed.
+2026-12-03T18:54:35.5176399Z libx11-6 is already the newest version (2:1.8.7-1ubuntu0.1).
+2026-12-03T18:54:35.5176898Z libx11-6 set to manually installed.
+2026-12-03T18:54:35.5177797Z libxcb1 is already the newest version (1.15-1ubuntu2).
+2026-12-03T18:54:35.5178250Z libxcb1 set to manually installed.
+2026-12-03T18:54:35.5178721Z libxcomposite1 is already the newest version (1:0.4.5-1build3).
+2026-12-03T18:54:35.5179735Z libxcomposite1 set to manually installed.
+2026-12-03T18:54:35.5180670Z libxdamage1 is already the newest version (1:1.1.6-1build1).
+2026-12-03T18:54:35.5181241Z libxdamage1 set to manually installed.
+2026-12-03T18:54:35.5181760Z libxext6 is already the newest version (2:1.3.4-1build2).
+2026-12-03T18:54:35.5182325Z libxext6 set to manually installed.
+2026-12-03T18:54:35.5182890Z libxfixes3 is already the newest version (1:6.0.0-2build1).
+2026-12-03T18:54:35.5183457Z libxfixes3 set to manually installed.
+2026-12-03T18:54:35.5184077Z libxkbcommon0 is already the newest version (1.6.0-1build1).
+2026-12-03T18:54:35.5184645Z libxkbcommon0 set to manually installed.
+2026-12-03T18:54:35.5185161Z libxrandr2 is already the newest version (2:1.5.2-2build1).
+2026-12-03T18:54:35.5185728Z libxrandr2 set to manually installed.
+2026-12-03T18:54:35.5186226Z xvfb is already the newest version (2:21.1.12-1ubuntu1.9).
+2026-12-03T18:54:35.5186926Z fonts-noto-color-emoji is already the newest version (2.047-0ubuntu0.24.04.1).
+2026-12-03T18:54:35.5187686Z libfontconfig1 is already the newest version (2.15.0-1.1ubuntu2).
+2026-12-03T18:54:35.5188286Z libfontconfig1 set to manually installed.
+2026-12-03T18:54:35.5188954Z libfreetype6 is already the newest version (2.13.2+dfsg-1ubuntu0.2).
+2026-12-03T18:54:35.5189622Z libfreetype6 set to manually installed.
+2026-12-03T18:54:35.5190433Z fonts-liberation is already the newest version (1:2.1.5-3).
+2026-12-03T18:54:35.5191072Z fonts-liberation set to manually installed.
+2026-12-03T18:54:35.5191664Z The following additional packages will be installed:
+2026-12-03T18:54:35.5192909Z   libasound2-data xfonts-encodings xfonts-utils
+2026-12-03T18:54:35.5193465Z Suggested packages:
+2026-12-03T18:54:35.5193863Z   alsa-utils libasound2-plugins
+2026-12-03T18:54:35.5194299Z Recommended packages:
+2026-12-03T18:54:35.5194666Z   fonts-ipafont-mincho fonts-tlwg-loma alsa-ucm-conf alsa-topology-conf
+2026-12-03T18:54:35.5397941Z The following NEW packages will be installed:
+2026-12-03T18:54:35.5399199Z   fonts-freefont-ttf fonts-ipafont-gothic fonts-tlwg-loma-otf fonts-unifont
+2026-12-03T18:54:35.5404972Z   fonts-wqy-zenhei xfonts-cyrillic xfonts-encodings xfonts-scalable
+2026-12-03T18:54:35.5405884Z   xfonts-utils
+2026-12-03T18:54:35.5409213Z The following packages will be upgraded:
+2026-12-03T18:54:35.5415438Z   libasound2-data libasound2t64
+2026-12-03T18:54:35.5612996Z 2 upgraded, 9 newly installed, 0 to remove and 51 not upgraded.
+2026-12-03T18:54:35.5613910Z Need to get 21.5 MB of archives.
+2026-12-03T18:54:35.5614863Z After this operation, 79.5 MB of additional disk space will be used.
+2026-12-03T18:54:35.5615834Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+2026-12-03T18:54:35.5820552Z Get:2 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 fonts-ipafont-gothic all 00303-21ubuntu1 [3513 kB]
+2026-12-03T18:54:35.8102839Z Get:3 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 fonts-freefont-ttf all 20211204+svn4273-2 [5641 kB]
+2026-12-03T18:54:36.1476590Z Get:4 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 fonts-tlwg-loma-otf all 1:0.7.3-1 [107 kB]
+2026-12-03T18:54:36.1553405Z Get:5 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 fonts-unifont all 1:15.1.01-1build1 [2993 kB]
+2026-12-03T18:54:36.4127184Z Get:6 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 fonts-wqy-zenhei all 0.9.45-8 [7472 kB]
+2026-12-03T18:54:36.8571948Z Get:7 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libasound2t64 amd64 1.2.11-1ubuntu0.6 [397 kB]
+2026-12-03T18:54:36.8773158Z Get:8 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libasound2-data all 1.2.11-1ubuntu0.6 [21.8 kB]
+2026-12-03T18:54:36.8798229Z Get:9 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 xfonts-encodings all 1:1.0.5-0ubuntu2 [578 kB]
+2026-12-03T18:54:36.9099225Z Get:10 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 xfonts-utils amd64 1:7.7+6build3 [94.4 kB]
+2026-12-03T18:54:36.9156225Z Get:11 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 xfonts-cyrillic all 1:1.0.5+nmu1 [384 kB]
+2026-12-03T18:54:36.9348537Z Get:12 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 xfonts-scalable all 1:1.0.3-1.3 [304 kB]
+2026-12-03T18:54:37.3122083Z Fetched 21.5 MB in 1s (15.3 MB/s)
+2026-12-03T18:54:37.3498744Z Selecting previously unselected package fonts-ipafont-gothic.
+2026-12-03T18:54:37.3820902Z (Reading database ... 
+2026-12-03T18:54:37.3821865Z (Reading database ... 5%
+2026-12-03T18:54:37.3824086Z (Reading database ... 10%
+2026-12-03T18:54:37.3824766Z (Reading database ... 15%
+2026-12-03T18:54:37.3825412Z (Reading database ... 20%
+2026-12-03T18:54:37.3826024Z (Reading database ... 25%
+2026-12-03T18:54:37.3829027Z (Reading database ... 30%
+2026-12-03T18:54:37.3829651Z (Reading database ... 35%
+2026-12-03T18:54:37.3830449Z (Reading database ... 40%
+2026-12-03T18:54:37.3834051Z (Reading database ... 45%
+2026-12-03T18:54:37.3834666Z (Reading database ... 50%
+2026-12-03T18:54:37.3954511Z (Reading database ... 55%
+2026-12-03T18:54:37.5491218Z (Reading database ... 60%
+2026-12-03T18:54:37.7102508Z (Reading database ... 65%
+2026-12-03T18:54:37.8498756Z (Reading database ... 70%
+2026-12-03T18:54:38.0465679Z (Reading database ... 75%
+2026-12-03T18:54:38.2029045Z (Reading database ... 80%
+2026-12-03T18:54:38.4056392Z (Reading database ... 85%
+2026-12-03T18:54:38.6102020Z (Reading database ... 90%
+2026-12-03T18:54:38.7879067Z (Reading database ... 95%
+2026-12-03T18:54:38.7880383Z (Reading database ... 100%
+2026-12-03T18:54:38.7881279Z (Reading database ... 217194 files and directories currently installed.)
+2026-12-03T18:54:38.7928749Z Preparing to unpack .../00-fonts-ipafont-gothic_00303-21ubuntu1_all.deb ...
+2026-12-03T18:54:38.8051113Z Unpacking fonts-ipafont-gothic (00303-21ubuntu1) ...
+2026-12-03T18:54:39.0601480Z Selecting previously unselected package fonts-freefont-ttf.
+2026-12-03T18:54:39.0738879Z Preparing to unpack .../01-fonts-freefont-ttf_20211204+svn4273-2_all.deb ...
+2026-12-03T18:54:39.0761301Z Unpacking fonts-freefont-ttf (20211204+svn4273-2) ...
+2026-12-03T18:54:39.1761286Z Selecting previously unselected package fonts-tlwg-loma-otf.
+2026-12-03T18:54:39.1898238Z Preparing to unpack .../02-fonts-tlwg-loma-otf_1%3a0.7.3-1_all.deb ...
+2026-12-03T18:54:39.1911362Z Unpacking fonts-tlwg-loma-otf (1:0.7.3-1) ...
+2026-12-03T18:54:39.2170413Z Selecting previously unselected package fonts-unifont.
+2026-12-03T18:54:39.2323246Z Preparing to unpack .../03-fonts-unifont_1%3a15.1.01-1build1_all.deb ...
+2026-12-03T18:54:39.2333612Z Unpacking fonts-unifont (1:15.1.01-1build1) ...
+2026-12-03T18:54:39.3566184Z Selecting previously unselected package fonts-wqy-zenhei.
+2026-12-03T18:54:39.3719998Z Preparing to unpack .../04-fonts-wqy-zenhei_0.9.45-8_all.deb ...
+2026-12-03T18:54:39.3846518Z Unpacking fonts-wqy-zenhei (0.9.45-8) ...
+2026-12-03T18:54:39.9061482Z Preparing to unpack .../05-libasound2t64_1.2.11-1ubuntu0.6_amd64.deb ...
+2026-12-03T18:54:39.9101197Z Unpacking libasound2t64:amd64 (1.2.11-1ubuntu0.6) over (1.2.11-1ubuntu0.5) ...
+2026-12-03T18:54:39.9624728Z Preparing to unpack .../06-libasound2-data_1.2.11-1ubuntu0.6_all.deb ...
+2026-12-03T18:54:39.9649327Z Unpacking libasound2-data (1.2.11-1ubuntu0.6) over (1.2.11-1ubuntu0.5) ...
+2026-12-03T18:54:40.0130202Z Selecting previously unselected package xfonts-encodings.
+2026-12-03T18:54:40.0291071Z Preparing to unpack .../07-xfonts-encodings_1%3a1.0.5-0ubuntu2_all.deb ...
+2026-12-03T18:54:40.0332776Z Unpacking xfonts-encodings (1:1.0.5-0ubuntu2) ...
+2026-12-03T18:54:40.0723942Z Selecting previously unselected package xfonts-utils.
+2026-12-03T18:54:40.0887626Z Preparing to unpack .../08-xfonts-utils_1%3a7.7+6build3_amd64.deb ...
+2026-12-03T18:54:40.0900852Z Unpacking xfonts-utils (1:7.7+6build3) ...
+2026-12-03T18:54:40.1330890Z Selecting previously unselected package xfonts-cyrillic.
+2026-12-03T18:54:40.1481655Z Preparing to unpack .../09-xfonts-cyrillic_1%3a1.0.5+nmu1_all.deb ...
+2026-12-03T18:54:40.1490561Z Unpacking xfonts-cyrillic (1:1.0.5+nmu1) ...
+2026-12-03T18:54:40.1890527Z Selecting previously unselected package xfonts-scalable.
+2026-12-03T18:54:40.2041116Z Preparing to unpack .../10-xfonts-scalable_1%3a1.0.3-1.3_all.deb ...
+2026-12-03T18:54:40.2052836Z Unpacking xfonts-scalable (1:1.0.3-1.3) ...
+2026-12-03T18:54:40.2553993Z Setting up fonts-wqy-zenhei (0.9.45-8) ...
+2026-12-03T18:54:40.2694652Z Setting up fonts-freefont-ttf (20211204+svn4273-2) ...
+2026-12-03T18:54:40.2720953Z Setting up libasound2-data (1.2.11-1ubuntu0.6) ...
+2026-12-03T18:54:40.2745577Z Setting up libasound2t64:amd64 (1.2.11-1ubuntu0.6) ...
+2026-12-03T18:54:40.2769720Z Setting up fonts-tlwg-loma-otf (1:0.7.3-1) ...
+2026-12-03T18:54:40.2790890Z Setting up xfonts-encodings (1:1.0.5-0ubuntu2) ...
+2026-12-03T18:54:40.2811188Z Setting up fonts-ipafont-gothic (00303-21ubuntu1) ...
+2026-12-03T18:54:40.2887526Z update-alternatives: using /usr/share/fonts/opentype/ipafont-gothic/ipag.ttf to provide /usr/share/fonts/truetype/fonts-japanese-gothic.ttf (fonts-japanese-gothic.ttf) in auto mode
+2026-12-03T18:54:40.2912395Z Setting up fonts-unifont (1:15.1.01-1build1) ...
+2026-12-03T18:54:40.2935351Z Setting up xfonts-utils (1:7.7+6build3) ...
+2026-12-03T18:54:40.2983622Z Setting up xfonts-cyrillic (1:1.0.5+nmu1) ...
+2026-12-03T18:54:40.3300441Z Setting up xfonts-scalable (1:1.0.3-1.3) ...
+2026-12-03T18:54:40.3602719Z Processing triggers for libc-bin (2.39-0ubuntu8.12) ...
+2026-12-03T18:54:40.3964965Z Processing triggers for man-db (2.12.0-4build2) ...
+2026-12-03T18:54:40.3990856Z Not building database; man-db/auto-update is not 'true'.
+2026-12-03T18:54:40.4007788Z Processing triggers for fontconfig (2.15.0-1.1ubuntu2) ...
+2026-12-03T18:54:41.1864842Z 
+2026-12-03T18:54:41.1865759Z Running kernel seems to be up-to-date.
+2026-12-03T18:54:41.1866335Z 
+2026-12-03T18:54:41.1866648Z No services need to be restarted.
+2026-12-03T18:54:41.1867125Z 
+2026-12-03T18:54:41.1867414Z No containers need to be restarted.
+2026-12-03T18:54:41.1867862Z 
+2026-12-03T18:54:41.1868214Z No user sessions are running outdated binaries.
+2026-12-03T18:54:41.1868687Z 
+2026-12-03T18:54:41.1869134Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+2026-12-03T18:54:42.3566436Z Downloading Chrome for Testing 159.0.8154.6 (playwright chromium v1255) from https://cdn.playwright.dev/builds/cft/159.0.8154.6/linux64/chrome-linux64.zip
+2026-12-03T18:54:42.8536108Z |                                                                                |   0% of 199.3 MiB
+2026-12-03T18:54:43.1598802Z |■■■■■■■■                                                                        |  10% of 199.3 MiB
+2026-12-03T18:54:43.2619566Z |■■■■■■■■■■■■■■■■                                                                |  20% of 199.3 MiB
+2026-12-03T18:54:43.3536191Z |■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 199.3 MiB
+2026-12-03T18:54:43.4514856Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 199.3 MiB
+2026-12-03T18:54:43.6321152Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 199.3 MiB
+2026-12-03T18:54:43.7236811Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 199.3 MiB
+2026-12-03T18:54:43.8157403Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 199.3 MiB
+2026-12-03T18:54:43.9121346Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 199.3 MiB
+2026-12-03T18:54:44.0331668Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 199.3 MiB
+2026-12-03T18:54:44.1781608Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 199.3 MiB
+2026-12-03T18:54:48.4801302Z Chrome for Testing 159.0.8154.6 (playwright chromium v1255) downloaded to /home/runner/.cache/ms-playwright/chromium-1255
+2026-12-03T18:54:48.4805752Z Downloading FFmpeg (playwright ffmpeg v1013) from https://cdn.playwright.dev/dbazure/download/playwright/builds/ffmpeg/1013/ffmpeg-linux.zip
+2026-12-03T18:54:48.8759249Z |                                                                                |   0% of 2.2 MiB
+2026-12-03T18:54:48.8793498Z |■■■■■■■■                                                                        |  10% of 2.2 MiB
+2026-12-03T18:54:48.8819711Z |■■■■■■■■■■■■■■■■                                                                |  20% of 2.2 MiB
+2026-12-03T18:54:48.8844825Z |■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 2.2 MiB
+2026-12-03T18:54:48.8868872Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 2.2 MiB
+2026-12-03T18:54:48.8882365Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 2.2 MiB
+2026-12-03T18:54:48.8898331Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 2.2 MiB
+2026-12-03T18:54:48.8941069Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 2.2 MiB
+2026-12-03T18:54:48.8942611Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 2.2 MiB
+2026-12-03T18:54:48.8984740Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 2.2 MiB
+2026-12-03T18:54:48.8987855Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 2.2 MiB
+2026-12-03T18:54:48.9756975Z FFmpeg (playwright ffmpeg v1013) downloaded to /home/runner/.cache/ms-playwright/ffmpeg-1013
+2026-12-03T18:54:48.9761074Z Downloading Chrome Headless Shell 159.0.8154.6 (playwright chromium-headless-shell v1255) from https://cdn.playwright.dev/builds/cft/159.0.8154.6/linux64/chrome-headless-shell-linux64.zip
+2026-12-03T18:54:49.4637274Z |                                                                                |   0% of 125.7 MiB
+2026-12-03T18:54:49.6870884Z |■■■■■■■■                                                                        |  10% of 125.7 MiB
+2026-12-03T18:54:49.7756381Z |■■■■■■■■■■■■■■■■                                                                |  20% of 125.7 MiB
+2026-12-03T18:54:49.8605815Z |■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 125.7 MiB
+2026-12-03T18:54:49.9206287Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 125.7 MiB
+2026-12-03T18:54:50.0174622Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 125.7 MiB
+2026-12-03T18:54:50.1425610Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 125.7 MiB
+2026-12-03T18:54:50.2038141Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 125.7 MiB
+2026-12-03T18:54:50.2631442Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 125.7 MiB
+2026-12-03T18:54:50.3422022Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 125.7 MiB
+2026-12-03T18:54:50.3889117Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 125.7 MiB
+2026-12-03T18:54:53.4988872Z Chrome Headless Shell 159.0.8154.6 (playwright chromium-headless-shell v1255) downloaded to /home/runner/.cache/ms-playwright/chromium_headless_shell-1255
+2026-12-03T18:54:53.5267355Z ##[group]Run command -v ffmpeg && command -v ffprobe && command -v xvfb-run || (sudo apt-get update && sudo apt-get install -y ffmpeg xvfb)
+2026-12-03T18:54:53.5268315Z [36;1mcommand -v ffmpeg && command -v ffprobe && command -v xvfb-run || (sudo apt-get update && sudo apt-get install -y ffmpeg xvfb)[0m
+2026-12-03T18:54:53.5311086Z shell: /usr/bin/bash -e {0}
+2026-12-03T18:54:53.5311355Z env:
+2026-12-03T18:54:53.5311652Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-03T18:54:53.5312153Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-03T18:54:53.5312627Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-03T18:54:53.5313050Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-03T18:54:53.5313465Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-03T18:54:53.5313885Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-03T18:54:53.5314237Z ##[endgroup]
+2026-12-03T18:54:53.6634505Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+2026-12-03T18:54:53.7401335Z Hit:6 https://packages.microsoft.com/ubuntu/24.04/prod noble InRelease
+2026-12-03T18:54:53.7411832Z Hit:2 http://azure.archive.ubuntu.com/ubuntu noble InRelease
+2026-12-03T18:54:53.7422964Z Hit:3 http://azure.archive.ubuntu.com/ubuntu noble-updates InRelease
+2026-12-03T18:54:53.7424000Z Hit:4 http://azure.archive.ubuntu.com/ubuntu noble-backports InRelease
+2026-12-03T18:54:53.7451933Z Hit:5 http://azure.archive.ubuntu.com/ubuntu noble-security InRelease
+2026-12-03T18:54:55.7187427Z Reading package lists...
+2026-12-03T18:54:55.7591404Z Reading package lists...
+2026-12-03T18:54:56.0565172Z Building dependency tree...
+2026-12-03T18:54:56.0571525Z Reading state information...
+2026-12-03T18:54:56.2196066Z xvfb is already the newest version (2:21.1.12-1ubuntu1.9).
+2026-12-03T18:54:56.2197268Z The following additional packages will be installed:
+2026-12-03T18:54:56.2198789Z   i965-va-driver intel-media-va-driver libaacs0 libass9 libasyncns0
+2026-12-03T18:54:56.2200369Z   libavc1394-0 libavcodec60 libavdevice60 libavfilter9 libavformat60
+2026-12-03T18:54:56.2201749Z   libavutil58 libbdplus0 libblas3 libbluray2 libbs2b0 libcaca0
+2026-12-03T18:54:56.2202951Z   libcdio-cdda2t64 libcdio-paranoia2t64 libcdio19t64 libchromaprint1 libcjson1
+2026-12-03T18:54:56.2204466Z   libcodec2-1.2 libdav1d7 libdc1394-25 libdecor-0-0 libdecor-0-plugin-1-gtk
+2026-12-03T18:54:56.2205694Z   libflac12t64 libflite1 libgme0 libgsm1 libhwy1t64 libiec61883-0 libigdgmm12
+2026-12-03T18:54:56.2207877Z   libjack-jackd2-0 libjxl0.7 liblapack3 liblilv-0-0 libmbedcrypto7t64
+2026-12-03T18:54:56.2209224Z   libmp3lame0 libmpg123-0t64 libmysofa1 libopenal-data libopenal1
+2026-12-03T18:54:56.2217969Z   libopenmpt0t64 libopus0 libplacebo338 libpocketsphinx3 libpostproc57
+2026-12-03T18:54:56.2219246Z   libpulse0 librav1e0 libraw1394-11 librist4 librsvg2-2 librsvg2-common
+2026-12-03T18:54:56.2221150Z   librubberband2 libsamplerate0 libsdl2-2.0-0 libserd-0-0 libshine3
+2026-12-03T18:54:56.2222400Z   libsndfile1 libsndio7.0 libsord-0-0 libsoxr0 libspeex1 libsphinxbase3t64
+2026-12-03T18:54:56.2223989Z   libsratom-0-0 libsrt1.5-gnutls libssh-gcrypt-4 libsvtav1enc1d1
+2026-12-03T18:54:56.2230893Z   libswresample4 libswscale7 libtheora0 libtwolame0 libudfread0 libunibreak5
+2026-12-03T18:54:56.2231869Z   libva-drm2 libva-x11-2 libva2 libvdpau1 libvidstab1.1 libvorbisenc2 libvpl2
+2026-12-03T18:54:56.2232788Z   libvpx9 libx264-164 libx265-199 libxcb-shape0 libxv1 libxvidcore4 libzimg2
+2026-12-03T18:54:56.2233740Z   libzix-0-0 libzvbi-common libzvbi0t64 mesa-va-drivers mesa-vdpau-drivers
+2026-12-03T18:54:56.2234635Z   ocl-icd-libopencl1 pocketsphinx-en-us va-driver-all vdpau-driver-all
+2026-12-03T18:54:56.2235344Z Suggested packages:
+2026-12-03T18:54:56.2235939Z   ffmpeg-doc i965-va-driver-shaders libcuda1 libnvcuvid1 libnvidia-encode1
+2026-12-03T18:54:56.2236831Z   libbluray-bdj jackd2 libportaudio2 opus-tools pulseaudio libraw1394-doc
+2026-12-03T18:54:56.2238113Z   librsvg2-bin serdi sndiod sordi speex opencl-icd libvdpau-va-gl1
+2026-12-03T18:54:56.2646113Z The following NEW packages will be installed:
+2026-12-03T18:54:56.2649502Z   ffmpeg i965-va-driver intel-media-va-driver libaacs0 libass9 libasyncns0
+2026-12-03T18:54:56.2650873Z   libavc1394-0 libavcodec60 libavdevice60 libavfilter9 libavformat60
+2026-12-03T18:54:56.2651950Z   libavutil58 libbdplus0 libblas3 libbluray2 libbs2b0 libcaca0
+2026-12-03T18:54:56.2653059Z   libcdio-cdda2t64 libcdio-paranoia2t64 libcdio19t64 libchromaprint1 libcjson1
+2026-12-03T18:54:56.2654219Z   libcodec2-1.2 libdav1d7 libdc1394-25 libdecor-0-0 libdecor-0-plugin-1-gtk
+2026-12-03T18:54:56.2655366Z   libflac12t64 libflite1 libgme0 libgsm1 libhwy1t64 libiec61883-0 libigdgmm12
+2026-12-03T18:54:56.2656654Z   libjack-jackd2-0 libjxl0.7 liblapack3 liblilv-0-0 libmbedcrypto7t64
+2026-12-03T18:54:56.2657872Z   libmp3lame0 libmpg123-0t64 libmysofa1 libopenal-data libopenal1
+2026-12-03T18:54:56.2659140Z   libopenmpt0t64 libopus0 libplacebo338 libpocketsphinx3 libpostproc57
+2026-12-03T18:54:56.2660161Z   libpulse0 librav1e0 libraw1394-11 librist4 librsvg2-2 librsvg2-common
+2026-12-03T18:54:56.2685233Z   librubberband2 libsamplerate0 libsdl2-2.0-0 libserd-0-0 libshine3
+2026-12-03T18:54:56.2686528Z   libsndfile1 libsndio7.0 libsord-0-0 libsoxr0 libspeex1 libsphinxbase3t64
+2026-12-03T18:54:56.2687957Z   libsratom-0-0 libsrt1.5-gnutls libssh-gcrypt-4 libsvtav1enc1d1
+2026-12-03T18:54:56.2689285Z   libswresample4 libswscale7 libtheora0 libtwolame0 libudfread0 libunibreak5
+2026-12-03T18:54:56.2693363Z   libva-drm2 libva-x11-2 libva2 libvdpau1 libvidstab1.1 libvorbisenc2 libvpl2
+2026-12-03T18:54:56.2696188Z   libvpx9 libx264-164 libx265-199 libxcb-shape0 libxv1 libxvidcore4 libzimg2
+2026-12-03T18:54:56.2697107Z   libzix-0-0 libzvbi-common libzvbi0t64 mesa-va-drivers mesa-vdpau-drivers
+2026-12-03T18:54:56.2698016Z   ocl-icd-libopencl1 pocketsphinx-en-us va-driver-all vdpau-driver-all
+2026-12-03T18:54:56.2900416Z 0 upgraded, 99 newly installed, 0 to remove and 51 not upgraded.
+2026-12-03T18:54:56.2901601Z Need to get 94.1 MB of archives.
+2026-12-03T18:54:56.2902940Z After this operation, 227 MB of additional disk space will be used.
+2026-12-03T18:54:56.2905561Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+2026-12-03T18:54:56.3083384Z Get:2 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 libva2 amd64 2.20.0-2ubuntu0.2 [66.4 kB]
+2026-12-03T18:54:56.3120336Z Get:3 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 libva-drm2 amd64 2.20.0-2ubuntu0.2 [7124 B]
+2026-12-03T18:54:56.3128532Z Get:4 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 libva-x11-2 amd64 2.20.0-2ubuntu0.2 [12.0 kB]
+2026-12-03T18:54:56.3142269Z Get:5 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libvdpau1 amd64 1.5-2build1 [27.8 kB]
+2026-12-03T18:54:56.3153323Z Get:6 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libvpl2 amd64 2023.3.0-1build1 [99.8 kB]
+2026-12-03T18:54:56.3170651Z Get:7 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 ocl-icd-libopencl1 amd64 2.3.2-1build1 [38.5 kB]
+2026-12-03T18:54:56.3185638Z Get:8 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libavutil58 amd64 7:6.1.1-3ubuntu5 [401 kB]
+2026-12-03T18:54:56.3246144Z Get:9 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libcodec2-1.2 amd64 1.2.0-2build1 [8998 kB]
+2026-12-03T18:54:56.3815596Z Get:10 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libdav1d7 amd64 1.4.1-1build1 [604 kB]
+2026-12-03T18:54:56.3884260Z Get:11 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libgsm1 amd64 1.0.22-1build1 [27.8 kB]
+2026-12-03T18:54:56.3897612Z Get:12 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libhwy1t64 amd64 1.0.7-8.1build1 [584 kB]
+2026-12-03T18:54:56.3947556Z Get:13 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 libjxl0.7 amd64 0.7.0-10.2ubuntu6.1 [1001 kB]
+2026-12-03T18:54:56.4084002Z Get:14 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libmp3lame0 amd64 3.100-6build1 [142 kB]
+2026-12-03T18:54:56.4112206Z Get:15 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libopus0 amd64 1.4-1build1 [208 kB]
+2026-12-03T18:54:56.4161024Z Get:16 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 librav1e0 amd64 0.7.1-2 [1022 kB]
+2026-12-03T18:54:56.4497126Z Get:17 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 librsvg2-2 amd64 2.58.0+dfsg-1ubuntu0.1 [2141 kB]
+2026-12-03T18:54:56.4736320Z Get:18 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libshine3 amd64 3.1.1-2build1 [23.2 kB]
+2026-12-03T18:54:56.4750022Z Get:19 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libspeex1 amd64 1.2.1-2ubuntu2.24.04.2 [59.8 kB]
+2026-12-03T18:54:56.5178228Z Get:20 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libsvtav1enc1d1 amd64 1.7.0+dfsg-2build1 [2425 kB]
+2026-12-03T18:54:56.5341376Z Get:21 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libsoxr0 amd64 0.1.3-4build3 [80.0 kB]
+2026-12-03T18:54:56.5356128Z Get:22 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libswresample4 amd64 7:6.1.1-3ubuntu5 [63.8 kB]
+2026-12-03T18:54:56.5368633Z Get:23 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libtheora0 amd64 1.1.1+dfsg.1-16.1build3 [211 kB]
+2026-12-03T18:54:56.5400178Z Get:24 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libtwolame0 amd64 0.4.0-2build3 [52.3 kB]
+2026-12-03T18:54:56.5416759Z Get:25 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libvorbisenc2 amd64 1.3.7-1build3 [80.8 kB]
+2026-12-03T18:54:56.5432378Z Get:26 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libvpx9 amd64 1.14.0-1ubuntu2.3 [1143 kB]
+2026-12-03T18:54:56.5513875Z Get:27 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libx264-164 amd64 2:0.164.3108+git31e19f9-1 [604 kB]
+2026-12-03T18:54:56.5558053Z Get:28 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libx265-199 amd64 3.5-2build1 [1226 kB]
+2026-12-03T18:54:56.5644121Z Get:29 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libxvidcore4 amd64 2:1.3.7-1build1 [219 kB]
+2026-12-03T18:54:56.5668271Z Get:30 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libzvbi-common all 0.2.42-2 [42.4 kB]
+2026-12-03T18:54:56.5682938Z Get:31 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libzvbi0t64 amd64 0.2.42-2 [261 kB]
+2026-12-03T18:54:56.5711278Z Get:32 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libavcodec60 amd64 7:6.1.1-3ubuntu5 [5851 kB]
+2026-12-03T18:54:56.6975699Z Get:33 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libraw1394-11 amd64 2.1.2-2build3 [26.2 kB]
+2026-12-03T18:54:56.6984846Z Get:34 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libavc1394-0 amd64 0.5.4-5build3 [15.4 kB]
+2026-12-03T18:54:56.6995418Z Get:35 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libunibreak5 amd64 5.1-2build1 [25.0 kB]
+2026-12-03T18:54:56.7006665Z Get:36 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libass9 amd64 1:0.17.1-2build1 [104 kB]
+2026-12-03T18:54:56.7025964Z Get:37 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libudfread0 amd64 1.1.2-1build1 [19.0 kB]
+2026-12-03T18:54:56.7042595Z Get:38 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libbluray2 amd64 1:1.3.4-1build1 [159 kB]
+2026-12-03T18:54:56.7497766Z Get:39 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libchromaprint1 amd64 1.5.1-5 [30.5 kB]
+2026-12-03T18:54:56.7511076Z Get:40 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libgme0 amd64 0.6.3-7build1 [134 kB]
+2026-12-03T18:54:56.7528836Z Get:41 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libmpg123-0t64 amd64 1.32.5-1ubuntu1.1 [169 kB]
+2026-12-03T18:54:56.7551191Z Get:42 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libopenmpt0t64 amd64 0.7.3-1.1build3 [647 kB]
+2026-12-03T18:54:56.7606962Z Get:43 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libcjson1 amd64 1.7.17-1 [24.8 kB]
+2026-12-03T18:54:56.7622167Z Get:44 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libmbedcrypto7t64 amd64 2.28.8-1 [209 kB]
+2026-12-03T18:54:56.7646210Z Get:45 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 librist4 amd64 0.2.10+dfsg-2 [74.9 kB]
+2026-12-03T18:54:56.7662648Z Get:46 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libsrt1.5-gnutls amd64 1.5.3-1build2 [316 kB]
+2026-12-03T18:54:56.7692894Z Get:47 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libssh-gcrypt-4 amd64 0.10.6-2ubuntu0.6 [227 kB]
+2026-12-03T18:54:56.7737918Z Get:48 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libavformat60 amd64 7:6.1.1-3ubuntu5 [1153 kB]
+2026-12-03T18:54:56.7815593Z Get:49 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libbs2b0 amd64 3.1.0+dfsg-7build1 [10.6 kB]
+2026-12-03T18:54:56.7831033Z Get:50 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libflite1 amd64 2.2-6build3 [13.6 MB]
+2026-12-03T18:54:56.8719490Z Get:51 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libserd-0-0 amd64 0.32.2-1 [43.6 kB]
+2026-12-03T18:54:56.8729722Z Get:52 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libzix-0-0 amd64 0.4.2-2build1 [23.6 kB]
+2026-12-03T18:54:56.8741146Z Get:53 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libsord-0-0 amd64 0.16.16-2build1 [15.8 kB]
+2026-12-03T18:54:56.8756155Z Get:54 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libsratom-0-0 amd64 0.6.16-1build1 [17.3 kB]
+2026-12-03T18:54:56.8765956Z Get:55 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 liblilv-0-0 amd64 0.24.22-1build1 [41.0 kB]
+2026-12-03T18:54:56.8781249Z Get:56 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libmysofa1 amd64 1.3.2+dfsg-2ubuntu2 [1158 kB]
+2026-12-03T18:54:56.8934550Z Get:57 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libplacebo338 amd64 6.338.2-2build1 [2654 kB]
+2026-12-03T18:54:57.0259795Z Get:58 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libblas3 amd64 3.12.0-3build1.1 [238 kB]
+2026-12-03T18:54:57.0286952Z Get:59 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 liblapack3 amd64 3.12.0-3build1.1 [2646 kB]
+2026-12-03T18:54:57.0858614Z Get:60 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libasyncns0 amd64 0.8-6build4 [11.3 kB]
+2026-12-03T18:54:57.0871280Z Get:61 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libflac12t64 amd64 1.4.3+ds-2.1ubuntu2 [197 kB]
+2026-12-03T18:54:57.0891764Z Get:62 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libsndfile1 amd64 1.2.2-1ubuntu5.24.04.2 [209 kB]
+2026-12-03T18:54:57.0923637Z Get:63 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libpulse0 amd64 1:16.1+dfsg1-2ubuntu10.1 [292 kB]
+2026-12-03T18:54:57.0954075Z Get:64 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libsphinxbase3t64 amd64 0.8+5prealpha+1-17build2 [126 kB]
+2026-12-03T18:54:57.0973616Z Get:65 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libpocketsphinx3 amd64 0.8.0+real5prealpha+1-15ubuntu5 [133 kB]
+2026-12-03T18:54:57.0994491Z Get:66 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libpostproc57 amd64 7:6.1.1-3ubuntu5 [49.9 kB]
+2026-12-03T18:54:57.1010664Z Get:67 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libsamplerate0 amd64 0.2.2-4build1 [1344 kB]
+2026-12-03T18:54:57.1115875Z Get:68 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 librubberband2 amd64 3.3.0+dfsg-2build1 [130 kB]
+2026-12-03T18:54:57.1134229Z Get:69 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libswscale7 amd64 7:6.1.1-3ubuntu5 [193 kB]
+2026-12-03T18:54:57.1155297Z Get:70 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libvidstab1.1 amd64 1.1.0-2build1 [38.5 kB]
+2026-12-03T18:54:57.1172523Z Get:71 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libzimg2 amd64 3.0.5+ds1-1build1 [254 kB]
+2026-12-03T18:54:57.1204792Z Get:72 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libavfilter9 amd64 7:6.1.1-3ubuntu5 [4235 kB]
+2026-12-03T18:54:57.1497079Z Get:73 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libcaca0 amd64 0.99.beta20-4ubuntu0.2 [209 kB]
+2026-12-03T18:54:57.1531858Z Get:74 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libcdio19t64 amd64 2.1.0-4.1ubuntu1.2 [62.4 kB]
+2026-12-03T18:54:57.1541908Z Get:75 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libcdio-cdda2t64 amd64 10.2+2.0.1-1.1build2 [16.5 kB]
+2026-12-03T18:54:57.1977938Z Get:76 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libcdio-paranoia2t64 amd64 10.2+2.0.1-1.1build2 [16.6 kB]
+2026-12-03T18:54:57.1991068Z Get:77 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libdc1394-25 amd64 2.2.6-4build1 [90.1 kB]
+2026-12-03T18:54:57.2019480Z Get:78 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libiec61883-0 amd64 1.2.0-6build1 [24.5 kB]
+2026-12-03T18:54:57.2027857Z Get:79 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libjack-jackd2-0 amd64 1.9.21~dfsg-3ubuntu3 [289 kB]
+2026-12-03T18:54:57.2055242Z Get:80 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libopenal-data all 1:1.23.1-4build1 [161 kB]
+2026-12-03T18:54:57.2074606Z Get:81 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libsndio7.0 amd64 1.9.0-0.3build3 [29.6 kB]
+2026-12-03T18:54:57.2088761Z Get:82 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libopenal1 amd64 1:1.23.1-4build1 [540 kB]
+2026-12-03T18:54:57.2202723Z Get:83 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libdecor-0-0 amd64 0.2.2-1build2 [16.5 kB]
+2026-12-03T18:54:57.2214636Z Get:84 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libsdl2-2.0-0 amd64 2.30.0+dfsg-1ubuntu3.1 [686 kB]
+2026-12-03T18:54:57.2265584Z Get:85 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libxcb-shape0 amd64 1.15-1ubuntu2 [6100 B]
+2026-12-03T18:54:57.2274179Z Get:86 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libxv1 amd64 2:1.0.11-1.1build1 [10.7 kB]
+2026-12-03T18:54:57.2284507Z Get:87 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libavdevice60 amd64 7:6.1.1-3ubuntu5 [82.3 kB]
+2026-12-03T18:54:57.2300793Z Get:88 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 ffmpeg amd64 7:6.1.1-3ubuntu5 [1879 kB]
+2026-12-03T18:54:57.2434540Z Get:89 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 libigdgmm12 amd64 22.3.17+ds1-1ubuntu1 [145 kB]
+2026-12-03T18:54:57.2456711Z Get:90 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 intel-media-va-driver amd64 24.1.0+dfsg1-1ubuntu0.2 [3163 kB]
+2026-12-03T18:54:57.2674862Z Get:91 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libaacs0 amd64 0.11.1-2build1 [62.9 kB]
+2026-12-03T18:54:57.2688919Z Get:92 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libbdplus0 amd64 0.2.0-3build1 [52.2 kB]
+2026-12-03T18:54:57.2707673Z Get:93 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libdecor-0-plugin-1-gtk amd64 0.2.2-1build2 [22.2 kB]
+2026-12-03T18:54:57.2717819Z Get:94 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 librsvg2-common amd64 2.58.0+dfsg-1ubuntu0.1 [11.8 kB]
+2026-12-03T18:54:57.3136660Z Get:95 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 mesa-va-drivers amd64 25.2.8-0ubuntu0.24.04.5 [6790 B]
+2026-12-03T18:54:57.3147115Z Get:96 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 mesa-vdpau-drivers amd64 25.2.8-0ubuntu0.24.04.5 [23.5 kB]
+2026-12-03T18:54:57.3162639Z Get:97 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 i965-va-driver amd64 2.4.1+dfsg1-1ubuntu0.2 [332 kB]
+2026-12-03T18:54:57.3287545Z Get:98 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 va-driver-all amd64 2.20.0-2ubuntu0.2 [5014 B]
+2026-12-03T18:54:57.3299226Z Get:99 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 vdpau-driver-all amd64 1.5-2build1 [4414 B]
+2026-12-03T18:54:57.3309423Z Get:100 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 pocketsphinx-en-us all 0.8.0+real5prealpha+1-15ubuntu5 [27.4 MB]
+2026-12-03T18:54:58.2309644Z Fetched 94.1 MB in 2s (60.3 MB/s)
+2026-12-03T18:54:58.2561529Z Selecting previously unselected package libva2:amd64.
+2026-12-03T18:54:58.2611725Z (Reading database ... 
+2026-12-03T18:54:58.2613466Z (Reading database ... 5%
+2026-12-03T18:54:58.2614642Z (Reading database ... 10%
+2026-12-03T18:54:58.2615524Z (Reading database ... 15%
+2026-12-03T18:54:58.2616467Z (Reading database ... 20%
+2026-12-03T18:54:58.2617462Z (Reading database ... 25%
+2026-12-03T18:54:58.2618314Z (Reading database ... 30%
+2026-12-03T18:54:58.2619192Z (Reading database ... 35%
+2026-12-03T18:54:58.2620383Z (Reading database ... 40%
+2026-12-03T18:54:58.2621252Z (Reading database ... 45%
+2026-12-03T18:54:58.2622141Z (Reading database ... 50%
+2026-12-03T18:54:58.2637786Z (Reading database ... 55%
+2026-12-03T18:54:58.2675863Z (Reading database ... 60%
+2026-12-03T18:54:58.2705629Z (Reading database ... 65%
+2026-12-03T18:54:58.2735548Z (Reading database ... 70%
+2026-12-03T18:54:58.2754894Z (Reading database ... 75%
+2026-12-03T18:54:58.2918237Z (Reading database ... 80%
+2026-12-03T18:54:58.3081996Z (Reading database ... 85%
+2026-12-03T18:54:58.3182370Z (Reading database ... 90%
+2026-12-03T18:54:58.3463173Z (Reading database ... 95%
+2026-12-03T18:54:58.3464424Z (Reading database ... 100%
+2026-12-03T18:54:58.3465481Z (Reading database ... 217461 files and directories currently installed.)
+2026-12-03T18:54:58.3513418Z Preparing to unpack .../00-libva2_2.20.0-2ubuntu0.2_amd64.deb ...
+2026-12-03T18:54:58.3540589Z Unpacking libva2:amd64 (2.20.0-2ubuntu0.2) ...
+2026-12-03T18:54:58.3801801Z Selecting previously unselected package libva-drm2:amd64.
+2026-12-03T18:54:58.3948859Z Preparing to unpack .../01-libva-drm2_2.20.0-2ubuntu0.2_amd64.deb ...
+2026-12-03T18:54:58.3957496Z Unpacking libva-drm2:amd64 (2.20.0-2ubuntu0.2) ...
+2026-12-03T18:54:58.4220084Z Selecting previously unselected package libva-x11-2:amd64.
+2026-12-03T18:54:58.4364709Z Preparing to unpack .../02-libva-x11-2_2.20.0-2ubuntu0.2_amd64.deb ...
+2026-12-03T18:54:58.4390801Z Unpacking libva-x11-2:amd64 (2.20.0-2ubuntu0.2) ...
+2026-12-03T18:54:58.4637814Z Selecting previously unselected package libvdpau1:amd64.
+2026-12-03T18:54:58.4815655Z Preparing to unpack .../03-libvdpau1_1.5-2build1_amd64.deb ...
+2026-12-03T18:54:58.5962997Z Unpacking libvdpau1:amd64 (1.5-2build1) ...
+2026-12-03T18:54:58.6237018Z Selecting previously unselected package libvpl2.
+2026-12-03T18:54:58.6387763Z Preparing to unpack .../04-libvpl2_2023.3.0-1build1_amd64.deb ...
+2026-12-03T18:54:58.6401111Z Unpacking libvpl2 (2023.3.0-1build1) ...
+2026-12-03T18:54:58.6704880Z Selecting previously unselected package ocl-icd-libopencl1:amd64.
+2026-12-03T18:54:58.6855387Z Preparing to unpack .../05-ocl-icd-libopencl1_2.3.2-1build1_amd64.deb ...
+2026-12-03T18:54:58.6866997Z Unpacking ocl-icd-libopencl1:amd64 (2.3.2-1build1) ...
+2026-12-03T18:54:58.7180487Z Selecting previously unselected package libavutil58:amd64.
+2026-12-03T18:54:58.7328941Z Preparing to unpack .../06-libavutil58_7%3a6.1.1-3ubuntu5_amd64.deb ...
+2026-12-03T18:54:58.7339098Z Unpacking libavutil58:amd64 (7:6.1.1-3ubuntu5) ...
+2026-12-03T18:54:58.7702435Z Selecting previously unselected package libcodec2-1.2:amd64.
+2026-12-03T18:54:58.7857466Z Preparing to unpack .../07-libcodec2-1.2_1.2.0-2build1_amd64.deb ...
+2026-12-03T18:54:58.7882212Z Unpacking libcodec2-1.2:amd64 (1.2.0-2build1) ...
+2026-12-03T18:54:58.8750831Z Selecting previously unselected package libdav1d7:amd64.
+2026-12-03T18:54:58.8901284Z Preparing to unpack .../08-libdav1d7_1.4.1-1build1_amd64.deb ...
+2026-12-03T18:54:58.8921052Z Unpacking libdav1d7:amd64 (1.4.1-1build1) ...
+2026-12-03T18:54:58.9274789Z Selecting previously unselected package libgsm1:amd64.
+2026-12-03T18:54:58.9426083Z Preparing to unpack .../09-libgsm1_1.0.22-1build1_amd64.deb ...
+2026-12-03T18:54:58.9435879Z Unpacking libgsm1:amd64 (1.0.22-1build1) ...
+2026-12-03T18:54:58.9725363Z Selecting previously unselected package libhwy1t64:amd64.
+2026-12-03T18:54:58.9876946Z Preparing to unpack .../10-libhwy1t64_1.0.7-8.1build1_amd64.deb ...
+2026-12-03T18:54:58.9893347Z Unpacking libhwy1t64:amd64 (1.0.7-8.1build1) ...
+2026-12-03T18:54:59.0299421Z Selecting previously unselected package libjxl0.7:amd64.
+2026-12-03T18:54:59.0446112Z Preparing to unpack .../11-libjxl0.7_0.7.0-10.2ubuntu6.1_amd64.deb ...
+2026-12-03T18:54:59.0456587Z Unpacking libjxl0.7:amd64 (0.7.0-10.2ubuntu6.1) ...
+2026-12-03T18:54:59.0895440Z Selecting previously unselected package libmp3lame0:amd64.
+2026-12-03T18:54:59.1042168Z Preparing to unpack .../12-libmp3lame0_3.100-6build1_amd64.deb ...
+2026-12-03T18:54:59.1055023Z Unpacking libmp3lame0:amd64 (3.100-6build1) ...
+2026-12-03T18:54:59.1335342Z Selecting previously unselected package libopus0:amd64.
+2026-12-03T18:54:59.1482249Z Preparing to unpack .../13-libopus0_1.4-1build1_amd64.deb ...
+2026-12-03T18:54:59.1494815Z Unpacking libopus0:amd64 (1.4-1build1) ...
+2026-12-03T18:54:59.1786404Z Selecting previously unselected package librav1e0:amd64.
+2026-12-03T18:54:59.1934936Z Preparing to unpack .../14-librav1e0_0.7.1-2_amd64.deb ...
+2026-12-03T18:54:59.1945264Z Unpacking librav1e0:amd64 (0.7.1-2) ...
+2026-12-03T18:54:59.2380569Z Selecting previously unselected package librsvg2-2:amd64.
+2026-12-03T18:54:59.2532186Z Preparing to unpack .../15-librsvg2-2_2.58.0+dfsg-1ubuntu0.1_amd64.deb ...
+2026-12-03T18:54:59.2541440Z Unpacking librsvg2-2:amd64 (2.58.0+dfsg-1ubuntu0.1) ...
+2026-12-03T18:54:59.3177262Z Selecting previously unselected package libshine3:amd64.
+2026-12-03T18:54:59.3323577Z Preparing to unpack .../16-libshine3_3.1.1-2build1_amd64.deb ...
+2026-12-03T18:54:59.3341040Z Unpacking libshine3:amd64 (3.1.1-2build1) ...
+2026-12-03T18:54:59.3597102Z Selecting previously unselected package libspeex1:amd64.
+2026-12-03T18:54:59.3747670Z Preparing to unpack .../17-libspeex1_1.2.1-2ubuntu2.24.04.2_amd64.deb ...
+2026-12-03T18:54:59.3761032Z Unpacking libspeex1:amd64 (1.2.1-2ubuntu2.24.04.2) ...
+2026-12-03T18:54:59.4033033Z Selecting previously unselected package libsvtav1enc1d1:amd64.
+2026-12-03T18:54:59.4184605Z Preparing to unpack .../18-libsvtav1enc1d1_1.7.0+dfsg-2build1_amd64.deb ...
+2026-12-03T18:54:59.4207642Z Unpacking libsvtav1enc1d1:amd64 (1.7.0+dfsg-2build1) ...
+2026-12-03T18:54:59.4832678Z Selecting previously unselected package libsoxr0:amd64.
+2026-12-03T18:54:59.4979173Z Preparing to unpack .../19-libsoxr0_0.1.3-4build3_amd64.deb ...
+2026-12-03T18:54:59.4990516Z Unpacking libsoxr0:amd64 (0.1.3-4build3) ...
+2026-12-03T18:54:59.5271809Z Selecting previously unselected package libswresample4:amd64.
+2026-12-03T18:54:59.5419576Z Preparing to unpack .../20-libswresample4_7%3a6.1.1-3ubuntu5_amd64.deb ...
+2026-12-03T18:54:59.5443105Z Unpacking libswresample4:amd64 (7:6.1.1-3ubuntu5) ...
+2026-12-03T18:54:59.5745248Z Selecting previously unselected package libtheora0:amd64.
+2026-12-03T18:54:59.5864510Z Preparing to unpack .../21-libtheora0_1.1.1+dfsg.1-16.1build3_amd64.deb ...
+2026-12-03T18:54:59.5873008Z Unpacking libtheora0:amd64 (1.1.1+dfsg.1-16.1build3) ...
+2026-12-03T18:54:59.6202016Z Selecting previously unselected package libtwolame0:amd64.
+2026-12-03T18:54:59.6337299Z Preparing to unpack .../22-libtwolame0_0.4.0-2build3_amd64.deb ...
+2026-12-03T18:54:59.6361373Z Unpacking libtwolame0:amd64 (0.4.0-2build3) ...
+2026-12-03T18:54:59.6645923Z Selecting previously unselected package libvorbisenc2:amd64.
+2026-12-03T18:54:59.6794469Z Preparing to unpack .../23-libvorbisenc2_1.3.7-1build3_amd64.deb ...
+2026-12-03T18:54:59.6819470Z Unpacking libvorbisenc2:amd64 (1.3.7-1build3) ...
+2026-12-03T18:54:59.7088733Z Selecting previously unselected package libvpx9:amd64.
+2026-12-03T18:54:59.7235672Z Preparing to unpack .../24-libvpx9_1.14.0-1ubuntu2.3_amd64.deb ...
+2026-12-03T18:54:59.7255345Z Unpacking libvpx9:amd64 (1.14.0-1ubuntu2.3) ...
+2026-12-03T18:54:59.7732030Z Selecting previously unselected package libx264-164:amd64.
+2026-12-03T18:54:59.7868370Z Preparing to unpack .../25-libx264-164_2%3a0.164.3108+git31e19f9-1_amd64.deb ...
+2026-12-03T18:54:59.7880941Z Unpacking libx264-164:amd64 (2:0.164.3108+git31e19f9-1) ...
+2026-12-03T18:54:59.8242309Z Selecting previously unselected package libx265-199:amd64.
+2026-12-03T18:54:59.8395757Z Preparing to unpack .../26-libx265-199_3.5-2build1_amd64.deb ...
+2026-12-03T18:54:59.8402398Z Unpacking libx265-199:amd64 (3.5-2build1) ...
+2026-12-03T18:54:59.9203376Z Selecting previously unselected package libxvidcore4:amd64.
+2026-12-03T18:54:59.9355275Z Preparing to unpack .../27-libxvidcore4_2%3a1.3.7-1build1_amd64.deb ...
+2026-12-03T18:54:59.9364544Z Unpacking libxvidcore4:amd64 (2:1.3.7-1build1) ...
+2026-12-03T18:54:59.9653825Z Selecting previously unselected package libzvbi-common.
+2026-12-03T18:54:59.9802533Z Preparing to unpack .../28-libzvbi-common_0.2.42-2_all.deb ...
+2026-12-03T18:54:59.9812515Z Unpacking libzvbi-common (0.2.42-2) ...
+2026-12-03T18:55:00.0341263Z Selecting previously unselected package libzvbi0t64:amd64.
+2026-12-03T18:55:00.0487776Z Preparing to unpack .../29-libzvbi0t64_0.2.42-2_amd64.deb ...
+2026-12-03T18:55:00.0498701Z Unpacking libzvbi0t64:amd64 (0.2.42-2) ...
+2026-12-03T18:55:00.0798281Z Selecting previously unselected package libavcodec60:amd64.
+2026-12-03T18:55:00.0948413Z Preparing to unpack .../30-libavcodec60_7%3a6.1.1-3ubuntu5_amd64.deb ...
+2026-12-03T18:55:00.0958034Z Unpacking libavcodec60:amd64 (7:6.1.1-3ubuntu5) ...
+2026-12-03T18:55:00.1998230Z Selecting previously unselected package libraw1394-11:amd64.
+2026-12-03T18:55:00.2146912Z Preparing to unpack .../31-libraw1394-11_2.1.2-2build3_amd64.deb ...
+2026-12-03T18:55:00.2157273Z Unpacking libraw1394-11:amd64 (2.1.2-2build3) ...
+2026-12-03T18:55:00.2430150Z Selecting previously unselected package libavc1394-0:amd64.
+2026-12-03T18:55:00.2582289Z Preparing to unpack .../32-libavc1394-0_0.5.4-5build3_amd64.deb ...
+2026-12-03T18:55:00.2591465Z Unpacking libavc1394-0:amd64 (0.5.4-5build3) ...
+2026-12-03T18:55:00.2861079Z Selecting previously unselected package libunibreak5:amd64.
+2026-12-03T18:55:00.3005469Z Preparing to unpack .../33-libunibreak5_5.1-2build1_amd64.deb ...
+2026-12-03T18:55:00.3047702Z Unpacking libunibreak5:amd64 (5.1-2build1) ...
+2026-12-03T18:55:00.3310638Z Selecting previously unselected package libass9:amd64.
+2026-12-03T18:55:00.3457339Z Preparing to unpack .../34-libass9_1%3a0.17.1-2build1_amd64.deb ...
+2026-12-03T18:55:00.3471148Z Unpacking libass9:amd64 (1:0.17.1-2build1) ...
+2026-12-03T18:55:00.3735783Z Selecting previously unselected package libudfread0:amd64.
+2026-12-03T18:55:00.3879480Z Preparing to unpack .../35-libudfread0_1.1.2-1build1_amd64.deb ...
+2026-12-03T18:55:00.3888097Z Unpacking libudfread0:amd64 (1.1.2-1build1) ...
+2026-12-03T18:55:00.4166116Z Selecting previously unselected package libbluray2:amd64.
+2026-12-03T18:55:00.4313297Z Preparing to unpack .../36-libbluray2_1%3a1.3.4-1build1_amd64.deb ...
+2026-12-03T18:55:00.4322793Z Unpacking libbluray2:amd64 (1:1.3.4-1build1) ...
+2026-12-03T18:55:00.4621282Z Selecting previously unselected package libchromaprint1:amd64.
+2026-12-03T18:55:00.4760981Z Preparing to unpack .../37-libchromaprint1_1.5.1-5_amd64.deb ...
+2026-12-03T18:55:00.4771579Z Unpacking libchromaprint1:amd64 (1.5.1-5) ...
+2026-12-03T18:55:00.5032649Z Selecting previously unselected package libgme0:amd64.
+2026-12-03T18:55:00.5181533Z Preparing to unpack .../38-libgme0_0.6.3-7build1_amd64.deb ...
+2026-12-03T18:55:00.5190886Z Unpacking libgme0:amd64 (0.6.3-7build1) ...
+2026-12-03T18:55:00.5484201Z Selecting previously unselected package libmpg123-0t64:amd64.
+2026-12-03T18:55:00.5630489Z Preparing to unpack .../39-libmpg123-0t64_1.32.5-1ubuntu1.1_amd64.deb ...
+2026-12-03T18:55:00.5640371Z Unpacking libmpg123-0t64:amd64 (1.32.5-1ubuntu1.1) ...
+2026-12-03T18:55:00.5947078Z Selecting previously unselected package libopenmpt0t64:amd64.
+2026-12-03T18:55:00.6097486Z Preparing to unpack .../40-libopenmpt0t64_0.7.3-1.1build3_amd64.deb ...
+2026-12-03T18:55:00.6108441Z Unpacking libopenmpt0t64:amd64 (0.7.3-1.1build3) ...
+2026-12-03T18:55:00.6457225Z Selecting previously unselected package libcjson1:amd64.
+2026-12-03T18:55:00.6601881Z Preparing to unpack .../41-libcjson1_1.7.17-1_amd64.deb ...
+2026-12-03T18:55:00.6612408Z Unpacking libcjson1:amd64 (1.7.17-1) ...
+2026-12-03T18:55:00.6867860Z Selecting previously unselected package libmbedcrypto7t64:amd64.
+2026-12-03T18:55:00.7012635Z Preparing to unpack .../42-libmbedcrypto7t64_2.28.8-1_amd64.deb ...
+2026-12-03T18:55:00.7023504Z Unpacking libmbedcrypto7t64:amd64 (2.28.8-1) ...
+2026-12-03T18:55:00.7315535Z Selecting previously unselected package librist4:amd64.
+2026-12-03T18:55:00.7465278Z Preparing to unpack .../43-librist4_0.2.10+dfsg-2_amd64.deb ...
+2026-12-03T18:55:00.7477019Z Unpacking librist4:amd64 (0.2.10+dfsg-2) ...
+2026-12-03T18:55:00.7747692Z Selecting previously unselected package libsrt1.5-gnutls:amd64.
+2026-12-03T18:55:00.7894701Z Preparing to unpack .../44-libsrt1.5-gnutls_1.5.3-1build2_amd64.deb ...
+2026-12-03T18:55:00.7906366Z Unpacking libsrt1.5-gnutls:amd64 (1.5.3-1build2) ...
+2026-12-03T18:55:00.8204951Z Selecting previously unselected package libssh-gcrypt-4:amd64.
+2026-12-03T18:55:00.8352919Z Preparing to unpack .../45-libssh-gcrypt-4_0.10.6-2ubuntu0.6_amd64.deb ...
+2026-12-03T18:55:00.8361789Z Unpacking libssh-gcrypt-4:amd64 (0.10.6-2ubuntu0.6) ...
+2026-12-03T18:55:00.8665673Z Selecting previously unselected package libavformat60:amd64.
+2026-12-03T18:55:00.8811807Z Preparing to unpack .../46-libavformat60_7%3a6.1.1-3ubuntu5_amd64.deb ...
+2026-12-03T18:55:00.8821004Z Unpacking libavformat60:amd64 (7:6.1.1-3ubuntu5) ...
+2026-12-03T18:55:00.9226464Z Selecting previously unselected package libbs2b0:amd64.
+2026-12-03T18:55:00.9373519Z Preparing to unpack .../47-libbs2b0_3.1.0+dfsg-7build1_amd64.deb ...
+2026-12-03T18:55:00.9382566Z Unpacking libbs2b0:amd64 (3.1.0+dfsg-7build1) ...
+2026-12-03T18:55:00.9700631Z Selecting previously unselected package libflite1:amd64.
+2026-12-03T18:55:00.9846590Z Preparing to unpack .../48-libflite1_2.2-6build3_amd64.deb ...
+2026-12-03T18:55:00.9856606Z Unpacking libflite1:amd64 (2.2-6build3) ...
+2026-12-03T18:55:01.1150791Z Selecting previously unselected package libserd-0-0:amd64.
+2026-12-03T18:55:01.1295832Z Preparing to unpack .../49-libserd-0-0_0.32.2-1_amd64.deb ...
+2026-12-03T18:55:01.1307478Z Unpacking libserd-0-0:amd64 (0.32.2-1) ...
+2026-12-03T18:55:01.1565760Z Selecting previously unselected package libzix-0-0:amd64.
+2026-12-03T18:55:01.1712026Z Preparing to unpack .../50-libzix-0-0_0.4.2-2build1_amd64.deb ...
+2026-12-03T18:55:01.1721465Z Unpacking libzix-0-0:amd64 (0.4.2-2build1) ...
+2026-12-03T18:55:01.2011078Z Selecting previously unselected package libsord-0-0:amd64.
+2026-12-03T18:55:01.2158391Z Preparing to unpack .../51-libsord-0-0_0.16.16-2build1_amd64.deb ...
+2026-12-03T18:55:01.2174292Z Unpacking libsord-0-0:amd64 (0.16.16-2build1) ...
+2026-12-03T18:55:01.2470981Z Selecting previously unselected package libsratom-0-0:amd64.
+2026-12-03T18:55:01.2600076Z Preparing to unpack .../52-libsratom-0-0_0.6.16-1build1_amd64.deb ...
+2026-12-03T18:55:01.2611385Z Unpacking libsratom-0-0:amd64 (0.6.16-1build1) ...
+2026-12-03T18:55:01.2875585Z Selecting previously unselected package liblilv-0-0:amd64.
+2026-12-03T18:55:01.3028206Z Preparing to unpack .../53-liblilv-0-0_0.24.22-1build1_amd64.deb ...
+2026-12-03T18:55:01.3040989Z Unpacking liblilv-0-0:amd64 (0.24.22-1build1) ...
+2026-12-03T18:55:01.3315047Z Selecting previously unselected package libmysofa1:amd64.
+2026-12-03T18:55:01.3463654Z Preparing to unpack .../54-libmysofa1_1.3.2+dfsg-2ubuntu2_amd64.deb ...
+2026-12-03T18:55:01.3473628Z Unpacking libmysofa1:amd64 (1.3.2+dfsg-2ubuntu2) ...
+2026-12-03T18:55:01.3780692Z Selecting previously unselected package libplacebo338:amd64.
+2026-12-03T18:55:01.3935150Z Preparing to unpack .../55-libplacebo338_6.338.2-2build1_amd64.deb ...
+2026-12-03T18:55:01.3947561Z Unpacking libplacebo338:amd64 (6.338.2-2build1) ...
+2026-12-03T18:55:01.4713127Z Selecting previously unselected package libblas3:amd64.
+2026-12-03T18:55:01.4858581Z Preparing to unpack .../56-libblas3_3.12.0-3build1.1_amd64.deb ...
+2026-12-03T18:55:01.4899014Z Unpacking libblas3:amd64 (3.12.0-3build1.1) ...
+2026-12-03T18:55:01.5218714Z Selecting previously unselected package liblapack3:amd64.
+2026-12-03T18:55:01.5364443Z Preparing to unpack .../57-liblapack3_3.12.0-3build1.1_amd64.deb ...
+2026-12-03T18:55:01.5412622Z Unpacking liblapack3:amd64 (3.12.0-3build1.1) ...
+2026-12-03T18:55:01.6071221Z Selecting previously unselected package libasyncns0:amd64.
+2026-12-03T18:55:01.6208159Z Preparing to unpack .../58-libasyncns0_0.8-6build4_amd64.deb ...
+2026-12-03T18:55:01.6220907Z Unpacking libasyncns0:amd64 (0.8-6build4) ...
+2026-12-03T18:55:01.6511240Z Selecting previously unselected package libflac12t64:amd64.
+2026-12-03T18:55:01.6649026Z Preparing to unpack .../59-libflac12t64_1.4.3+ds-2.1ubuntu2_amd64.deb ...
+2026-12-03T18:55:01.6660824Z Unpacking libflac12t64:amd64 (1.4.3+ds-2.1ubuntu2) ...
+2026-12-03T18:55:01.6933502Z Selecting previously unselected package libsndfile1:amd64.
+2026-12-03T18:55:01.7082016Z Preparing to unpack .../60-libsndfile1_1.2.2-1ubuntu5.24.04.2_amd64.deb ...
+2026-12-03T18:55:01.7089084Z Unpacking libsndfile1:amd64 (1.2.2-1ubuntu5.24.04.2) ...
+2026-12-03T18:55:01.7391358Z Selecting previously unselected package libpulse0:amd64.
+2026-12-03T18:55:01.7529016Z Preparing to unpack .../61-libpulse0_1%3a16.1+dfsg1-2ubuntu10.1_amd64.deb ...
+2026-12-03T18:55:01.7603303Z Unpacking libpulse0:amd64 (1:16.1+dfsg1-2ubuntu10.1) ...
+2026-12-03T18:55:01.7904751Z Selecting previously unselected package libsphinxbase3t64:amd64.
+2026-12-03T18:55:01.8051087Z Preparing to unpack .../62-libsphinxbase3t64_0.8+5prealpha+1-17build2_amd64.deb ...
+2026-12-03T18:55:01.8058539Z Unpacking libsphinxbase3t64:amd64 (0.8+5prealpha+1-17build2) ...
+2026-12-03T18:55:01.8331177Z Selecting previously unselected package libpocketsphinx3:amd64.
+2026-12-03T18:55:01.8470541Z Preparing to unpack .../63-libpocketsphinx3_0.8.0+real5prealpha+1-15ubuntu5_amd64.deb ...
+2026-12-03T18:55:01.8478315Z Unpacking libpocketsphinx3:amd64 (0.8.0+real5prealpha+1-15ubuntu5) ...
+2026-12-03T18:55:01.8742181Z Selecting previously unselected package libpostproc57:amd64.
+2026-12-03T18:55:01.8887271Z Preparing to unpack .../64-libpostproc57_7%3a6.1.1-3ubuntu5_amd64.deb ...
+2026-12-03T18:55:01.8895596Z Unpacking libpostproc57:amd64 (7:6.1.1-3ubuntu5) ...
+2026-12-03T18:55:01.9146508Z Selecting previously unselected package libsamplerate0:amd64.
+2026-12-03T18:55:01.9292454Z Preparing to unpack .../65-libsamplerate0_0.2.2-4build1_amd64.deb ...
+2026-12-03T18:55:01.9299339Z Unpacking libsamplerate0:amd64 (0.2.2-4build1) ...
+2026-12-03T18:55:01.9639077Z Selecting previously unselected package librubberband2:amd64.
+2026-12-03T18:55:01.9786749Z Preparing to unpack .../66-librubberband2_3.3.0+dfsg-2build1_amd64.deb ...
+2026-12-03T18:55:01.9800658Z Unpacking librubberband2:amd64 (3.3.0+dfsg-2build1) ...
+2026-12-03T18:55:02.0069048Z Selecting previously unselected package libswscale7:amd64.
+2026-12-03T18:55:02.0217298Z Preparing to unpack .../67-libswscale7_7%3a6.1.1-3ubuntu5_amd64.deb ...
+2026-12-03T18:55:02.0225312Z Unpacking libswscale7:amd64 (7:6.1.1-3ubuntu5) ...
+2026-12-03T18:55:02.0502690Z Selecting previously unselected package libvidstab1.1:amd64.
+2026-12-03T18:55:02.0649635Z Preparing to unpack .../68-libvidstab1.1_1.1.0-2build1_amd64.deb ...
+2026-12-03T18:55:02.0656824Z Unpacking libvidstab1.1:amd64 (1.1.0-2build1) ...
+2026-12-03T18:55:02.0951375Z Selecting previously unselected package libzimg2:amd64.
+2026-12-03T18:55:02.1088949Z Preparing to unpack .../69-libzimg2_3.0.5+ds1-1build1_amd64.deb ...
+2026-12-03T18:55:02.1098239Z Unpacking libzimg2:amd64 (3.0.5+ds1-1build1) ...
+2026-12-03T18:55:02.1392159Z Selecting previously unselected package libavfilter9:amd64.
+2026-12-03T18:55:02.1538153Z Preparing to unpack .../70-libavfilter9_7%3a6.1.1-3ubuntu5_amd64.deb ...
+2026-12-03T18:55:02.1550695Z Unpacking libavfilter9:amd64 (7:6.1.1-3ubuntu5) ...
+2026-12-03T18:55:02.2394007Z Selecting previously unselected package libcaca0:amd64.
+2026-12-03T18:55:02.2542984Z Preparing to unpack .../71-libcaca0_0.99.beta20-4ubuntu0.2_amd64.deb ...
+2026-12-03T18:55:02.2551100Z Unpacking libcaca0:amd64 (0.99.beta20-4ubuntu0.2) ...
+2026-12-03T18:55:02.2871409Z Selecting previously unselected package libcdio19t64:amd64.
+2026-12-03T18:55:02.3008532Z Preparing to unpack .../72-libcdio19t64_2.1.0-4.1ubuntu1.2_amd64.deb ...
+2026-12-03T18:55:02.3027087Z Unpacking libcdio19t64:amd64 (2.1.0-4.1ubuntu1.2) ...
+2026-12-03T18:55:02.3274055Z Selecting previously unselected package libcdio-cdda2t64:amd64.
+2026-12-03T18:55:02.3421947Z Preparing to unpack .../73-libcdio-cdda2t64_10.2+2.0.1-1.1build2_amd64.deb ...
+2026-12-03T18:55:02.3428826Z Unpacking libcdio-cdda2t64:amd64 (10.2+2.0.1-1.1build2) ...
+2026-12-03T18:55:02.3691066Z Selecting previously unselected package libcdio-paranoia2t64:amd64.
+2026-12-03T18:55:02.3826384Z Preparing to unpack .../74-libcdio-paranoia2t64_10.2+2.0.1-1.1build2_amd64.deb ...
+2026-12-03T18:55:02.3834160Z Unpacking libcdio-paranoia2t64:amd64 (10.2+2.0.1-1.1build2) ...
+2026-12-03T18:55:02.4090985Z Selecting previously unselected package libdc1394-25:amd64.
+2026-12-03T18:55:02.4231301Z Preparing to unpack .../75-libdc1394-25_2.2.6-4build1_amd64.deb ...
+2026-12-03T18:55:02.4238899Z Unpacking libdc1394-25:amd64 (2.2.6-4build1) ...
+2026-12-03T18:55:02.4489366Z Selecting previously unselected package libiec61883-0:amd64.
+2026-12-03T18:55:02.4636921Z Preparing to unpack .../76-libiec61883-0_1.2.0-6build1_amd64.deb ...
+2026-12-03T18:55:02.4645851Z Unpacking libiec61883-0:amd64 (1.2.0-6build1) ...
+2026-12-03T18:55:02.4899071Z Selecting previously unselected package libjack-jackd2-0:amd64.
+2026-12-03T18:55:02.5049526Z Preparing to unpack .../77-libjack-jackd2-0_1.9.21~dfsg-3ubuntu3_amd64.deb ...
+2026-12-03T18:55:02.5060913Z Unpacking libjack-jackd2-0:amd64 (1.9.21~dfsg-3ubuntu3) ...
+2026-12-03T18:55:02.5363585Z Selecting previously unselected package libopenal-data.
+2026-12-03T18:55:02.5517581Z Preparing to unpack .../78-libopenal-data_1%3a1.23.1-4build1_all.deb ...
+2026-12-03T18:55:02.5541597Z Unpacking libopenal-data (1:1.23.1-4build1) ...
+2026-12-03T18:55:02.5809386Z Selecting previously unselected package libsndio7.0:amd64.
+2026-12-03T18:55:02.5958311Z Preparing to unpack .../79-libsndio7.0_1.9.0-0.3build3_amd64.deb ...
+2026-12-03T18:55:02.5976681Z Unpacking libsndio7.0:amd64 (1.9.0-0.3build3) ...
+2026-12-03T18:55:02.6231369Z Selecting previously unselected package libopenal1:amd64.
+2026-12-03T18:55:02.6372256Z Preparing to unpack .../80-libopenal1_1%3a1.23.1-4build1_amd64.deb ...
+2026-12-03T18:55:02.6391066Z Unpacking libopenal1:amd64 (1:1.23.1-4build1) ...
+2026-12-03T18:55:02.6711087Z Selecting previously unselected package libdecor-0-0:amd64.
+2026-12-03T18:55:02.6856435Z Preparing to unpack .../81-libdecor-0-0_0.2.2-1build2_amd64.deb ...
+2026-12-03T18:55:02.6863804Z Unpacking libdecor-0-0:amd64 (0.2.2-1build2) ...
+2026-12-03T18:55:02.7121372Z Selecting previously unselected package libsdl2-2.0-0:amd64.
+2026-12-03T18:55:02.7256193Z Preparing to unpack .../82-libsdl2-2.0-0_2.30.0+dfsg-1ubuntu3.1_amd64.deb ...
+2026-12-03T18:55:02.7274362Z Unpacking libsdl2-2.0-0:amd64 (2.30.0+dfsg-1ubuntu3.1) ...
+2026-12-03T18:55:02.7895036Z Selecting previously unselected package libxcb-shape0:amd64.
+2026-12-03T18:55:02.8041567Z Preparing to unpack .../83-libxcb-shape0_1.15-1ubuntu2_amd64.deb ...
+2026-12-03T18:55:02.8048959Z Unpacking libxcb-shape0:amd64 (1.15-1ubuntu2) ...
+2026-12-03T18:55:02.8331962Z Selecting previously unselected package libxv1:amd64.
+2026-12-03T18:55:02.8485579Z Preparing to unpack .../84-libxv1_2%3a1.0.11-1.1build1_amd64.deb ...
+2026-12-03T18:55:02.8491077Z Unpacking libxv1:amd64 (2:1.0.11-1.1build1) ...
+2026-12-03T18:55:02.8730354Z Selecting previously unselected package libavdevice60:amd64.
+2026-12-03T18:55:02.8878584Z Preparing to unpack .../85-libavdevice60_7%3a6.1.1-3ubuntu5_amd64.deb ...
+2026-12-03T18:55:02.8891315Z Unpacking libavdevice60:amd64 (7:6.1.1-3ubuntu5) ...
+2026-12-03T18:55:02.9129770Z Selecting previously unselected package ffmpeg.
+2026-12-03T18:55:02.9277460Z Preparing to unpack .../86-ffmpeg_7%3a6.1.1-3ubuntu5_amd64.deb ...
+2026-12-03T18:55:02.9295422Z Unpacking ffmpeg (7:6.1.1-3ubuntu5) ...
+2026-12-03T18:55:02.9771063Z Selecting previously unselected package libigdgmm12:amd64.
+2026-12-03T18:55:02.9884037Z Preparing to unpack .../87-libigdgmm12_22.3.17+ds1-1ubuntu1_amd64.deb ...
+2026-12-03T18:55:02.9900685Z Unpacking libigdgmm12:amd64 (22.3.17+ds1-1ubuntu1) ...
+2026-12-03T18:55:03.0157307Z Selecting previously unselected package intel-media-va-driver:amd64.
+2026-12-03T18:55:03.0305208Z Preparing to unpack .../88-intel-media-va-driver_24.1.0+dfsg1-1ubuntu0.2_amd64.deb ...
+2026-12-03T18:55:03.0315321Z Unpacking intel-media-va-driver:amd64 (24.1.0+dfsg1-1ubuntu0.2) ...
+2026-12-03T18:55:03.1123179Z Selecting previously unselected package libaacs0:amd64.
+2026-12-03T18:55:03.1277973Z Preparing to unpack .../89-libaacs0_0.11.1-2build1_amd64.deb ...
+2026-12-03T18:55:03.1293051Z Unpacking libaacs0:amd64 (0.11.1-2build1) ...
+2026-12-03T18:55:03.1556703Z Selecting previously unselected package libbdplus0:amd64.
+2026-12-03T18:55:03.1702556Z Preparing to unpack .../90-libbdplus0_0.2.0-3build1_amd64.deb ...
+2026-12-03T18:55:03.1710795Z Unpacking libbdplus0:amd64 (0.2.0-3build1) ...
+2026-12-03T18:55:03.1986858Z Selecting previously unselected package libdecor-0-plugin-1-gtk:amd64.
+2026-12-03T18:55:03.2134246Z Preparing to unpack .../91-libdecor-0-plugin-1-gtk_0.2.2-1build2_amd64.deb ...
+2026-12-03T18:55:03.2151577Z Unpacking libdecor-0-plugin-1-gtk:amd64 (0.2.2-1build2) ...
+2026-12-03T18:55:03.2383251Z Selecting previously unselected package librsvg2-common:amd64.
+2026-12-03T18:55:03.2529240Z Preparing to unpack .../92-librsvg2-common_2.58.0+dfsg-1ubuntu0.1_amd64.deb ...
+2026-12-03T18:55:03.2540733Z Unpacking librsvg2-common:amd64 (2.58.0+dfsg-1ubuntu0.1) ...
+2026-12-03T18:55:03.2791097Z Selecting previously unselected package mesa-va-drivers:amd64.
+2026-12-03T18:55:03.2940214Z Preparing to unpack .../93-mesa-va-drivers_25.2.8-0ubuntu0.24.04.5_amd64.deb ...
+2026-12-03T18:55:03.2950692Z Unpacking mesa-va-drivers:amd64 (25.2.8-0ubuntu0.24.04.5) ...
+2026-12-03T18:55:03.3201114Z Selecting previously unselected package mesa-vdpau-drivers:amd64.
+2026-12-03T18:55:03.3339633Z Preparing to unpack .../94-mesa-vdpau-drivers_25.2.8-0ubuntu0.24.04.5_amd64.deb ...
+2026-12-03T18:55:03.3346510Z Unpacking mesa-vdpau-drivers:amd64 (25.2.8-0ubuntu0.24.04.5) ...
+2026-12-03T18:55:03.3607265Z Selecting previously unselected package i965-va-driver:amd64.
+2026-12-03T18:55:03.3742121Z Preparing to unpack .../95-i965-va-driver_2.4.1+dfsg1-1ubuntu0.2_amd64.deb ...
+2026-12-03T18:55:03.3751407Z Unpacking i965-va-driver:amd64 (2.4.1+dfsg1-1ubuntu0.2) ...
+2026-12-03T18:55:03.4151409Z Selecting previously unselected package va-driver-all:amd64.
+2026-12-03T18:55:03.4286241Z Preparing to unpack .../96-va-driver-all_2.20.0-2ubuntu0.2_amd64.deb ...
+2026-12-03T18:55:03.4299475Z Unpacking va-driver-all:amd64 (2.20.0-2ubuntu0.2) ...
+2026-12-03T18:55:03.4527979Z Selecting previously unselected package vdpau-driver-all:amd64.
+2026-12-03T18:55:03.4674659Z Preparing to unpack .../97-vdpau-driver-all_1.5-2build1_amd64.deb ...
+2026-12-03T18:55:03.4684414Z Unpacking vdpau-driver-all:amd64 (1.5-2build1) ...
+2026-12-03T18:55:03.4919297Z Selecting previously unselected package pocketsphinx-en-us.
+2026-12-03T18:55:03.5067379Z Preparing to unpack .../98-pocketsphinx-en-us_0.8.0+real5prealpha+1-15ubuntu5_all.deb ...
+2026-12-03T18:55:03.5124344Z Unpacking pocketsphinx-en-us (0.8.0+real5prealpha+1-15ubuntu5) ...
+2026-12-03T18:55:03.7431696Z Setting up libgme0:amd64 (0.6.3-7build1) ...
+2026-12-03T18:55:03.7467229Z Setting up libchromaprint1:amd64 (1.5.1-5) ...
+2026-12-03T18:55:03.7486343Z Setting up libssh-gcrypt-4:amd64 (0.10.6-2ubuntu0.6) ...
+2026-12-03T18:55:03.7507522Z Setting up libhwy1t64:amd64 (1.0.7-8.1build1) ...
+2026-12-03T18:55:03.7526176Z Setting up libudfread0:amd64 (1.1.2-1build1) ...
+2026-12-03T18:55:03.7545256Z Setting up libraw1394-11:amd64 (2.1.2-2build3) ...
+2026-12-03T18:55:03.7569220Z Setting up libspeex1:amd64 (1.2.1-2ubuntu2.24.04.2) ...
+2026-12-03T18:55:03.7588544Z Setting up libshine3:amd64 (3.1.1-2build1) ...
+2026-12-03T18:55:03.7616357Z Setting up libcaca0:amd64 (0.99.beta20-4ubuntu0.2) ...
+2026-12-03T18:55:03.7635005Z Setting up libvpl2 (2023.3.0-1build1) ...
+2026-12-03T18:55:03.7655537Z Setting up libx264-164:amd64 (2:0.164.3108+git31e19f9-1) ...
+2026-12-03T18:55:03.7676466Z Setting up libtwolame0:amd64 (0.4.0-2build3) ...
+2026-12-03T18:55:03.7697857Z Setting up libmbedcrypto7t64:amd64 (2.28.8-1) ...
+2026-12-03T18:55:03.7718672Z Setting up libgsm1:amd64 (1.0.22-1build1) ...
+2026-12-03T18:55:03.7807333Z Setting up libsoxr0:amd64 (0.1.3-4build3) ...
+2026-12-03T18:55:03.7808607Z Setting up libzix-0-0:amd64 (0.4.2-2build1) ...
+2026-12-03T18:55:03.7809170Z Setting up libcodec2-1.2:amd64 (1.2.0-2build1) ...
+2026-12-03T18:55:03.7819547Z Setting up libmysofa1:amd64 (1.3.2+dfsg-2ubuntu2) ...
+2026-12-03T18:55:03.7843278Z Setting up libxcb-shape0:amd64 (1.15-1ubuntu2) ...
+2026-12-03T18:55:03.7860436Z Setting up libcdio19t64:amd64 (2.1.0-4.1ubuntu1.2) ...
+2026-12-03T18:55:03.7882729Z Setting up libsvtav1enc1d1:amd64 (1.7.0+dfsg-2build1) ...
+2026-12-03T18:55:03.7902988Z Setting up libigdgmm12:amd64 (22.3.17+ds1-1ubuntu1) ...
+2026-12-03T18:55:03.7923651Z Setting up libmpg123-0t64:amd64 (1.32.5-1ubuntu1.1) ...
+2026-12-03T18:55:03.7944560Z Setting up libcjson1:amd64 (1.7.17-1) ...
+2026-12-03T18:55:03.7964757Z Setting up libxvidcore4:amd64 (2:1.3.7-1build1) ...
+2026-12-03T18:55:03.7987994Z Setting up librav1e0:amd64 (0.7.1-2) ...
+2026-12-03T18:55:03.8005806Z Setting up libcdio-cdda2t64:amd64 (10.2+2.0.1-1.1build2) ...
+2026-12-03T18:55:03.8025562Z Setting up librist4:amd64 (0.2.10+dfsg-2) ...
+2026-12-03T18:55:03.8046042Z Setting up librsvg2-2:amd64 (2.58.0+dfsg-1ubuntu0.1) ...
+2026-12-03T18:55:03.8068520Z Setting up libblas3:amd64 (3.12.0-3build1.1) ...
+2026-12-03T18:55:03.8134378Z update-alternatives: using /usr/lib/x86_64-linux-gnu/blas/libblas.so.3 to provide /usr/lib/x86_64-linux-gnu/libblas.so.3 (libblas.so.3-x86_64-linux-gnu) in auto mode
+2026-12-03T18:55:03.8148563Z Setting up libplacebo338:amd64 (6.338.2-2build1) ...
+2026-12-03T18:55:03.8168069Z Setting up libva2:amd64 (2.20.0-2ubuntu0.2) ...
+2026-12-03T18:55:03.8187332Z Setting up libopus0:amd64 (1.4-1build1) ...
+2026-12-03T18:55:03.8207479Z Setting up libcdio-paranoia2t64:amd64 (10.2+2.0.1-1.1build2) ...
+2026-12-03T18:55:03.8233755Z Setting up libdc1394-25:amd64 (2.2.6-4build1) ...
+2026-12-03T18:55:03.8252234Z Setting up intel-media-va-driver:amd64 (24.1.0+dfsg1-1ubuntu0.2) ...
+2026-12-03T18:55:03.8269110Z Setting up libxv1:amd64 (2:1.0.11-1.1build1) ...
+2026-12-03T18:55:03.8288736Z Setting up libunibreak5:amd64 (5.1-2build1) ...
+2026-12-03T18:55:03.8307045Z Setting up libaacs0:amd64 (0.11.1-2build1) ...
+2026-12-03T18:55:03.8333080Z Setting up libjxl0.7:amd64 (0.7.0-10.2ubuntu6.1) ...
+2026-12-03T18:55:03.8351659Z Setting up librsvg2-common:amd64 (2.58.0+dfsg-1ubuntu0.1) ...
+2026-12-03T18:55:03.8501720Z Setting up pocketsphinx-en-us (0.8.0+real5prealpha+1-15ubuntu5) ...
+2026-12-03T18:55:03.8525057Z Setting up libx265-199:amd64 (3.5-2build1) ...
+2026-12-03T18:55:03.8549118Z Setting up libsndio7.0:amd64 (1.9.0-0.3build3) ...
+2026-12-03T18:55:03.8569457Z Setting up libbdplus0:amd64 (0.2.0-3build1) ...
+2026-12-03T18:55:03.8590750Z Setting up libvidstab1.1:amd64 (1.1.0-2build1) ...
+2026-12-03T18:55:03.8611090Z Setting up libvpx9:amd64 (1.14.0-1ubuntu2.3) ...
+2026-12-03T18:55:03.8628561Z Setting up libsrt1.5-gnutls:amd64 (1.5.3-1build2) ...
+2026-12-03T18:55:03.8648499Z Setting up libflite1:amd64 (2.2-6build3) ...
+2026-12-03T18:55:03.8670264Z Setting up libdav1d7:amd64 (1.4.1-1build1) ...
+2026-12-03T18:55:03.8687580Z Setting up libva-drm2:amd64 (2.20.0-2ubuntu0.2) ...
+2026-12-03T18:55:03.8714795Z Setting up ocl-icd-libopencl1:amd64 (2.3.2-1build1) ...
+2026-12-03T18:55:03.8735087Z Setting up libasyncns0:amd64 (0.8-6build4) ...
+2026-12-03T18:55:03.8752762Z Setting up libvdpau1:amd64 (1.5-2build1) ...
+2026-12-03T18:55:03.8780751Z Setting up libbs2b0:amd64 (3.1.0+dfsg-7build1) ...
+2026-12-03T18:55:03.8809271Z Setting up libtheora0:amd64 (1.1.1+dfsg.1-16.1build3) ...
+2026-12-03T18:55:03.8831278Z Setting up libdecor-0-0:amd64 (0.2.2-1build2) ...
+2026-12-03T18:55:03.8857117Z Setting up libzimg2:amd64 (3.0.5+ds1-1build1) ...
+2026-12-03T18:55:03.8913554Z Setting up libopenal-data (1:1.23.1-4build1) ...
+2026-12-03T18:55:03.8935641Z Setting up libflac12t64:amd64 (1.4.3+ds-2.1ubuntu2) ...
+2026-12-03T18:55:03.8954492Z Setting up mesa-va-drivers:amd64 (25.2.8-0ubuntu0.24.04.5) ...
+2026-12-03T18:55:03.8976428Z Setting up libbluray2:amd64 (1:1.3.4-1build1) ...
+2026-12-03T18:55:03.8993794Z Setting up libsamplerate0:amd64 (0.2.2-4build1) ...
+2026-12-03T18:55:03.9022095Z Setting up libva-x11-2:amd64 (2.20.0-2ubuntu0.2) ...
+2026-12-03T18:55:03.9041443Z Setting up libdecor-0-plugin-1-gtk:amd64 (0.2.2-1build2) ...
+2026-12-03T18:55:03.9060391Z Setting up libopenmpt0t64:amd64 (0.7.3-1.1build3) ...
+2026-12-03T18:55:03.9079201Z Setting up libzvbi-common (0.2.42-2) ...
+2026-12-03T18:55:03.9097761Z Setting up libmp3lame0:amd64 (3.100-6build1) ...
+2026-12-03T18:55:03.9118108Z Setting up i965-va-driver:amd64 (2.4.1+dfsg1-1ubuntu0.2) ...
+2026-12-03T18:55:03.9137829Z Setting up libvorbisenc2:amd64 (1.3.7-1build3) ...
+2026-12-03T18:55:03.9160489Z Setting up libiec61883-0:amd64 (1.2.0-6build1) ...
+2026-12-03T18:55:03.9185054Z Setting up libserd-0-0:amd64 (0.32.2-1) ...
+2026-12-03T18:55:03.9203307Z Setting up libavc1394-0:amd64 (0.5.4-5build3) ...
+2026-12-03T18:55:03.9222796Z Setting up mesa-vdpau-drivers:amd64 (25.2.8-0ubuntu0.24.04.5) ...
+2026-12-03T18:55:03.9245701Z Setting up liblapack3:amd64 (3.12.0-3build1.1) ...
+2026-12-03T18:55:03.9311574Z update-alternatives: using /usr/lib/x86_64-linux-gnu/lapack/liblapack.so.3 to provide /usr/lib/x86_64-linux-gnu/liblapack.so.3 (liblapack.so.3-x86_64-linux-gnu) in auto mode
+2026-12-03T18:55:03.9328517Z Setting up libzvbi0t64:amd64 (0.2.42-2) ...
+2026-12-03T18:55:03.9349448Z Setting up libavutil58:amd64 (7:6.1.1-3ubuntu5) ...
+2026-12-03T18:55:03.9369214Z Setting up libopenal1:amd64 (1:1.23.1-4build1) ...
+2026-12-03T18:55:03.9392354Z Setting up libass9:amd64 (1:0.17.1-2build1) ...
+2026-12-03T18:55:03.9409747Z Setting up libswresample4:amd64 (7:6.1.1-3ubuntu5) ...
+2026-12-03T18:55:03.9428877Z Setting up va-driver-all:amd64 (2.20.0-2ubuntu0.2) ...
+2026-12-03T18:55:03.9452765Z Setting up libavcodec60:amd64 (7:6.1.1-3ubuntu5) ...
+2026-12-03T18:55:03.9497446Z Setting up librubberband2:amd64 (3.3.0+dfsg-2build1) ...
+2026-12-03T18:55:03.9768794Z Setting up libjack-jackd2-0:amd64 (1.9.21~dfsg-3ubuntu3) ...
+2026-12-03T18:55:03.9789265Z Setting up vdpau-driver-all:amd64 (1.5-2build1) ...
+2026-12-03T18:55:03.9808418Z Setting up libsord-0-0:amd64 (0.16.16-2build1) ...
+2026-12-03T18:55:03.9845970Z Setting up libpostproc57:amd64 (7:6.1.1-3ubuntu5) ...
+2026-12-03T18:55:03.9863127Z Setting up libsratom-0-0:amd64 (0.6.16-1build1) ...
+2026-12-03T18:55:03.9880256Z Setting up libsndfile1:amd64 (1.2.2-1ubuntu5.24.04.2) ...
+2026-12-03T18:55:03.9903003Z Setting up liblilv-0-0:amd64 (0.24.22-1build1) ...
+2026-12-03T18:55:03.9921306Z Setting up libswscale7:amd64 (7:6.1.1-3ubuntu5) ...
+2026-12-03T18:55:03.9945492Z Setting up libpulse0:amd64 (1:16.1+dfsg1-2ubuntu10.1) ...
+2026-12-03T18:55:04.0023532Z Setting up libavformat60:amd64 (7:6.1.1-3ubuntu5) ...
+2026-12-03T18:55:04.0045943Z Setting up libsphinxbase3t64:amd64 (0.8+5prealpha+1-17build2) ...
+2026-12-03T18:55:04.0065658Z Setting up libsdl2-2.0-0:amd64 (2.30.0+dfsg-1ubuntu3.1) ...
+2026-12-03T18:55:04.0086589Z Setting up libpocketsphinx3:amd64 (0.8.0+real5prealpha+1-15ubuntu5) ...
+2026-12-03T18:55:04.0110747Z Setting up libavfilter9:amd64 (7:6.1.1-3ubuntu5) ...
+2026-12-03T18:55:04.0131765Z Setting up libavdevice60:amd64 (7:6.1.1-3ubuntu5) ...
+2026-12-03T18:55:04.0151850Z Setting up ffmpeg (7:6.1.1-3ubuntu5) ...
+2026-12-03T18:55:04.0175385Z Processing triggers for man-db (2.12.0-4build2) ...
+2026-12-03T18:55:04.0192548Z Not building database; man-db/auto-update is not 'true'.
+2026-12-03T18:55:04.0207243Z Processing triggers for libgdk-pixbuf-2.0-0:amd64 (2.42.10+dfsg-3ubuntu3.3) ...
+2026-12-03T18:55:04.1252954Z Processing triggers for libc-bin (2.39-0ubuntu8.12) ...
+2026-12-03T18:55:04.7412031Z 
+2026-12-03T18:55:04.7412854Z Running kernel seems to be up-to-date.
+2026-12-03T18:55:04.7413710Z 
+2026-12-03T18:55:04.7414562Z No services need to be restarted.
+2026-12-03T18:55:04.7415160Z 
+2026-12-03T18:55:04.7415548Z No containers need to be restarted.
+2026-12-03T18:55:04.7416055Z 
+2026-12-03T18:55:04.7416431Z No user sessions are running outdated binaries.
+2026-12-03T18:55:04.7416978Z 
+2026-12-03T18:55:04.7417474Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+2026-12-03T18:55:05.8792442Z ##[group]Run set -eu
+2026-12-03T18:55:05.8792759Z [36;1mset -eu[0m
+2026-12-03T18:55:05.8793006Z [36;1mout="$RUNNER_TEMP/native-cdp"[0m
+2026-12-03T18:55:05.8793324Z [36;1mmkdir -p "$out"[0m
+2026-12-03T18:55:05.8793562Z [36;1mfailed=0[0m
+2026-12-03T18:55:05.8793789Z [36;1mfor fps in 60 120; do[0m
+2026-12-03T18:55:05.8794382Z [36;1m  xvfb-run -a -s "-screen 0 1600x1100x24 -nolisten tcp" python tools/native-cdp-fixture.py "$out/fixture-$fps" "$fps" || failed=1[0m
+2026-12-03T18:55:05.8794975Z [36;1mdone[0m
+2026-12-03T18:55:05.8795183Z [36;1mcase "3" in[0m
+2026-12-03T18:55:05.8795493Z [36;1m  1) order="baseline:0 native:60 x11:60 native:120 native:30";;[0m
+2026-12-03T18:55:05.8795936Z [36;1m  2) order="native:30 native:120 x11:60 native:60 baseline:0";;[0m
+2026-12-03T18:55:05.8796384Z [36;1m  3) order="x11:60 native:30 baseline:0 native:60 native:120";;[0m
+2026-12-03T18:55:05.8796739Z [36;1mesac[0m
+2026-12-03T18:55:05.8796993Z [36;1mfor condition in $order; do[0m
+2026-12-03T18:55:05.8797308Z [36;1m  IFS=: read -r codec fps <<< "$condition"[0m
+2026-12-03T18:55:05.8797624Z [36;1m  dir="$out/$codec-$fps"[0m
+2026-12-03T18:55:05.8797896Z [36;1m  mkdir -p "$dir"[0m
+2026-12-03T18:55:05.8798501Z [36;1m  xvfb-run -a -s "-screen 0 1600x1100x24 -nolisten tcp" python tools/native-cdp-recording.py "$dir" gesture "$fps" measure "$codec" || failed=1[0m
+2026-12-03T18:55:05.8799131Z [36;1mdone[0m
+2026-12-03T18:55:05.8799331Z [36;1mexit "$failed"[0m
+2026-12-03T18:55:05.8840360Z shell: /usr/bin/bash -e {0}
+2026-12-03T18:55:05.8840624Z env:
+2026-12-03T18:55:05.8840902Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-03T18:55:05.8841377Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-03T18:55:05.8841836Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-03T18:55:05.8842233Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-03T18:55:05.8842636Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-03T18:55:05.8843035Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-03T18:55:05.8843374Z ##[endgroup]
+2026-12-03T18:55:10.6441103Z {"target_fps": 60, "browser": "159.0.8154.6", "error": "nonmonotonic/out-of-range frame timestamps"}
+2026-12-03T18:55:10.6442354Z Traceback (most recent call last):
+2026-12-03T18:55:10.6451326Z   File "/home/runner/work/DesignMemory/DesignMemory/tools/native-cdp-fixture.py", line 33, in <module>
+2026-12-03T18:55:10.6452527Z     info=inspect(dest)
+2026-12-03T18:55:10.6452998Z          ^^^^^^^^^^^^^
+2026-12-03T18:55:10.6455845Z   File "/home/runner/work/DesignMemory/DesignMemory/tools/dynamic_analysis.py", line 99, in inspect
+2026-12-03T18:55:10.6457355Z     require(times[0] == 0 and all(a < b for a,b in zip(times,times[1:]))
+2026-12-03T18:55:10.6458524Z   File "/home/runner/work/DesignMemory/DesignMemory/tools/dynamic_analysis.py", line 32, in require
+2026-12-03T18:55:10.6459509Z     raise ValueError(message)
+2026-12-03T18:55:10.6460762Z ValueError: nonmonotonic/out-of-range frame timestamps
+2026-12-03T18:55:14.2271768Z {"target_fps": 120, "browser": "159.0.8154.6", "error": "nonmonotonic/out-of-range frame timestamps"}
+2026-12-03T18:55:14.2272739Z Traceback (most recent call last):
+2026-12-03T18:55:14.2273831Z   File "/home/runner/work/DesignMemory/DesignMemory/tools/native-cdp-fixture.py", line 33, in <module>
+2026-12-03T18:55:14.2274754Z     info=inspect(dest)
+2026-12-03T18:55:14.2275139Z          ^^^^^^^^^^^^^
+2026-12-03T18:55:14.2276090Z   File "/home/runner/work/DesignMemory/DesignMemory/tools/dynamic_analysis.py", line 99, in inspect
+2026-12-03T18:55:14.2277092Z     require(times[0] == 0 and all(a < b for a,b in zip(times,times[1:]))
+2026-12-03T18:55:14.2278066Z   File "/home/runner/work/DesignMemory/DesignMemory/tools/dynamic_analysis.py", line 32, in require
+2026-12-03T18:55:14.2278887Z     raise ValueError(message)
+2026-12-03T18:55:14.2279367Z ValueError: nonmonotonic/out-of-range frame timestamps
+2026-12-03T18:55:36.1993075Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 161 >= 161
+2026-12-03T18:55:36.2111843Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 165 >= 165
+2026-12-03T18:55:36.2198841Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 169 >= 169
+2026-12-03T18:55:36.2251693Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 171 >= 171
+2026-12-03T18:55:36.2431691Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 179 >= 179
+2026-12-03T18:55:36.2511598Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 183 >= 183
+2026-12-03T18:55:36.2641564Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 189 >= 189
+2026-12-03T18:55:36.2842208Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 199 >= 199
+2026-12-03T18:55:36.2941656Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 202 >= 202
+2026-12-03T18:55:36.3001688Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 204 >= 204
+2026-12-03T18:55:36.3060449Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 207 >= 207
+2026-12-03T18:55:36.3131252Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 209 >= 209
+2026-12-03T18:55:36.3202239Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 212 >= 212
+2026-12-03T18:55:36.3280847Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 215 >= 215
+2026-12-03T18:55:36.5261790Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 325 >= 325
+2026-12-03T18:55:36.5370857Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 328 >= 328
+2026-12-03T18:55:36.5429251Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 332 >= 332
+2026-12-03T18:55:36.5531240Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 335 >= 335
+2026-12-03T18:55:36.5626274Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 339 >= 339
+2026-12-03T18:55:36.5773462Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 345 >= 345
+2026-12-03T18:55:36.5833236Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 347 >= 347
+2026-12-03T18:55:36.5931629Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 351 >= 351
+2026-12-03T18:55:36.6087036Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 353 >= 353
+2026-12-03T18:55:36.6613213Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 356 >= 356
+2026-12-03T18:55:36.6630813Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 359 >= 359
+2026-12-03T18:55:36.6757047Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 362 >= 362
+2026-12-03T18:55:36.6793952Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 364 >= 364
+2026-12-03T18:55:36.6805849Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 366 >= 366
+2026-12-03T18:55:36.6813921Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 369 >= 369
+2026-12-03T18:55:36.6833988Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 372 >= 372
+2026-12-03T18:55:36.6852442Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 376 >= 376
+2026-12-03T18:55:36.6855322Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 378 >= 378
+2026-12-03T18:55:36.6874747Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 381 >= 381
+2026-12-03T18:55:36.6877341Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 383 >= 383
+2026-12-03T18:55:36.6967869Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 386 >= 386
+2026-12-03T18:55:36.7050430Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 388 >= 388
+2026-12-03T18:55:36.7404529Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 391 >= 391
+2026-12-03T18:55:36.7427478Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 393 >= 393
+2026-12-03T18:55:36.7641965Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 395 >= 395
+2026-12-03T18:55:36.7643937Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 398 >= 398
+2026-12-03T18:55:36.7737190Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 401 >= 401
+2026-12-03T18:55:36.7739141Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 404 >= 404
+2026-12-03T18:55:36.7744274Z [rawvideo @ 0x55fdb95b3bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 408 >= 408
+2026-12-03T18:55:41.2055496Z {
+2026-12-03T18:55:41.2070398Z   "url": "https://zenless.hoyoverse.com/ja-jp/main",
+2026-12-03T18:55:41.2130459Z   "device": "desktop",
+2026-12-03T18:55:41.2140476Z   "viewport": {
+2026-12-03T18:55:41.2160264Z     "width": 1440,
+2026-12-03T18:55:41.2180385Z     "height": 900
+2026-12-03T18:55:41.2200307Z   },
+2026-12-03T18:55:41.2220541Z   "method": "headed Chromium under Xvfb, FFmpeg x11grab actual matched viewport rectangle; no audio",
+2026-12-03T18:55:41.2240524Z   "actions": [
+2026-12-03T18:55:41.2260216Z     {
+2026-12-03T18:55:41.2280234Z       "id": "down",
+2026-12-03T18:55:41.2290248Z       "before": {
+2026-12-03T18:55:41.2300309Z         "t": 12227.800000000003,
+2026-12-03T18:55:41.2320254Z         "y": 0
+2026-12-03T18:55:41.2330260Z       },
+2026-12-03T18:55:41.2340298Z       "after": {
+2026-12-03T18:55:41.2360407Z         "t": 14134.900000000009,
+2026-12-03T18:55:41.2380218Z         "y": 720
+2026-12-03T18:55:41.2390222Z       },
+2026-12-03T18:55:41.2400313Z       "settled": {
+2026-12-03T18:55:41.2420280Z         "t": 14630.199999999997,
+2026-12-03T18:55:41.2425828Z         "y": 720
+2026-12-03T18:55:41.2454517Z       },
+2026-12-03T18:55:41.2460392Z       "host_begin_ms": 804.168751000006,
+2026-12-03T18:55:41.2480264Z       "host_end_ms": 2703.8841570000045,
+2026-12-03T18:55:41.2500173Z       "approx_video_change_frames": 54,
+2026-12-03T18:55:41.2500817Z       "approx_video_interval_frames": 87
+2026-12-03T18:55:41.2520211Z     },
+2026-12-03T18:55:41.2540273Z     {
+2026-12-03T18:55:41.2550266Z       "id": "up",
+2026-12-03T18:55:41.2560313Z       "before": {
+2026-12-03T18:55:41.2580762Z         "t": 15131.5,
+2026-12-03T18:55:41.2590317Z         "y": 720
+2026-12-03T18:55:41.2610192Z       },
+2026-12-03T18:55:41.2620297Z       "after": {
+2026-12-03T18:55:41.2650457Z         "t": 16804.800000000003,
+2026-12-03T18:55:41.2670204Z         "y": 0
+2026-12-03T18:55:41.2670591Z       },
+2026-12-03T18:55:41.2690250Z       "settled": {
+2026-12-03T18:55:41.2710214Z         "t": 17534.5,
+2026-12-03T18:55:41.2710599Z         "y": 0
+2026-12-03T18:55:41.2730297Z       },
+2026-12-03T18:55:41.2750319Z       "host_begin_ms": 3707.8155309999943,
+2026-12-03T18:55:41.2770245Z       "host_end_ms": 5370.479447999997,
+2026-12-03T18:55:41.2780245Z       "approx_video_change_frames": 56,
+2026-12-03T18:55:41.2790371Z       "approx_video_interval_frames": 69
+2026-12-03T18:55:41.2810174Z     }
+2026-12-03T18:55:41.2820341Z   ],
+2026-12-03T18:55:41.2841057Z   "capture_started": "2026-12-03T18:55:27.007415+00:00",
+2026-12-03T18:55:41.2842272Z   "errors": [],
+2026-12-03T18:55:41.2842938Z   "mode": "gesture",
+2026-12-03T18:55:41.2843536Z   "fps_requested": 60,
+2026-12-03T18:55:41.2844252Z   "measure": true,
+2026-12-03T18:55:41.2844925Z   "codec": "x11",
+2026-12-03T18:55:41.2845616Z   "target_seconds": 7,
+2026-12-03T18:55:41.2846349Z   "cookie_operation": "accepted",
+2026-12-03T18:55:41.2847130Z   "promotion_dismissed": false,
+2026-12-03T18:55:41.2847887Z   "initial_geometry": {
+2026-12-03T18:55:41.2848426Z     "y": 0,
+2026-12-03T18:55:41.2849091Z     "document_height": 4835,
+2026-12-03T18:55:41.2850224Z     "width": 1440,
+2026-12-03T18:55:41.2850762Z     "height": 900
+2026-12-03T18:55:41.2851426Z   },
+2026-12-03T18:55:41.2852063Z   "browser_version": "159.0.8154.6",
+2026-12-03T18:55:41.2853179Z   "browser_executable": "/home/runner/.cache/ms-playwright/chromium-1255/chrome-linux64/chrome",
+2026-12-03T18:55:41.2854442Z   "window": {
+2026-12-03T18:55:41.2855103Z     "innerWidth": 1440,
+2026-12-03T18:55:41.2855665Z     "innerHeight": 900,
+2026-12-03T18:55:41.2856372Z     "outerWidth": 1448,
+2026-12-03T18:55:41.2857073Z     "outerHeight": 985,
+2026-12-03T18:55:41.2857766Z     "screenX": 0,
+2026-12-03T18:55:41.2858424Z     "screenY": 0,
+2026-12-03T18:55:41.2859110Z     "screenWidth": 1440,
+2026-12-03T18:55:41.2860489Z     "screenHeight": 900
+2026-12-03T18:55:41.2861276Z   },
+2026-12-03T18:55:41.2861987Z   "capture_rect": {
+2026-12-03T18:55:41.2862772Z     "x": 0,
+2026-12-03T18:55:41.2863551Z     "y": 87,
+2026-12-03T18:55:41.2864113Z     "width": 1440,
+2026-12-03T18:55:41.2864868Z     "height": 900,
+2026-12-03T18:55:41.2865732Z     "reference_header_mae": 0.014583333333333332,
+2026-12-03T18:55:41.2866650Z     "reference_full_mae": 0.45
+2026-12-03T18:55:41.2867455Z   },
+2026-12-03T18:55:41.2868726Z   "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+2026-12-03T18:55:41.2870581Z   "ffprobe": "ffprobe version 6.1.1-3ubuntu5 Copyright (c) 2007-2023 the FFmpeg developers",
+2026-12-03T18:55:41.2872165Z   "launch_epoch_us": 1796324127007439,
+2026-12-03T18:55:41.2873281Z   "end_url": "https://zenless.hoyoverse.com/ja-jp/main",
+2026-12-03T18:55:41.2874530Z   "final_geometry": {
+2026-12-03T18:55:41.2875363Z     "y": 0,
+2026-12-03T18:55:41.2876175Z     "document_height": 4835,
+2026-12-03T18:55:41.2877047Z     "width": 1440,
+2026-12-03T18:55:41.2877653Z     "height": 900
+2026-12-03T18:55:41.2878447Z   },
+2026-12-03T18:55:41.2879237Z   "metrics": [
+2026-12-03T18:55:41.2880190Z     {
+2026-12-03T18:55:41.2880927Z       "direction": "down",
+2026-12-03T18:55:41.2881694Z       "actual_travel_px": 720,
+2026-12-03T18:55:41.2882281Z       "t10_ms": 273.7,
+2026-12-03T18:55:41.2882980Z       "t90_ms": 1573.6,
+2026-12-03T18:55:41.2883520Z       "t95_ms": 1573.6,
+2026-12-03T18:55:41.2884205Z       "t10_to_90_ms": 1299.9,
+2026-12-03T18:55:41.2884807Z       "max_observed_step_px": 103,
+2026-12-03T18:55:41.2885445Z       "distinct_intermediate_y": 13,
+2026-12-03T18:55:41.2886096Z       "raf_gap_median_ms": 16.700000000000728,
+2026-12-03T18:55:41.2886917Z       "raf_gap_p95_ms": 200.0,
+2026-12-03T18:55:41.2887764Z       "raf_gap_max_ms": 233.3000000000011,
+2026-12-03T18:55:41.2888425Z       "host_call_ms": 1899.7154059999984
+2026-12-03T18:55:41.2889022Z     },
+2026-12-03T18:55:41.2889491Z     {
+2026-12-03T18:55:41.2890302Z       "direction": "up",
+2026-12-03T18:55:41.2890902Z       "actual_travel_px": 720,
+2026-12-03T18:55:41.2891483Z       "t10_ms": 186.5,
+2026-12-03T18:55:41.2892007Z       "t90_ms": 1386.5,
+2026-12-03T18:55:41.2892531Z       "t95_ms": 1486.5,
+2026-12-03T18:55:41.2893322Z       "t10_to_90_ms": 1200.0,
+2026-12-03T18:55:41.2893899Z       "max_observed_step_px": 70,
+2026-12-03T18:55:41.2894519Z       "distinct_intermediate_y": 16,
+2026-12-03T18:55:41.2895161Z       "raf_gap_median_ms": 16.700000000000728,
+2026-12-03T18:55:41.2895822Z       "raf_gap_p95_ms": 133.29999999999927,
+2026-12-03T18:55:41.2896458Z       "raf_gap_max_ms": 150.0,
+2026-12-03T18:55:41.2897145Z       "host_call_ms": 1662.663917000003
+2026-12-03T18:55:41.2897837Z     }
+2026-12-03T18:55:41.2898298Z   ],
+2026-12-03T18:55:41.2899042Z   "sha256": "4deaf61f0045d86a43b836d72ca8364a11add73134ae42eebe86165dc3efaedf",
+2026-12-03T18:55:41.2900083Z   "stream_info": {
+2026-12-03T18:55:41.2900683Z     "streams": [
+2026-12-03T18:55:41.2901221Z       {
+2026-12-03T18:55:41.2901773Z         "index": 0,
+2026-12-03T18:55:41.2902373Z         "codec_name": "h264",
+2026-12-03T18:55:41.2908068Z         "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+2026-12-03T18:55:41.2909271Z         "profile": "Constrained Baseline",
+2026-12-03T18:55:41.2910297Z         "codec_type": "video",
+2026-12-03T18:55:41.2911015Z         "codec_tag_string": "avc1",
+2026-12-03T18:55:41.2911781Z         "codec_tag": "0x31637661",
+2026-12-03T18:55:41.2912463Z         "width": 1440,
+2026-12-03T18:55:41.2913087Z         "height": 900,
+2026-12-03T18:55:41.2913680Z         "coded_width": 1440,
+2026-12-03T18:55:41.2914288Z         "coded_height": 900,
+2026-12-03T18:55:41.2915035Z         "closed_captions": 0,
+2026-12-03T18:55:41.2915670Z         "film_grain": 0,
+2026-12-03T18:55:41.2916324Z         "has_b_frames": 0,
+2026-12-03T18:55:41.2917062Z         "pix_fmt": "yuv420p",
+2026-12-03T18:55:41.2917700Z         "level": 42,
+2026-12-03T18:55:41.2918608Z         "chroma_location": "left",
+2026-12-03T18:55:41.2923689Z         "field_order": "progressive",
+2026-12-03T18:55:41.2924386Z         "refs": 1,
+2026-12-03T18:55:41.2924933Z         "is_avc": "true",
+2026-12-03T18:55:41.2925515Z         "nal_length_size": "4",
+2026-12-03T18:55:41.2926100Z         "id": "0x1",
+2026-12-03T18:55:41.2926639Z         "r_frame_rate": "60/1",
+2026-12-03T18:55:41.2927297Z         "avg_frame_rate": "80000/1397",
+2026-12-03T18:55:41.2928059Z         "time_base": "1/16000",
+2026-12-03T18:55:41.2928638Z         "start_pts": 0,
+2026-12-03T18:55:41.2929276Z         "start_time": "0.000000",
+2026-12-03T18:55:41.2930048Z         "duration_ts": 111760,
+2026-12-03T18:55:41.2930715Z         "duration": "6.985000",
+2026-12-03T18:55:41.2931262Z         "bit_rate": "3067254",
+2026-12-03T18:55:41.2931853Z         "bits_per_raw_sample": "8",
+2026-12-03T18:55:41.2932466Z         "nb_frames": "400",
+2026-12-03T18:55:41.2933034Z         "extradata_size": 38,
+2026-12-03T18:55:41.2933621Z         "disposition": {
+2026-12-03T18:55:41.2934182Z           "default": 1,
+2026-12-03T18:55:41.2934686Z           "dub": 0,
+2026-12-03T18:55:41.2935186Z           "original": 0,
+2026-12-03T18:55:41.2935707Z           "comment": 0,
+2026-12-03T18:55:41.2936267Z           "lyrics": 0,
+2026-12-03T18:55:41.2936838Z           "karaoke": 0,
+2026-12-03T18:55:41.2937374Z           "forced": 0,
+2026-12-03T18:55:41.2938118Z           "hearing_impaired": 0,
+2026-12-03T18:55:41.2938701Z           "visual_impaired": 0,
+2026-12-03T18:55:41.2939293Z           "clean_effects": 0,
+2026-12-03T18:55:41.2940099Z           "attached_pic": 0,
+2026-12-03T18:55:41.2940715Z           "timed_thumbnails": 0,
+2026-12-03T18:55:41.2941319Z           "non_diegetic": 0,
+2026-12-03T18:55:41.2941884Z           "captions": 0,
+2026-12-03T18:55:41.2942436Z           "descriptions": 0,
+2026-12-03T18:55:41.2943233Z           "metadata": 0,
+2026-12-03T18:55:41.2943806Z           "dependent": 0,
+2026-12-03T18:55:41.2944361Z           "still_image": 0
+2026-12-03T18:55:41.2945019Z         },
+2026-12-03T18:55:41.2945519Z         "tags": {
+2026-12-03T18:55:41.2946039Z           "language": "und",
+2026-12-03T18:55:41.2946629Z           "handler_name": "VideoHandler",
+2026-12-03T18:55:41.2947274Z           "vendor_id": "[0][0][0][0]",
+2026-12-03T18:55:41.2947906Z           "encoder": "Lavc60.31.102 libx264"
+2026-12-03T18:55:41.2948540Z         }
+2026-12-03T18:55:41.2949008Z       }
+2026-12-03T18:55:41.2949464Z     ],
+2026-12-03T18:55:41.2950099Z     "format": {
+2026-12-03T18:55:41.2950884Z       "filename": "/home/runner/work/_temp/native-cdp/x11-60/recording.mp4",
+2026-12-03T18:55:41.2951707Z       "nb_streams": 1,
+2026-12-03T18:55:41.2952251Z       "nb_programs": 0,
+2026-12-03T18:55:41.2952841Z       "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+2026-12-03T18:55:41.2953543Z       "format_long_name": "QuickTime / MOV",
+2026-12-03T18:55:41.2954199Z       "start_time": "0.000000",
+2026-12-03T18:55:41.2954779Z       "duration": "6.985000",
+2026-12-03T18:55:41.2955354Z       "size": "2683304",
+2026-12-03T18:55:41.2955893Z       "bit_rate": "3073218",
+2026-12-03T18:55:41.2956470Z       "probe_score": 100,
+2026-12-03T18:55:41.2957046Z       "tags": {
+2026-12-03T18:55:41.2957552Z         "major_brand": "isom",
+2026-12-03T18:55:41.2958131Z         "minor_version": "512",
+2026-12-03T18:55:41.2958765Z         "compatible_brands": "isomiso2avc1mp41",
+2026-12-03T18:55:41.2959442Z         "encoder": "Lavf60.16.100"
+2026-12-03T18:55:41.2960176Z       }
+2026-12-03T18:55:41.2960680Z     }
+2026-12-03T18:55:41.2961178Z   },
+2026-12-03T18:55:41.2961649Z   "bytes": 2683304,
+2026-12-03T18:55:41.2962212Z   "video_metrics": {
+2026-12-03T18:55:41.2962790Z     "frames": 400,
+2026-12-03T18:55:41.2963366Z     "effective_fps": 57.26176808266361,
+2026-12-03T18:55:41.2964092Z     "pts_gap_median_ms": 16.0,
+2026-12-03T18:55:41.2964768Z     "pts_gap_p95_ms": 27.0,
+2026-12-03T18:55:41.2965408Z     "pts_gap_max_ms": 37.0,
+2026-12-03T18:55:41.2966052Z     "nonincreasing_pts": 0,
+2026-12-03T18:55:41.2966953Z     "gaps_over_1_5_nominal": 38,
+2026-12-03T18:55:41.2967605Z     "expected_frames": 420,
+2026-12-03T18:55:41.2968243Z     "exact_duplicate_reduced_frames": 70,
+2026-12-03T18:55:41.2968942Z     "rgb_mae_max": 48.24575,
+2026-12-03T18:55:41.2969585Z     "rgb_mae_p95": 22.208520833333335
+2026-12-03T18:55:41.2970645Z   },
+2026-12-03T18:55:41.2971457Z   "media": {
+2026-12-03T18:55:41.2972136Z     "width": 1440,
+2026-12-03T18:55:41.2972648Z     "height": 900,
+2026-12-03T18:55:41.2973172Z     "duration_ms": 6985,
+2026-12-03T18:55:41.2973739Z     "audio": false,
+2026-12-03T18:55:41.2974309Z     "frame_count": 400,
+2026-12-03T18:55:41.2974909Z     "first_video_pts_ms": 0
+2026-12-03T18:55:41.2975474Z   },
+2026-12-03T18:55:41.2976002Z   "validator": "PASS",
+2026-12-03T18:55:41.2976615Z   "recorded_header_mae": 0.9156944444444445,
+2026-12-03T18:55:41.2977391Z   "recorded_full_mae": 1.3816145833333333,
+2026-12-03T18:55:41.2978186Z   "samples": [
+2026-12-03T18:55:41.2978745Z     {
+2026-12-03T18:55:41.2979299Z       "frame": 0,
+2026-12-03T18:55:41.2980092Z       "ms": 0
+2026-12-03T18:55:41.2980644Z     },
+2026-12-03T18:55:41.2981149Z     {
+2026-12-03T18:55:41.2981666Z       "frame": 48,
+2026-12-03T18:55:41.2982207Z       "ms": 800
+2026-12-03T18:55:41.2982750Z     },
+2026-12-03T18:55:41.2983273Z     {
+2026-12-03T18:55:41.2983767Z       "frame": 59,
+2026-12-03T18:55:41.2984282Z       "ms": 998
+2026-12-03T18:55:41.2984933Z     },
+2026-12-03T18:55:41.2985464Z     {
+2026-12-03T18:55:41.2986004Z       "frame": 72,
+2026-12-03T18:55:41.2986544Z       "ms": 1261
+2026-12-03T18:55:41.2987093Z     },
+2026-12-03T18:55:41.2987600Z     {
+2026-12-03T18:55:41.2988107Z       "frame": 82,
+2026-12-03T18:55:41.2988656Z       "ms": 1512
+2026-12-03T18:55:41.2989226Z     },
+2026-12-03T18:55:41.2990267Z     {
+2026-12-03T18:55:41.2990800Z       "frame": 95,
+2026-12-03T18:55:41.2991665Z       "ms": 1800
+2026-12-03T18:55:41.2992289Z     },
+2026-12-03T18:55:41.2992824Z     {
+2026-12-03T18:55:41.2993442Z       "frame": 110,
+2026-12-03T18:55:41.2994046Z       "ms": 2196
+2026-12-03T18:55:41.2994609Z     },
+2026-12-03T18:55:41.2995117Z     {
+2026-12-03T18:55:41.2995632Z       "frame": 142,
+2026-12-03T18:55:41.2996188Z       "ms": 2798
+2026-12-03T18:55:41.2996796Z     },
+2026-12-03T18:55:41.2997333Z     {
+2026-12-03T18:55:41.2997859Z       "frame": 205,
+2026-12-03T18:55:41.2998418Z       "ms": 3697
+2026-12-03T18:55:41.2998968Z     },
+2026-12-03T18:55:41.2999490Z     {
+2026-12-03T18:55:41.3000188Z       "frame": 226,
+2026-12-03T18:55:41.3000733Z       "ms": 4201
+2026-12-03T18:55:41.3001258Z     },
+2026-12-03T18:55:41.3001777Z     {
+2026-12-03T18:55:41.3002283Z       "frame": 259,
+2026-12-03T18:55:41.3002828Z       "ms": 4993
+2026-12-03T18:55:41.3003344Z     },
+2026-12-03T18:55:41.3003873Z     {
+2026-12-03T18:55:41.3004378Z       "frame": 364,
+2026-12-03T18:55:41.3005033Z       "ms": 6498
+2026-12-03T18:55:41.3005594Z     }
+2026-12-03T18:55:41.3006132Z   ]
+2026-12-03T18:55:41.3006659Z }
+2026-12-03T18:56:00.5351357Z [rawvideo @ 0x557d6aad9d40] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 208 >= 208
+2026-12-03T18:56:02.8700515Z {
+2026-12-03T18:56:02.8701371Z   "url": "https://zenless.hoyoverse.com/ja-jp/main",
+2026-12-03T18:56:02.8702059Z   "device": "desktop",
+2026-12-03T18:56:02.8702531Z   "viewport": {
+2026-12-03T18:56:02.8702951Z     "width": 1440,
+2026-12-03T18:56:02.8703355Z     "height": 900
+2026-12-03T18:56:02.8703754Z   },
+2026-12-03T18:56:02.8704478Z   "method": "headed Chromium under Xvfb, FFmpeg x11grab actual matched viewport rectangle; no audio",
+2026-12-03T18:56:02.8705336Z   "actions": [
+2026-12-03T18:56:02.8705719Z     {
+2026-12-03T18:56:02.8706100Z       "id": "down",
+2026-12-03T18:56:02.8706516Z       "before": {
+2026-12-03T18:56:02.8706959Z         "t": 10009.400000000009,
+2026-12-03T18:56:02.8707412Z         "y": 0
+2026-12-03T18:56:02.8707794Z       },
+2026-12-03T18:56:02.8708212Z       "after": {
+2026-12-03T18:56:02.8708636Z         "t": 11798.199999999997,
+2026-12-03T18:56:02.8709080Z         "y": 720
+2026-12-03T18:56:02.8710067Z       },
+2026-12-03T18:56:02.8710560Z       "settled": {
+2026-12-03T18:56:02.8710971Z         "t": 12402.699999999997,
+2026-12-03T18:56:02.8711443Z         "y": 720
+2026-12-03T18:56:02.8711835Z       },
+2026-12-03T18:56:02.8712254Z       "host_begin_ms": 813.3773630000007,
+2026-12-03T18:56:02.8712802Z       "host_end_ms": 2587.9341229999964,
+2026-12-03T18:56:02.8713361Z       "approx_video_change_frames": 36,
+2026-12-03T18:56:02.8713925Z       "approx_video_interval_frames": 38
+2026-12-03T18:56:02.8714445Z     },
+2026-12-03T18:56:02.8714814Z     {
+2026-12-03T18:56:02.8715201Z       "id": "up",
+2026-12-03T18:56:02.8715625Z       "before": {
+2026-12-03T18:56:02.8716061Z         "t": 12902.699999999997,
+2026-12-03T18:56:02.8716528Z         "y": 720
+2026-12-03T18:56:02.8716931Z       },
+2026-12-03T18:56:02.8717319Z       "after": {
+2026-12-03T18:56:02.8717736Z         "t": 14606.5,
+2026-12-03T18:56:02.8718136Z         "y": 0
+2026-12-03T18:56:02.8718504Z       },
+2026-12-03T18:56:02.8718883Z       "settled": {
+2026-12-03T18:56:02.8719293Z         "t": 15306.100000000006,
+2026-12-03T18:56:02.8719755Z         "y": 0
+2026-12-03T18:56:02.8720374Z       },
+2026-12-03T18:56:02.8720773Z       "host_begin_ms": 3703.6026779999956,
+2026-12-03T18:56:02.8721311Z       "host_end_ms": 5399.751921999993,
+2026-12-03T18:56:02.8721838Z       "approx_video_change_frames": 36,
+2026-12-03T18:56:02.8722388Z       "approx_video_interval_frames": 39
+2026-12-03T18:56:02.8722889Z     }
+2026-12-03T18:56:02.8723260Z   ],
+2026-12-03T18:56:02.8723701Z   "capture_started": "2026-12-03T18:55:51.720465+00:00",
+2026-12-03T18:56:02.8724256Z   "errors": [],
+2026-12-03T18:56:02.8724656Z   "mode": "gesture",
+2026-12-03T18:56:02.8725067Z   "fps_requested": 30,
+2026-12-03T18:56:02.8725504Z   "measure": true,
+2026-12-03T18:56:02.8742092Z   "codec": "native",
+2026-12-03T18:56:02.8743298Z   "target_seconds": 7,
+2026-12-03T18:56:02.8743817Z   "cookie_operation": "accepted",
+2026-12-03T18:56:02.8744345Z   "promotion_dismissed": false,
+2026-12-03T18:56:02.8744852Z   "initial_geometry": {
+2026-12-03T18:56:02.8745279Z     "y": 0,
+2026-12-03T18:56:02.8745674Z     "document_height": 4835,
+2026-12-03T18:56:02.8746140Z     "width": 1440,
+2026-12-03T18:56:02.8746540Z     "height": 900
+2026-12-03T18:56:02.8746923Z   },
+2026-12-03T18:56:02.8747312Z   "browser_version": "159.0.8154.6",
+2026-12-03T18:56:02.8748103Z   "browser_executable": "/home/runner/.cache/ms-playwright/chromium-1255/chrome-linux64/chrome",
+2026-12-03T18:56:02.8748908Z   "window": {
+2026-12-03T18:56:02.8749324Z     "innerWidth": 1440,
+2026-12-03T18:56:02.8749768Z     "innerHeight": 900,
+2026-12-03T18:56:02.8750419Z     "outerWidth": 1448,
+2026-12-03T18:56:02.8750849Z     "outerHeight": 985,
+2026-12-03T18:56:02.8751272Z     "screenX": 0,
+2026-12-03T18:56:02.8751675Z     "screenY": 0,
+2026-12-03T18:56:02.8752098Z     "screenWidth": 1440,
+2026-12-03T18:56:02.8752550Z     "screenHeight": 900
+2026-12-03T18:56:02.8752954Z   },
+2026-12-03T18:56:02.8753320Z   "capture_rect": {
+2026-12-03T18:56:02.8753733Z     "x": 0,
+2026-12-03T18:56:02.8754104Z     "y": 87,
+2026-12-03T18:56:02.8754474Z     "width": 1440,
+2026-12-03T18:56:02.8754870Z     "height": 900,
+2026-12-03T18:56:02.8755294Z     "reference_header_mae": 0.378125,
+2026-12-03T18:56:02.8755828Z     "reference_full_mae": 4.700364583333333
+2026-12-03T18:56:02.8756422Z   },
+2026-12-03T18:56:02.8757058Z   "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+2026-12-03T18:56:02.8758051Z   "ffprobe": "ffprobe version 6.1.1-3ubuntu5 Copyright (c) 2007-2023 the FFmpeg developers",
+2026-12-03T18:56:02.8758837Z   "launch_epoch_us": 1796324151720484,
+2026-12-03T18:56:02.8759326Z   "native_start": {
+2026-12-03T18:56:02.8759730Z     "stream": "1"
+2026-12-03T18:56:02.8760299Z   },
+2026-12-03T18:56:02.8760671Z   "native_stop": {
+2026-12-03T18:56:02.8761100Z     "finalize_ms": 23.349362000004703,
+2026-12-03T18:56:02.8761584Z     "drain_ms": 41.891431999999895,
+2026-12-03T18:56:02.8762048Z     "bytes": 1422369
+2026-12-03T18:56:02.8762704Z   },
+2026-12-03T18:56:02.8763184Z   "end_url": "https://zenless.hoyoverse.com/ja-jp/main",
+2026-12-03T18:56:02.8763778Z   "final_geometry": {
+2026-12-03T18:56:02.8764189Z     "y": 0,
+2026-12-03T18:56:02.8764571Z     "document_height": 4835,
+2026-12-03T18:56:02.8765013Z     "width": 1440,
+2026-12-03T18:56:02.8765413Z     "height": 900
+2026-12-03T18:56:02.8765795Z   },
+2026-12-03T18:56:02.8766154Z   "metrics": [
+2026-12-03T18:56:02.8766546Z     {
+2026-12-03T18:56:02.8766934Z       "direction": "down",
+2026-12-03T18:56:02.8767398Z       "actual_travel_px": 720,
+2026-12-03T18:56:02.8767863Z       "t10_ms": 300.1,
+2026-12-03T18:56:02.8768280Z       "t90_ms": 1583.4,
+2026-12-03T18:56:02.8768703Z       "t95_ms": 1583.4,
+2026-12-03T18:56:02.8769126Z       "t10_to_90_ms": 1283.3,
+2026-12-03T18:56:02.8769618Z       "max_observed_step_px": 135,
+2026-12-03T18:56:02.8770313Z       "distinct_intermediate_y": 13,
+2026-12-03T18:56:02.8770872Z       "raf_gap_median_ms": 16.700000000000728,
+2026-12-03T18:56:02.8771436Z       "raf_gap_p95_ms": 183.3000000000011,
+2026-12-03T18:56:02.8771969Z       "raf_gap_max_ms": 300.09999999999854,
+2026-12-03T18:56:02.8772491Z       "host_call_ms": 1774.5567599999956
+2026-12-03T18:56:02.8772977Z     },
+2026-12-03T18:56:02.8773340Z     {
+2026-12-03T18:56:02.8773718Z       "direction": "up",
+2026-12-03T18:56:02.8774183Z       "actual_travel_px": 720,
+2026-12-03T18:56:02.8774654Z       "t10_ms": 240.0,
+2026-12-03T18:56:02.8775075Z       "t90_ms": 1423.3,
+2026-12-03T18:56:02.8775497Z       "t95_ms": 1423.3,
+2026-12-03T18:56:02.8775931Z       "t10_to_90_ms": 1183.3,
+2026-12-03T18:56:02.8776470Z       "max_observed_step_px": 77,
+2026-12-03T18:56:02.8776964Z       "distinct_intermediate_y": 17,
+2026-12-03T18:56:02.8777499Z       "raf_gap_median_ms": 16.700000000000728,
+2026-12-03T18:56:02.8778255Z       "raf_gap_p95_ms": 116.70000000000073,
+2026-12-03T18:56:02.8778798Z       "raf_gap_max_ms": 166.59999999999854,
+2026-12-03T18:56:02.8779318Z       "host_call_ms": 1696.1492439999975
+2026-12-03T18:56:02.8779956Z     }
+2026-12-03T18:56:02.8780331Z   ],
+2026-12-03T18:56:02.8780924Z   "sha256": "6bc4cfed86615d112f220879f7af67a32552ef77b5120fbba315140b14e401c0",
+2026-12-03T18:56:02.8781624Z   "stream_info": {
+2026-12-03T18:56:02.8782154Z     "streams": [
+2026-12-03T18:56:02.8782919Z       {
+2026-12-03T18:56:02.8783300Z         "index": 0,
+2026-12-03T18:56:02.8783717Z         "codec_name": "av1",
+2026-12-03T18:56:02.8784227Z         "codec_long_name": "Alliance for Open Media AV1",
+2026-12-03T18:56:02.8784813Z         "profile": "Main",
+2026-12-03T18:56:02.8785258Z         "codec_type": "video",
+2026-12-03T18:56:02.8785717Z         "codec_tag_string": "av01",
+2026-12-03T18:56:02.8786207Z         "codec_tag": "0x31307661",
+2026-12-03T18:56:02.8786664Z         "width": 1440,
+2026-12-03T18:56:02.8787070Z         "height": 900,
+2026-12-03T18:56:02.8787491Z         "coded_width": 1440,
+2026-12-03T18:56:02.8787945Z         "coded_height": 900,
+2026-12-03T18:56:02.8788396Z         "closed_captions": 0,
+2026-12-03T18:56:02.8788843Z         "film_grain": 0,
+2026-12-03T18:56:02.8789265Z         "has_b_frames": 0,
+2026-12-03T18:56:02.8789714Z         "sample_aspect_ratio": "1:1",
+2026-12-03T18:56:02.8790378Z         "display_aspect_ratio": "8:5",
+2026-12-03T18:56:02.8790865Z         "pix_fmt": "yuv420p",
+2026-12-03T18:56:02.8820704Z         "level": 8,
+2026-12-03T18:56:02.8825885Z         "color_range": "pc",
+2026-12-03T18:56:02.8826553Z         "color_space": "bt709",
+2026-12-03T18:56:02.8838416Z         "color_transfer": "iec61966-2-1",
+2026-12-03T18:56:02.8839207Z         "color_primaries": "bt709",
+2026-12-03T18:56:02.8840338Z         "refs": 1,
+2026-12-03T18:56:02.8840907Z         "id": "0x1",
+2026-12-03T18:56:02.8844087Z         "r_frame_rate": "30/1",
+2026-12-03T18:56:02.8844848Z         "avg_frame_rate": "588750/24581",
+2026-12-03T18:56:02.8845829Z         "time_base": "1/30000",
+2026-12-03T18:56:02.8846483Z         "start_pts": 0,
+2026-12-03T18:56:02.8847327Z         "start_time": "0.000000",
+2026-12-03T18:56:02.8848539Z         "duration_ts": 209217,
+2026-12-03T18:56:02.8849431Z         "duration": "6.973900",
+2026-12-03T18:56:02.8850364Z         "bit_rate": "1629002",
+2026-12-03T18:56:02.8851271Z         "extradata_size": 20,
+2026-12-03T18:56:02.8851950Z         "disposition": {
+2026-12-03T18:56:02.8852775Z           "default": 1,
+2026-12-03T18:56:02.8853359Z           "dub": 0,
+2026-12-03T18:56:02.8854173Z           "original": 0,
+2026-12-03T18:56:02.8854775Z           "comment": 0,
+2026-12-03T18:56:02.8855584Z           "lyrics": 0,
+2026-12-03T18:56:02.8858079Z           "karaoke": 0,
+2026-12-03T18:56:02.8858440Z           "forced": 0,
+2026-12-03T18:56:02.8858788Z           "hearing_impaired": 0,
+2026-12-03T18:56:02.8859180Z           "visual_impaired": 0,
+2026-12-03T18:56:02.8859557Z           "clean_effects": 0,
+2026-12-03T18:56:02.8860136Z           "attached_pic": 0,
+2026-12-03T18:56:02.8860511Z           "timed_thumbnails": 0,
+2026-12-03T18:56:02.8860876Z           "non_diegetic": 0,
+2026-12-03T18:56:02.8861242Z           "captions": 0,
+2026-12-03T18:56:02.8861589Z           "descriptions": 0,
+2026-12-03T18:56:02.8861956Z           "metadata": 0,
+2026-12-03T18:56:02.8862307Z           "dependent": 0,
+2026-12-03T18:56:02.8862648Z           "still_image": 0
+2026-12-03T18:56:02.8862976Z         },
+2026-12-03T18:56:02.8863244Z         "tags": {
+2026-12-03T18:56:02.8863601Z           "creation_time": "2026-12-03T18:55:54.000000Z",
+2026-12-03T18:56:02.8864047Z           "language": "und",
+2026-12-03T18:56:02.8864437Z           "handler_name": "VideoHandler",
+2026-12-03T18:56:02.8864855Z           "vendor_id": "[0][0][0][0]",
+2026-12-03T18:56:02.8865248Z           "encoder": "AV1 Coding"
+2026-12-03T18:56:02.8865608Z         }
+2026-12-03T18:56:02.8865870Z       }
+2026-12-03T18:56:02.8866125Z     ],
+2026-12-03T18:56:02.8866418Z     "format": {
+2026-12-03T18:56:02.8867158Z       "filename": "/home/runner/work/_temp/native-cdp/native-30/recording.mp4",
+2026-12-03T18:56:02.8867775Z       "nb_streams": 1,
+2026-12-03T18:56:02.8868114Z       "nb_programs": 0,
+2026-12-03T18:56:02.8868472Z       "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+2026-12-03T18:56:02.8868922Z       "format_long_name": "QuickTime / MOV",
+2026-12-03T18:56:02.8869325Z       "start_time": "0.000000",
+2026-12-03T18:56:02.8869677Z       "duration": "6.973900",
+2026-12-03T18:56:02.8870194Z       "size": "1422369",
+2026-12-03T18:56:02.8870534Z       "bit_rate": "1631648",
+2026-12-03T18:56:02.8870901Z       "probe_score": 100,
+2026-12-03T18:56:02.8871224Z       "tags": {
+2026-12-03T18:56:02.8871516Z         "major_brand": "isom",
+2026-12-03T18:56:02.8871876Z         "minor_version": "512",
+2026-12-03T18:56:02.8872571Z         "compatible_brands": "isomiso6iso2av01mp41",
+2026-12-03T18:56:02.8873070Z         "creation_time": "2026-12-03T18:55:54.000000Z"
+2026-12-03T18:56:02.8873484Z       }
+2026-12-03T18:56:02.8873746Z     }
+2026-12-03T18:56:02.8874000Z   },
+2026-12-03T18:56:02.8874259Z   "bytes": 1422369,
+2026-12-03T18:56:02.8874548Z   "video_metrics": {
+2026-12-03T18:56:02.8874847Z     "frames": 157,
+2026-12-03T18:56:02.8875155Z     "effective_fps": 22.476442958822002,
+2026-12-03T18:56:02.8875556Z     "pts_gap_median_ms": 33.30000000000018,
+2026-12-03T18:56:02.8875969Z     "pts_gap_p95_ms": 66.63400000000001,
+2026-12-03T18:56:02.8876365Z     "pts_gap_max_ms": 446.8330000000001,
+2026-12-03T18:56:02.8876751Z     "nonincreasing_pts": 0,
+2026-12-03T18:56:02.8877108Z     "gaps_over_1_5_nominal": 9,
+2026-12-03T18:56:02.8877465Z     "expected_frames": 210,
+2026-12-03T18:56:02.8877822Z     "exact_duplicate_reduced_frames": 1,
+2026-12-03T18:56:02.8878227Z     "rgb_mae_max": 51.21075,
+2026-12-03T18:56:02.8878586Z     "rgb_mae_p95": 29.335333333333335
+2026-12-03T18:56:02.8878955Z   },
+2026-12-03T18:56:02.8879220Z   "media": {
+2026-12-03T18:56:02.8879509Z     "width": 1440,
+2026-12-03T18:56:02.8879971Z     "height": 900,
+2026-12-03T18:56:02.8880299Z     "duration_ms": 6974,
+2026-12-03T18:56:02.8880627Z     "audio": false,
+2026-12-03T18:56:02.8880923Z     "frame_count": 157,
+2026-12-03T18:56:02.8881472Z     "first_video_pts_ms": 0
+2026-12-03T18:56:02.8881814Z   },
+2026-12-03T18:56:02.8882204Z   "validator": "PASS",
+2026-12-03T18:56:02.8882558Z   "recorded_header_mae": 1.7003819444444443,
+2026-12-03T18:56:02.8882984Z   "recorded_full_mae": 5.555520833333333,
+2026-12-03T18:56:02.8883380Z   "samples": [
+2026-12-03T18:56:02.8883660Z     {
+2026-12-03T18:56:02.8883926Z       "frame": 0,
+2026-12-03T18:56:02.8884207Z       "ms": 0
+2026-12-03T18:56:02.8884480Z     },
+2026-12-03T18:56:02.8884748Z     {
+2026-12-03T18:56:02.8885014Z       "frame": 21,
+2026-12-03T18:56:02.8885323Z       "ms": 803
+2026-12-03T18:56:02.8885628Z     },
+2026-12-03T18:56:02.8885913Z     {
+2026-12-03T18:56:02.8886178Z       "frame": 26,
+2026-12-03T18:56:02.8886487Z       "ms": 986
+2026-12-03T18:56:02.8886772Z     },
+2026-12-03T18:56:02.8887042Z     {
+2026-12-03T18:56:02.8887325Z       "frame": 33,
+2026-12-03T18:56:02.8887627Z       "ms": 1252
+2026-12-03T18:56:02.8887966Z     },
+2026-12-03T18:56:02.8888242Z     {
+2026-12-03T18:56:02.8888512Z       "frame": 40,
+2026-12-03T18:56:02.8888821Z       "ms": 1502
+2026-12-03T18:56:02.8889116Z     },
+2026-12-03T18:56:02.8889391Z     {
+2026-12-03T18:56:02.8889666Z       "frame": 46,
+2026-12-03T18:56:02.8890327Z       "ms": 1769
+2026-12-03T18:56:02.8890631Z     },
+2026-12-03T18:56:02.8890906Z     {
+2026-12-03T18:56:02.8891183Z       "frame": 56,
+2026-12-03T18:56:02.8891487Z       "ms": 2201
+2026-12-03T18:56:02.8891771Z     },
+2026-12-03T18:56:02.8892030Z     {
+2026-12-03T18:56:02.8892295Z       "frame": 61,
+2026-12-03T18:56:02.8892588Z       "ms": 2803
+2026-12-03T18:56:02.8892877Z     },
+2026-12-03T18:56:02.8893142Z     {
+2026-12-03T18:56:02.8893415Z       "frame": 82,
+2026-12-03T18:56:02.8893707Z       "ms": 3703
+2026-12-03T18:56:02.8893997Z     },
+2026-12-03T18:56:02.8894275Z     {
+2026-12-03T18:56:02.8894559Z       "frame": 94,
+2026-12-03T18:56:02.8895198Z       "ms": 4219
+2026-12-03T18:56:02.8895524Z     },
+2026-12-03T18:56:02.8895801Z     {
+2026-12-03T18:56:02.8896088Z       "frame": 114,
+2026-12-03T18:56:02.8896399Z       "ms": 4986
+2026-12-03T18:56:02.8896692Z     },
+2026-12-03T18:56:02.8896962Z     {
+2026-12-03T18:56:02.8897246Z       "frame": 146,
+2026-12-03T18:56:02.8897556Z       "ms": 6502
+2026-12-03T18:56:02.8897850Z     }
+2026-12-03T18:56:02.8898115Z   ]
+2026-12-03T18:56:02.8898393Z }
+2026-12-03T18:56:20.8511486Z {
+2026-12-03T18:56:20.8531729Z   "url": "https://zenless.hoyoverse.com/ja-jp/main",
+2026-12-03T18:56:20.8532575Z   "device": "desktop",
+2026-12-03T18:56:20.8533163Z   "viewport": {
+2026-12-03T18:56:20.8533718Z     "width": 1440,
+2026-12-03T18:56:20.8534209Z     "height": 900
+2026-12-03T18:56:20.8534678Z   },
+2026-12-03T18:56:20.8535490Z   "method": "headed Chromium under Xvfb, FFmpeg x11grab actual matched viewport rectangle; no audio",
+2026-12-03T18:56:20.8536469Z   "actions": [
+2026-12-03T18:56:20.8536990Z     {
+2026-12-03T18:56:20.8537436Z       "id": "down",
+2026-12-03T18:56:20.8537920Z       "before": {
+2026-12-03T18:56:20.8538405Z         "t": 10258.399999999994,
+2026-12-03T18:56:20.8538950Z         "y": 0
+2026-12-03T18:56:20.8539425Z       },
+2026-12-03T18:56:20.8540054Z       "after": {
+2026-12-03T18:56:20.8540651Z         "t": 11879.600000000006,
+2026-12-03T18:56:20.8541194Z         "y": 720
+2026-12-03T18:56:20.8541668Z       },
+2026-12-03T18:56:20.8542122Z       "settled": {
+2026-12-03T18:56:20.8542624Z         "t": 12658.100000000006,
+2026-12-03T18:56:20.8543155Z         "y": 720
+2026-12-03T18:56:20.8543623Z       },
+2026-12-03T18:56:20.8544094Z       "host_begin_ms": 801.9055550000189,
+2026-12-03T18:56:20.8544693Z       "host_end_ms": 2397.242505999998
+2026-12-03T18:56:20.8545245Z     },
+2026-12-03T18:56:20.8545686Z     {
+2026-12-03T18:56:20.8546132Z       "id": "up",
+2026-12-03T18:56:20.8546602Z       "before": {
+2026-12-03T18:56:20.8547084Z         "t": 13158.700000000012,
+2026-12-03T18:56:20.8547653Z         "y": 720
+2026-12-03T18:56:20.8548128Z       },
+2026-12-03T18:56:20.8548579Z       "after": {
+2026-12-03T18:56:20.8549054Z         "t": 14722.799999999988,
+2026-12-03T18:56:20.8550919Z         "y": 0
+2026-12-03T18:56:20.8551407Z       },
+2026-12-03T18:56:20.8551864Z       "settled": {
+2026-12-03T18:56:20.8552367Z         "t": 15558.600000000006,
+2026-12-03T18:56:20.8552890Z         "y": 0
+2026-12-03T18:56:20.8553350Z       },
+2026-12-03T18:56:20.8553822Z       "host_begin_ms": 3702.152495000007,
+2026-12-03T18:56:20.8554421Z       "host_end_ms": 5264.62658700001
+2026-12-03T18:56:20.8555004Z     }
+2026-12-03T18:56:20.8555445Z   ],
+2026-12-03T18:56:20.8555975Z   "capture_started": "2026-12-03T18:56:13.587567+00:00",
+2026-12-03T18:56:20.8556768Z   "errors": [],
+2026-12-03T18:56:20.8557249Z   "mode": "gesture",
+2026-12-03T18:56:20.8557748Z   "fps_requested": 0,
+2026-12-03T18:56:20.8558253Z   "measure": true,
+2026-12-03T18:56:20.8558758Z   "codec": "baseline",
+2026-12-03T18:56:20.8559296Z   "target_seconds": 7,
+2026-12-03T18:56:20.8559975Z   "cookie_operation": "accepted",
+2026-12-03T18:56:20.8560658Z   "promotion_dismissed": false,
+2026-12-03T18:56:20.8561227Z   "initial_geometry": {
+2026-12-03T18:56:20.8561726Z     "y": 0,
+2026-12-03T18:56:20.8562189Z     "document_height": 4835,
+2026-12-03T18:56:20.8562726Z     "width": 1440,
+2026-12-03T18:56:20.8563200Z     "height": 900
+2026-12-03T18:56:20.8563675Z   },
+2026-12-03T18:56:20.8564176Z   "browser_version": "159.0.8154.6",
+2026-12-03T18:56:20.8565068Z   "browser_executable": "/home/runner/.cache/ms-playwright/chromium-1255/chrome-linux64/chrome",
+2026-12-03T18:56:20.8565976Z   "window": {
+2026-12-03T18:56:20.8566488Z     "innerWidth": 1440,
+2026-12-03T18:56:20.8567004Z     "innerHeight": 900,
+2026-12-03T18:56:20.8567527Z     "outerWidth": 1448,
+2026-12-03T18:56:20.8568071Z     "outerHeight": 985,
+2026-12-03T18:56:20.8568571Z     "screenX": 0,
+2026-12-03T18:56:20.8569048Z     "screenY": 0,
+2026-12-03T18:56:20.8569693Z     "screenWidth": 1440,
+2026-12-03T18:56:20.8571456Z     "screenHeight": 900
+2026-12-03T18:56:20.8572018Z   },
+2026-12-03T18:56:20.8572478Z   "capture_rect": {
+2026-12-03T18:56:20.8572983Z     "x": 0,
+2026-12-03T18:56:20.8573450Z     "y": 87,
+2026-12-03T18:56:20.8573907Z     "width": 1440,
+2026-12-03T18:56:20.8574412Z     "height": 900,
+2026-12-03T18:56:20.8574952Z     "reference_header_mae": 0.2808333333333333,
+2026-12-03T18:56:20.8575602Z     "reference_full_mae": 0.4945138888888889
+2026-12-03T18:56:20.8576179Z   },
+2026-12-03T18:56:20.8576879Z   "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+2026-12-03T18:56:20.8577998Z   "ffprobe": "ffprobe version 6.1.1-3ubuntu5 Copyright (c) 2007-2023 the FFmpeg developers",
+2026-12-03T18:56:20.8578851Z   "launch_epoch_us": 1796324173587589,
+2026-12-03T18:56:20.8579545Z   "end_url": "https://zenless.hoyoverse.com/ja-jp/main",
+2026-12-03T18:56:20.8580532Z   "final_geometry": {
+2026-12-03T18:56:20.8581033Z     "y": 0,
+2026-12-03T18:56:20.8581508Z     "document_height": 4835,
+2026-12-03T18:56:20.8582042Z     "width": 1440,
+2026-12-03T18:56:20.8582527Z     "height": 900
+2026-12-03T18:56:20.8582997Z   },
+2026-12-03T18:56:20.8583440Z   "metrics": [
+2026-12-03T18:56:20.8583890Z     {
+2026-12-03T18:56:20.8584352Z       "direction": "down",
+2026-12-03T18:56:20.8584881Z       "actual_travel_px": 720,
+2026-12-03T18:56:20.8585399Z       "t10_ms": 226.2,
+2026-12-03T18:56:20.8585874Z       "t90_ms": 1409.5,
+2026-12-03T18:56:20.8586356Z       "t95_ms": 1509.5,
+2026-12-03T18:56:20.8586854Z       "t10_to_90_ms": 1183.3,
+2026-12-03T18:56:20.8587408Z       "max_observed_step_px": 80,
+2026-12-03T18:56:20.8587966Z       "distinct_intermediate_y": 31,
+2026-12-03T18:56:20.8588551Z       "raf_gap_median_ms": 16.700000000000728,
+2026-12-03T18:56:20.8589136Z       "raf_gap_p95_ms": 66.69999999999891,
+2026-12-03T18:56:20.8589708Z       "raf_gap_max_ms": 166.60000000000036,
+2026-12-03T18:56:20.8590600Z       "host_call_ms": 1595.3369509999789
+2026-12-03T18:56:20.8591158Z     },
+2026-12-03T18:56:20.8591607Z     {
+2026-12-03T18:56:20.8592066Z       "direction": "up",
+2026-12-03T18:56:20.8592582Z       "actual_travel_px": 720,
+2026-12-03T18:56:20.8593397Z       "t10_ms": 192.5,
+2026-12-03T18:56:20.8593887Z       "t90_ms": 1392.4,
+2026-12-03T18:56:20.8594368Z       "t95_ms": 1459.1,
+2026-12-03T18:56:20.8594859Z       "t10_to_90_ms": 1199.9,
+2026-12-03T18:56:20.8595396Z       "max_observed_step_px": 33,
+2026-12-03T18:56:20.8595970Z       "distinct_intermediate_y": 39,
+2026-12-03T18:56:20.8596568Z       "raf_gap_median_ms": 16.700000000000728,
+2026-12-03T18:56:20.8597151Z       "raf_gap_p95_ms": 50.0,
+2026-12-03T18:56:20.8597698Z       "raf_gap_max_ms": 66.59999999999854,
+2026-12-03T18:56:20.8598268Z       "host_call_ms": 1562.4740920000027
+2026-12-03T18:56:20.8598937Z     }
+2026-12-03T18:56:20.8599399Z   ]
+2026-12-03T18:56:20.8600017Z }
+2026-12-03T18:56:42.5261944Z [rawvideo @ 0x55d4d6024640] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 418 >= 418
+2026-12-03T18:56:45.1047250Z {
+2026-12-03T18:56:45.1048065Z   "url": "https://zenless.hoyoverse.com/ja-jp/main",
+2026-12-03T18:56:45.1048889Z   "device": "desktop",
+2026-12-03T18:56:45.1049509Z   "viewport": {
+2026-12-03T18:56:45.1050234Z     "width": 1440,
+2026-12-03T18:56:45.1050746Z     "height": 900
+2026-12-03T18:56:45.1051231Z   },
+2026-12-03T18:56:45.1052040Z   "method": "headed Chromium under Xvfb, FFmpeg x11grab actual matched viewport rectangle; no audio",
+2026-12-03T18:56:45.1053015Z   "actions": [
+2026-12-03T18:56:45.1053509Z     {
+2026-12-03T18:56:45.1053973Z       "id": "down",
+2026-12-03T18:56:45.1054467Z       "before": {
+2026-12-03T18:56:45.1054972Z         "t": 11994.299999999988,
+2026-12-03T18:56:45.1055519Z         "y": 0
+2026-12-03T18:56:45.1055978Z       },
+2026-12-03T18:56:45.1056434Z       "after": {
+2026-12-03T18:56:45.1056942Z         "t": 13814.100000000006,
+2026-12-03T18:56:45.1057481Z         "y": 720
+2026-12-03T18:56:45.1057946Z       },
+2026-12-03T18:56:45.1058414Z       "settled": {
+2026-12-03T18:56:45.1059232Z         "t": 14391,
+2026-12-03T18:56:45.1059787Z         "y": 720
+2026-12-03T18:56:45.1060446Z       },
+2026-12-03T18:56:45.1060959Z       "host_begin_ms": 805.3064739999911,
+2026-12-03T18:56:45.1061564Z       "host_end_ms": 2622.0479700000114,
+2026-12-03T18:56:45.1062172Z       "approx_video_change_frames": 39,
+2026-12-03T18:56:45.1062789Z       "approx_video_interval_frames": 41
+2026-12-03T18:56:45.1063377Z     },
+2026-12-03T18:56:45.1063832Z     {
+2026-12-03T18:56:45.1064290Z       "id": "up",
+2026-12-03T18:56:45.1064785Z       "before": {
+2026-12-03T18:56:45.1065298Z         "t": 14903.100000000006,
+2026-12-03T18:56:45.1065836Z         "y": 720
+2026-12-03T18:56:45.1066305Z       },
+2026-12-03T18:56:45.1066749Z       "after": {
+2026-12-03T18:56:45.1067230Z         "t": 16574.100000000006,
+2026-12-03T18:56:45.1067771Z         "y": 0
+2026-12-03T18:56:45.1068234Z       },
+2026-12-03T18:56:45.1068682Z       "settled": {
+2026-12-03T18:56:45.1069154Z         "t": 17297.100000000006,
+2026-12-03T18:56:45.1069678Z         "y": 0
+2026-12-03T18:56:45.1070283Z       },
+2026-12-03T18:56:45.1070757Z       "host_begin_ms": 3715.614603000006,
+2026-12-03T18:56:45.1071353Z       "host_end_ms": 5383.349879999997,
+2026-12-03T18:56:45.1071948Z       "approx_video_change_frames": 40,
+2026-12-03T18:56:45.1072558Z       "approx_video_interval_frames": 44
+2026-12-03T18:56:45.1073124Z     }
+2026-12-03T18:56:45.1073561Z   ],
+2026-12-03T18:56:45.1074069Z   "capture_started": "2026-12-03T18:56:33.401866+00:00",
+2026-12-03T18:56:45.1074686Z   "errors": [],
+2026-12-03T18:56:45.1075156Z   "mode": "gesture",
+2026-12-03T18:56:45.1075653Z   "fps_requested": 60,
+2026-12-03T18:56:45.1076152Z   "measure": true,
+2026-12-03T18:56:45.1076610Z   "codec": "native",
+2026-12-03T18:56:45.1077122Z   "target_seconds": 7,
+2026-12-03T18:56:45.1077663Z   "cookie_operation": "accepted",
+2026-12-03T18:56:45.1078279Z   "promotion_dismissed": false,
+2026-12-03T18:56:45.1078849Z   "initial_geometry": {
+2026-12-03T18:56:45.1079354Z     "y": 0,
+2026-12-03T18:56:45.1079961Z     "document_height": 4835,
+2026-12-03T18:56:45.1080522Z     "width": 1440,
+2026-12-03T18:56:45.1081007Z     "height": 900
+2026-12-03T18:56:45.1081800Z   },
+2026-12-03T18:56:45.1082282Z   "browser_version": "159.0.8154.6",
+2026-12-03T18:56:45.1083173Z   "browser_executable": "/home/runner/.cache/ms-playwright/chromium-1255/chrome-linux64/chrome",
+2026-12-03T18:56:45.1084101Z   "window": {
+2026-12-03T18:56:45.1084585Z     "innerWidth": 1440,
+2026-12-03T18:56:45.1085267Z     "innerHeight": 900,
+2026-12-03T18:56:45.1085813Z     "outerWidth": 1448,
+2026-12-03T18:56:45.1086417Z     "outerHeight": 985,
+2026-12-03T18:56:45.1086932Z     "screenX": 0,
+2026-12-03T18:56:45.1087409Z     "screenY": 0,
+2026-12-03T18:56:45.1087914Z     "screenWidth": 1440,
+2026-12-03T18:56:45.1088444Z     "screenHeight": 900
+2026-12-03T18:56:45.1088940Z   },
+2026-12-03T18:56:45.1089397Z   "capture_rect": {
+2026-12-03T18:56:45.1090034Z     "x": 0,
+2026-12-03T18:56:45.1090506Z     "y": 87,
+2026-12-03T18:56:45.1090977Z     "width": 1440,
+2026-12-03T18:56:45.1091469Z     "height": 900,
+2026-12-03T18:56:45.1092018Z     "reference_header_mae": 0.21041666666666667,
+2026-12-03T18:56:45.1092664Z     "reference_full_mae": 0.4574479166666667
+2026-12-03T18:56:45.1093234Z   },
+2026-12-03T18:56:45.1093961Z   "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+2026-12-03T18:56:45.1095090Z   "ffprobe": "ffprobe version 6.1.1-3ubuntu5 Copyright (c) 2007-2023 the FFmpeg developers",
+2026-12-03T18:56:45.1095981Z   "launch_epoch_us": 1796324193401888,
+2026-12-03T18:56:45.1096579Z   "native_start": {
+2026-12-03T18:56:45.1097073Z     "stream": "1"
+2026-12-03T18:56:45.1097566Z   },
+2026-12-03T18:56:45.1098013Z   "native_stop": {
+2026-12-03T18:56:45.1098518Z     "finalize_ms": 31.951402000004236,
+2026-12-03T18:56:45.1099097Z     "drain_ms": 42.539165000022194,
+2026-12-03T18:56:45.1099639Z     "bytes": 1583329
+2026-12-03T18:56:45.1100262Z   },
+2026-12-03T18:56:45.1101018Z   "end_url": "https://zenless.hoyoverse.com/ja-jp/main",
+2026-12-03T18:56:45.1101737Z   "final_geometry": {
+2026-12-03T18:56:45.1102248Z     "y": 0,
+2026-12-03T18:56:45.1102748Z     "document_height": 4835,
+2026-12-03T18:56:45.1103329Z     "width": 1440,
+2026-12-03T18:56:45.1103831Z     "height": 900
+2026-12-03T18:56:45.1104318Z   },
+2026-12-03T18:56:45.1104776Z   "metrics": [
+2026-12-03T18:56:45.1105268Z     {
+2026-12-03T18:56:45.1105758Z       "direction": "down",
+2026-12-03T18:56:45.1106323Z       "actual_travel_px": 720,
+2026-12-03T18:56:45.1106883Z       "t10_ms": 206.0,
+2026-12-03T18:56:45.1107384Z       "t90_ms": 1456.0,
+2026-12-03T18:56:45.1107885Z       "t95_ms": 1705.9,
+2026-12-03T18:56:45.1108419Z       "t10_to_90_ms": 1250.0,
+2026-12-03T18:56:45.1108980Z       "max_observed_step_px": 91,
+2026-12-03T18:56:45.1109587Z       "distinct_intermediate_y": 13,
+2026-12-03T18:56:45.1110375Z       "raf_gap_median_ms": 16.700000000000728,
+2026-12-03T18:56:45.1111046Z       "raf_gap_p95_ms": 166.6999999999989,
+2026-12-03T18:56:45.1111656Z       "raf_gap_max_ms": 249.90000000000146,
+2026-12-03T18:56:45.1112264Z       "host_call_ms": 1816.7414960000203
+2026-12-03T18:56:45.1112814Z     },
+2026-12-03T18:56:45.1113260Z     {
+2026-12-03T18:56:45.1113717Z       "direction": "up",
+2026-12-03T18:56:45.1114265Z       "actual_travel_px": 720,
+2026-12-03T18:56:45.1114790Z       "t10_ms": 197.1,
+2026-12-03T18:56:45.1115281Z       "t90_ms": 1463.7,
+2026-12-03T18:56:45.1115782Z       "t95_ms": 1463.7,
+2026-12-03T18:56:45.1116282Z       "t10_to_90_ms": 1266.6,
+2026-12-03T18:56:45.1116817Z       "max_observed_step_px": 89,
+2026-12-03T18:56:45.1117384Z       "distinct_intermediate_y": 16,
+2026-12-03T18:56:45.1117991Z       "raf_gap_median_ms": 16.700000000000728,
+2026-12-03T18:56:45.1118600Z       "raf_gap_p95_ms": 133.29999999999927,
+2026-12-03T18:56:45.1119192Z       "raf_gap_max_ms": 183.40000000000146,
+2026-12-03T18:56:45.1119789Z       "host_call_ms": 1667.7352769999911
+2026-12-03T18:56:45.1120571Z     }
+2026-12-03T18:56:45.1120995Z   ],
+2026-12-03T18:56:45.1121637Z   "sha256": "55474fa38367c16863b610a90ba3141ba54066f808a9c0a5f00277a4e53d9733",
+2026-12-03T18:56:45.1122519Z   "stream_info": {
+2026-12-03T18:56:45.1123275Z     "streams": [
+2026-12-03T18:56:45.1123738Z       {
+2026-12-03T18:56:45.1124174Z         "index": 0,
+2026-12-03T18:56:45.1124663Z         "codec_name": "av1",
+2026-12-03T18:56:45.1125286Z         "codec_long_name": "Alliance for Open Media AV1",
+2026-12-03T18:56:45.1125916Z         "profile": "Main",
+2026-12-03T18:56:45.1126429Z         "codec_type": "video",
+2026-12-03T18:56:45.1126975Z         "codec_tag_string": "av01",
+2026-12-03T18:56:45.1127534Z         "codec_tag": "0x31307661",
+2026-12-03T18:56:45.1128066Z         "width": 1440,
+2026-12-03T18:56:45.1128548Z         "height": 900,
+2026-12-03T18:56:45.1129034Z         "coded_width": 1440,
+2026-12-03T18:56:45.1129552Z         "coded_height": 900,
+2026-12-03T18:56:45.1130254Z         "closed_captions": 0,
+2026-12-03T18:56:45.1130786Z         "film_grain": 0,
+2026-12-03T18:56:45.1131302Z         "has_b_frames": 0,
+2026-12-03T18:56:45.1131832Z         "sample_aspect_ratio": "1:1",
+2026-12-03T18:56:45.1132406Z         "display_aspect_ratio": "8:5",
+2026-12-03T18:56:45.1132984Z         "pix_fmt": "yuv420p",
+2026-12-03T18:56:45.1133498Z         "level": 8,
+2026-12-03T18:56:45.1133982Z         "color_range": "pc",
+2026-12-03T18:56:45.1134508Z         "color_space": "bt709",
+2026-12-03T18:56:45.1135133Z         "color_transfer": "iec61966-2-1",
+2026-12-03T18:56:45.1135722Z         "color_primaries": "bt709",
+2026-12-03T18:56:45.1136266Z         "refs": 1,
+2026-12-03T18:56:45.1136729Z         "id": "0x1",
+2026-12-03T18:56:45.1137214Z         "r_frame_rate": "60/1",
+2026-12-03T18:56:45.1137753Z         "avg_frame_rate": "13320000/417157",
+2026-12-03T18:56:45.1138322Z         "time_base": "1/60000",
+2026-12-03T18:56:45.1138835Z         "start_pts": 0,
+2026-12-03T18:56:45.1139345Z         "start_time": "0.000000",
+2026-12-03T18:56:45.1140046Z         "duration_ts": 419260,
+2026-12-03T18:56:45.1143282Z         "duration": "6.987667",
+2026-12-03T18:56:45.1145719Z         "bit_rate": "1809595",
+2026-12-03T18:56:45.1150514Z         "extradata_size": 20,
+2026-12-03T18:56:45.1151197Z         "disposition": {
+2026-12-03T18:56:45.1151782Z           "default": 1,
+2026-12-03T18:56:45.1152322Z           "dub": 0,
+2026-12-03T18:56:45.1152843Z           "original": 0,
+2026-12-03T18:56:45.1153374Z           "comment": 0,
+2026-12-03T18:56:45.1153915Z           "lyrics": 0,
+2026-12-03T18:56:45.1154472Z           "karaoke": 0,
+2026-12-03T18:56:45.1155011Z           "forced": 0,
+2026-12-03T18:56:45.1155566Z           "hearing_impaired": 0,
+2026-12-03T18:56:45.1156172Z           "visual_impaired": 0,
+2026-12-03T18:56:45.1156772Z           "clean_effects": 0,
+2026-12-03T18:56:45.1157388Z           "attached_pic": 0,
+2026-12-03T18:56:45.1157968Z           "timed_thumbnails": 0,
+2026-12-03T18:56:45.1158546Z           "non_diegetic": 0,
+2026-12-03T18:56:45.1159125Z           "captions": 0,
+2026-12-03T18:56:45.1159677Z           "descriptions": 0,
+2026-12-03T18:56:45.1160426Z           "metadata": 0,
+2026-12-03T18:56:45.1160972Z           "dependent": 0,
+2026-12-03T18:56:45.1161552Z           "still_image": 0
+2026-12-03T18:56:45.1162122Z         },
+2026-12-03T18:56:45.1162622Z         "tags": {
+2026-12-03T18:56:45.1163221Z           "creation_time": "2026-12-03T18:56:37.000000Z",
+2026-12-03T18:56:45.1163942Z           "language": "und",
+2026-12-03T18:56:45.1164565Z           "handler_name": "VideoHandler",
+2026-12-03T18:56:45.1165244Z           "vendor_id": "[0][0][0][0]",
+2026-12-03T18:56:45.1165913Z           "encoder": "AV1 Coding"
+2026-12-03T18:56:45.1166506Z         }
+2026-12-03T18:56:45.1167000Z       }
+2026-12-03T18:56:45.1167471Z     ],
+2026-12-03T18:56:45.1168009Z     "format": {
+2026-12-03T18:56:45.1168706Z       "filename": "/home/runner/work/_temp/native-cdp/native-60/recording.mp4",
+2026-12-03T18:56:45.1169538Z       "nb_streams": 1,
+2026-12-03T18:56:45.1170268Z       "nb_programs": 0,
+2026-12-03T18:56:45.1170902Z       "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+2026-12-03T18:56:45.1171545Z       "format_long_name": "QuickTime / MOV",
+2026-12-03T18:56:45.1172153Z       "start_time": "0.000000",
+2026-12-03T18:56:45.1172928Z       "duration": "6.987667",
+2026-12-03T18:56:45.1173451Z       "size": "1583329",
+2026-12-03T18:56:45.1173949Z       "bit_rate": "1812712",
+2026-12-03T18:56:45.1174469Z       "probe_score": 100,
+2026-12-03T18:56:45.1174955Z       "tags": {
+2026-12-03T18:56:45.1175431Z         "major_brand": "isom",
+2026-12-03T18:56:45.1175962Z         "minor_version": "512",
+2026-12-03T18:56:45.1176531Z         "compatible_brands": "isomiso6iso2av01mp41",
+2026-12-03T18:56:45.1177207Z         "creation_time": "2026-12-03T18:56:37.000000Z"
+2026-12-03T18:56:45.1177814Z       }
+2026-12-03T18:56:45.1178251Z     }
+2026-12-03T18:56:45.1178649Z   },
+2026-12-03T18:56:45.1179065Z   "bytes": 1583329,
+2026-12-03T18:56:45.1179535Z   "video_metrics": {
+2026-12-03T18:56:45.1180231Z     "frames": 222,
+2026-12-03T18:56:45.1180720Z     "effective_fps": 31.70269130027943,
+2026-12-03T18:56:45.1181296Z     "pts_gap_median_ms": 16.650000000000546,
+2026-12-03T18:56:45.1181896Z     "pts_gap_p95_ms": 66.64999999999964,
+2026-12-03T18:56:45.1182461Z     "pts_gap_max_ms": 475.7840000000001,
+2026-12-03T18:56:45.1183047Z     "nonincreasing_pts": 0,
+2026-12-03T18:56:45.1183584Z     "gaps_over_1_5_nominal": 99,
+2026-12-03T18:56:45.1184120Z     "expected_frames": 420,
+2026-12-03T18:56:45.1184665Z     "exact_duplicate_reduced_frames": 1,
+2026-12-03T18:56:45.1185242Z     "rgb_mae_max": 45.5254375,
+2026-12-03T18:56:45.1185766Z     "rgb_mae_p95": 30.252666666666666
+2026-12-03T18:56:45.1186367Z   },
+2026-12-03T18:56:45.1186815Z   "media": {
+2026-12-03T18:56:45.1187293Z     "width": 1440,
+2026-12-03T18:56:45.1187771Z     "height": 900,
+2026-12-03T18:56:45.1188270Z     "duration_ms": 6988,
+2026-12-03T18:56:45.1188798Z     "audio": false,
+2026-12-03T18:56:45.1189301Z     "frame_count": 222,
+2026-12-03T18:56:45.1189976Z     "first_video_pts_ms": 0
+2026-12-03T18:56:45.1190509Z   },
+2026-12-03T18:56:45.1191154Z   "validator": "PASS",
+2026-12-03T18:56:45.1191794Z   "recorded_header_mae": 1.5467013888888888,
+2026-12-03T18:56:45.1192460Z   "recorded_full_mae": 1.4821006944444444,
+2026-12-03T18:56:45.1193073Z   "samples": [
+2026-12-03T18:56:45.1193532Z     {
+2026-12-03T18:56:45.1193985Z       "frame": 0,
+2026-12-03T18:56:45.1194459Z       "ms": 0
+2026-12-03T18:56:45.1194917Z     },
+2026-12-03T18:56:45.1195354Z     {
+2026-12-03T18:56:45.1195794Z       "frame": 32,
+2026-12-03T18:56:45.1196272Z       "ms": 804
+2026-12-03T18:56:45.1196731Z     },
+2026-12-03T18:56:45.1197156Z     {
+2026-12-03T18:56:45.1197592Z       "frame": 38,
+2026-12-03T18:56:45.1198071Z       "ms": 1004
+2026-12-03T18:56:45.1198542Z     },
+2026-12-03T18:56:45.1198985Z     {
+2026-12-03T18:56:45.1199453Z       "frame": 46,
+2026-12-03T18:56:45.1200083Z       "ms": 1237
+2026-12-03T18:56:45.1200518Z     },
+2026-12-03T18:56:45.1200912Z     {
+2026-12-03T18:56:45.1201318Z       "frame": 53,
+2026-12-03T18:56:45.1201752Z       "ms": 1470
+2026-12-03T18:56:45.1202165Z     },
+2026-12-03T18:56:45.1202565Z     {
+2026-12-03T18:56:45.1202959Z       "frame": 60,
+2026-12-03T18:56:45.1203385Z       "ms": 1820
+2026-12-03T18:56:45.1203800Z     },
+2026-12-03T18:56:45.1204191Z     {
+2026-12-03T18:56:45.1204598Z       "frame": 69,
+2026-12-03T18:56:45.1205031Z       "ms": 2194
+2026-12-03T18:56:45.1205460Z     },
+2026-12-03T18:56:45.1215976Z     {
+2026-12-03T18:56:45.1216745Z       "frame": 74,
+2026-12-03T18:56:45.1217252Z       "ms": 2853
+2026-12-03T18:56:45.1217711Z     },
+2026-12-03T18:56:45.1218137Z     {
+2026-12-03T18:56:45.1218573Z       "frame": 110,
+2026-12-03T18:56:45.1219033Z       "ms": 3686
+2026-12-03T18:56:45.1219481Z     },
+2026-12-03T18:56:45.1220081Z     {
+2026-12-03T18:56:45.1220535Z       "frame": 124,
+2026-12-03T18:56:45.1221002Z       "ms": 4171
+2026-12-03T18:56:45.1221441Z     },
+2026-12-03T18:56:45.1221850Z     {
+2026-12-03T18:56:45.1222270Z       "frame": 144,
+2026-12-03T18:56:45.1222736Z       "ms": 4981
+2026-12-03T18:56:45.1223180Z     },
+2026-12-03T18:56:45.1223592Z     {
+2026-12-03T18:56:45.1224016Z       "frame": 196,
+2026-12-03T18:56:45.1224469Z       "ms": 6503
+2026-12-03T18:56:45.1225164Z     }
+2026-12-03T18:56:45.1225581Z   ]
+2026-12-03T18:56:45.1225994Z }
+2026-12-03T18:57:05.0263492Z [rawvideo @ 0x555a113c2080] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 415 >= 415
+2026-12-03T18:57:05.5969397Z {
+2026-12-03T18:57:05.5970469Z   "url": "https://zenless.hoyoverse.com/ja-jp/main",
+2026-12-03T18:57:05.5971179Z   "device": "desktop",
+2026-12-03T18:57:05.5971633Z   "viewport": {
+2026-12-03T18:57:05.5972056Z     "width": 1440,
+2026-12-03T18:57:05.5972464Z     "height": 900
+2026-12-03T18:57:05.5972873Z   },
+2026-12-03T18:57:05.5973612Z   "method": "headed Chromium under Xvfb, FFmpeg x11grab actual matched viewport rectangle; no audio",
+2026-12-03T18:57:05.5974463Z   "actions": [
+2026-12-03T18:57:05.5974868Z     {
+2026-12-03T18:57:05.5975255Z       "id": "down",
+2026-12-03T18:57:05.5975708Z       "before": {
+2026-12-03T18:57:05.5976129Z         "t": 10389,
+2026-12-03T18:57:05.5976543Z         "y": 0
+2026-12-03T18:57:05.5976928Z       },
+2026-12-03T18:57:05.5977316Z       "after": {
+2026-12-03T18:57:05.5977708Z         "t": 12177,
+2026-12-03T18:57:05.5978105Z         "y": 720
+2026-12-03T18:57:05.5978488Z       },
+2026-12-03T18:57:05.5978869Z       "settled": {
+2026-12-03T18:57:05.5979295Z         "t": 12793.5,
+2026-12-03T18:57:05.5979695Z         "y": 720
+2026-12-03T18:57:05.5980259Z       },
+2026-12-03T18:57:05.5980715Z       "host_begin_ms": 807.2418330000062,
+2026-12-03T18:57:05.5981268Z       "host_end_ms": 2587.093928999991,
+2026-12-03T18:57:05.5981804Z       "approx_video_change_frames": 39,
+2026-12-03T18:57:05.5982362Z       "approx_video_interval_frames": 43
+2026-12-03T18:57:05.5982871Z     },
+2026-12-03T18:57:05.5983302Z     {
+2026-12-03T18:57:05.5983720Z       "id": "up",
+2026-12-03T18:57:05.5984121Z       "before": {
+2026-12-03T18:57:05.5984522Z         "t": 13287.200000000012,
+2026-12-03T18:57:05.5985362Z         "y": 720
+2026-12-03T18:57:05.5985806Z       },
+2026-12-03T18:57:05.5986187Z       "after": {
+2026-12-03T18:57:05.5986649Z         "t": 15054.100000000006,
+2026-12-03T18:57:05.5987211Z         "y": 0
+2026-12-03T18:57:05.5987599Z       },
+2026-12-03T18:57:05.5987977Z       "settled": {
+2026-12-03T18:57:05.5988405Z         "t": 15688.299999999988,
+2026-12-03T18:57:05.5988845Z         "y": 0
+2026-12-03T18:57:05.5989226Z       },
+2026-12-03T18:57:05.5989611Z       "host_begin_ms": 3708.1903810000085,
+2026-12-03T18:57:05.5990308Z       "host_end_ms": 5466.526641000001,
+2026-12-03T18:57:05.5990835Z       "approx_video_change_frames": 41,
+2026-12-03T18:57:05.5991369Z       "approx_video_interval_frames": 46
+2026-12-03T18:57:05.5991856Z     }
+2026-12-03T18:57:05.5992214Z   ],
+2026-12-03T18:57:05.5992651Z   "capture_started": "2026-12-03T18:56:55.918621+00:00",
+2026-12-03T18:57:05.5993197Z   "errors": [],
+2026-12-03T18:57:05.5993590Z   "mode": "gesture",
+2026-12-03T18:57:05.5994030Z   "fps_requested": 120,
+2026-12-03T18:57:05.5994461Z   "measure": true,
+2026-12-03T18:57:05.5994860Z   "codec": "native",
+2026-12-03T18:57:05.5995264Z   "target_seconds": 7,
+2026-12-03T18:57:05.5995715Z   "cookie_operation": "accepted",
+2026-12-03T18:57:05.5996204Z   "promotion_dismissed": false,
+2026-12-03T18:57:05.5996672Z   "initial_geometry": {
+2026-12-03T18:57:05.5997080Z     "y": 0,
+2026-12-03T18:57:05.5997462Z     "document_height": 4835,
+2026-12-03T18:57:05.5997913Z     "width": 1440,
+2026-12-03T18:57:05.5998300Z     "height": 900
+2026-12-03T18:57:05.5998679Z   },
+2026-12-03T18:57:05.5999052Z   "browser_version": "159.0.8154.6",
+2026-12-03T18:57:05.6000018Z   "browser_executable": "/home/runner/.cache/ms-playwright/chromium-1255/chrome-linux64/chrome",
+2026-12-03T18:57:05.6000906Z   "window": {
+2026-12-03T18:57:05.6001311Z     "innerWidth": 1440,
+2026-12-03T18:57:05.6001844Z     "innerHeight": 900,
+2026-12-03T18:57:05.6002283Z     "outerWidth": 1448,
+2026-12-03T18:57:05.6002736Z     "outerHeight": 985,
+2026-12-03T18:57:05.6003192Z     "screenX": 0,
+2026-12-03T18:57:05.6003583Z     "screenY": 0,
+2026-12-03T18:57:05.6004025Z     "screenWidth": 1440,
+2026-12-03T18:57:05.6004863Z     "screenHeight": 900
+2026-12-03T18:57:05.6005320Z   },
+2026-12-03T18:57:05.6005703Z   "capture_rect": {
+2026-12-03T18:57:05.6006133Z     "x": 0,
+2026-12-03T18:57:05.6006504Z     "y": 87,
+2026-12-03T18:57:05.6006916Z     "width": 1440,
+2026-12-03T18:57:05.6007311Z     "height": 900,
+2026-12-03T18:57:05.6007780Z     "reference_header_mae": 0.5075520833333333,
+2026-12-03T18:57:05.6008342Z     "reference_full_mae": 3.4939062499999998
+2026-12-03T18:57:05.6008879Z   },
+2026-12-03T18:57:05.6009540Z   "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+2026-12-03T18:57:05.6010762Z   "ffprobe": "ffprobe version 6.1.1-3ubuntu5 Copyright (c) 2007-2023 the FFmpeg developers",
+2026-12-03T18:57:05.6011596Z   "launch_epoch_us": 1796324215918640,
+2026-12-03T18:57:05.6012126Z   "native_start": {
+2026-12-03T18:57:05.6012570Z     "stream": "1"
+2026-12-03T18:57:05.6012956Z   },
+2026-12-03T18:57:05.6013317Z   "native_stop": {
+2026-12-03T18:57:05.6013825Z     "finalize_ms": 41.77925299998719,
+2026-12-03T18:57:05.6014325Z     "drain_ms": 41.748776000019916,
+2026-12-03T18:57:05.6014785Z     "bytes": 1543094
+2026-12-03T18:57:05.6015186Z   },
+2026-12-03T18:57:05.6015671Z   "end_url": "https://zenless.hoyoverse.com/ja-jp/main",
+2026-12-03T18:57:05.6016267Z   "final_geometry": {
+2026-12-03T18:57:05.6016667Z     "y": 0,
+2026-12-03T18:57:05.6017055Z     "document_height": 4835,
+2026-12-03T18:57:05.6017514Z     "width": 1440,
+2026-12-03T18:57:05.6017934Z     "height": 900
+2026-12-03T18:57:05.6018322Z   },
+2026-12-03T18:57:05.6018686Z   "metrics": [
+2026-12-03T18:57:05.6019062Z     {
+2026-12-03T18:57:05.6019446Z       "direction": "down",
+2026-12-03T18:57:05.6020077Z       "actual_travel_px": 720,
+2026-12-03T18:57:05.6020555Z       "t10_ms": 271.2,
+2026-12-03T18:57:05.6020976Z       "t90_ms": 1471.2,
+2026-12-03T18:57:05.6021651Z       "t95_ms": 1654.5,
+2026-12-03T18:57:05.6022114Z       "t10_to_90_ms": 1200.0,
+2026-12-03T18:57:05.6022590Z       "max_observed_step_px": 148,
+2026-12-03T18:57:05.6023106Z       "distinct_intermediate_y": 12,
+2026-12-03T18:57:05.6023647Z       "raf_gap_median_ms": 16.700000000000728,
+2026-12-03T18:57:05.6024184Z       "raf_gap_p95_ms": 183.29999999999927,
+2026-12-03T18:57:05.6024687Z       "raf_gap_max_ms": 316.7000000000007,
+2026-12-03T18:57:05.6025204Z       "host_call_ms": 1779.8520959999848
+2026-12-03T18:57:05.6025673Z     },
+2026-12-03T18:57:05.6026031Z     {
+2026-12-03T18:57:05.6026453Z       "direction": "up",
+2026-12-03T18:57:05.6026925Z       "actual_travel_px": 720,
+2026-12-03T18:57:05.6027400Z       "t10_ms": 189.6,
+2026-12-03T18:57:05.6027850Z       "t90_ms": 1439.5,
+2026-12-03T18:57:05.6028286Z       "t95_ms": 1472.9,
+2026-12-03T18:57:05.6028726Z       "t10_to_90_ms": 1249.9,
+2026-12-03T18:57:05.6029216Z       "max_observed_step_px": 83,
+2026-12-03T18:57:05.6029729Z       "distinct_intermediate_y": 17,
+2026-12-03T18:57:05.6030447Z       "raf_gap_median_ms": 16.700000000000728,
+2026-12-03T18:57:05.6031030Z       "raf_gap_p95_ms": 133.39999999999964,
+2026-12-03T18:57:05.6031572Z       "raf_gap_max_ms": 183.3000000000011,
+2026-12-03T18:57:05.6032099Z       "host_call_ms": 1758.3362599999928
+2026-12-03T18:57:05.6032585Z     }
+2026-12-03T18:57:05.6032947Z   ],
+2026-12-03T18:57:05.6033527Z   "sha256": "5bcb8adaa7362178046a3258ae970fc51951ced4d5428f2c61ff25736d1f7f32",
+2026-12-03T18:57:05.6034257Z   "stream_info": {
+2026-12-03T18:57:05.6034666Z     "streams": [
+2026-12-03T18:57:05.6035060Z       {
+2026-12-03T18:57:05.6035425Z         "index": 0,
+2026-12-03T18:57:05.6035845Z         "codec_name": "av1",
+2026-12-03T18:57:05.6036378Z         "codec_long_name": "Alliance for Open Media AV1",
+2026-12-03T18:57:05.6036956Z         "profile": "Main",
+2026-12-03T18:57:05.6037412Z         "codec_type": "video",
+2026-12-03T18:57:05.6037875Z         "codec_tag_string": "av01",
+2026-12-03T18:57:05.6038372Z         "codec_tag": "0x31307661",
+2026-12-03T18:57:05.6038860Z         "width": 1440,
+2026-12-03T18:57:05.6039282Z         "height": 900,
+2026-12-03T18:57:05.6040164Z         "coded_width": 1440,
+2026-12-03T18:57:05.6040627Z         "coded_height": 900,
+2026-12-03T18:57:05.6041089Z         "closed_captions": 0,
+2026-12-03T18:57:05.6041566Z         "film_grain": 0,
+2026-12-03T18:57:05.6042013Z         "has_b_frames": 0,
+2026-12-03T18:57:05.6042474Z         "sample_aspect_ratio": "1:1",
+2026-12-03T18:57:05.6042975Z         "display_aspect_ratio": "8:5",
+2026-12-03T18:57:05.6043482Z         "pix_fmt": "yuv420p",
+2026-12-03T18:57:05.6043943Z         "level": 8,
+2026-12-03T18:57:05.6044352Z         "color_range": "pc",
+2026-12-03T18:57:05.6044816Z         "color_space": "bt709",
+2026-12-03T18:57:05.6045390Z         "color_transfer": "iec61966-2-1",
+2026-12-03T18:57:05.6045915Z         "color_primaries": "bt709",
+2026-12-03T18:57:05.6046401Z         "refs": 1,
+2026-12-03T18:57:05.6046786Z         "id": "0x1",
+2026-12-03T18:57:05.6047211Z         "r_frame_rate": "60/1",
+2026-12-03T18:57:05.6047672Z         "avg_frame_rate": "96000/3023",
+2026-12-03T18:57:05.6048155Z         "time_base": "1/120000",
+2026-12-03T18:57:05.6048614Z         "start_pts": 0,
+2026-12-03T18:57:05.6049031Z         "start_time": "0.000000",
+2026-12-03T18:57:05.6049486Z         "duration_ts": 831325,
+2026-12-03T18:57:05.6050083Z         "duration": "6.927708",
+2026-12-03T18:57:05.6050546Z         "bit_rate": "1778845",
+2026-12-03T18:57:05.6050989Z         "extradata_size": 20,
+2026-12-03T18:57:05.6051443Z         "disposition": {
+2026-12-03T18:57:05.6051878Z           "default": 1,
+2026-12-03T18:57:05.6052276Z           "dub": 0,
+2026-12-03T18:57:05.6052665Z           "original": 0,
+2026-12-03T18:57:05.6053080Z           "comment": 0,
+2026-12-03T18:57:05.6053485Z           "lyrics": 0,
+2026-12-03T18:57:05.6053903Z           "karaoke": 0,
+2026-12-03T18:57:05.6054315Z           "forced": 0,
+2026-12-03T18:57:05.6054732Z           "hearing_impaired": 0,
+2026-12-03T18:57:05.6055428Z           "visual_impaired": 0,
+2026-12-03T18:57:05.6055914Z           "clean_effects": 0,
+2026-12-03T18:57:05.6056368Z           "attached_pic": 0,
+2026-12-03T18:57:05.6056827Z           "timed_thumbnails": 0,
+2026-12-03T18:57:05.6057284Z           "non_diegetic": 0,
+2026-12-03T18:57:05.6057732Z           "captions": 0,
+2026-12-03T18:57:05.6058154Z           "descriptions": 0,
+2026-12-03T18:57:05.6058591Z           "metadata": 0,
+2026-12-03T18:57:05.6059012Z           "dependent": 0,
+2026-12-03T18:57:05.6059440Z           "still_image": 0
+2026-12-03T18:57:05.6059999Z         },
+2026-12-03T18:57:05.6067389Z         "tags": {
+2026-12-03T18:57:05.6068086Z           "creation_time": "2026-12-03T18:57:02.000000Z",
+2026-12-03T18:57:05.6069128Z           "language": "und",
+2026-12-03T18:57:05.6069759Z           "handler_name": "VideoHandler",
+2026-12-03T18:57:05.6071123Z           "vendor_id": "[0][0][0][0]",
+2026-12-03T18:57:05.6071879Z           "encoder": "AV1 Coding"
+2026-12-03T18:57:05.6072766Z         }
+2026-12-03T18:57:05.6073354Z       }
+2026-12-03T18:57:05.6074163Z     ],
+2026-12-03T18:57:05.6074815Z     "format": {
+2026-12-03T18:57:05.6075853Z       "filename": "/home/runner/work/_temp/native-cdp/native-120/recording.mp4",
+2026-12-03T18:57:05.6076682Z       "nb_streams": 1,
+2026-12-03T18:57:05.6077529Z       "nb_programs": 0,
+2026-12-03T18:57:05.6079686Z       "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+2026-12-03T18:57:05.6080987Z       "format_long_name": "QuickTime / MOV",
+2026-12-03T18:57:05.6081660Z       "start_time": "0.000000",
+2026-12-03T18:57:05.6082563Z       "duration": "6.927708",
+2026-12-03T18:57:05.6083239Z       "size": "1543094",
+2026-12-03T18:57:05.6084088Z       "bit_rate": "1781938",
+2026-12-03T18:57:05.6084781Z       "probe_score": 100,
+2026-12-03T18:57:05.6085614Z       "tags": {
+2026-12-03T18:57:05.6086249Z         "major_brand": "isom",
+2026-12-03T18:57:05.6087189Z         "minor_version": "512",
+2026-12-03T18:57:05.6087931Z         "compatible_brands": "isomiso6iso2av01mp41",
+2026-12-03T18:57:05.6088998Z         "creation_time": "2026-12-03T18:57:02.000000Z"
+2026-12-03T18:57:05.6089648Z       }
+2026-12-03T18:57:05.6091078Z     }
+2026-12-03T18:57:05.6091655Z   },
+2026-12-03T18:57:05.6092486Z   "bytes": 1543094,
+2026-12-03T18:57:05.6093179Z   "video_metrics": {
+2026-12-03T18:57:05.6094036Z     "frames": 220,
+2026-12-03T18:57:05.6094598Z     "effective_fps": 31.65022083616415,
+2026-12-03T18:57:05.6095549Z     "pts_gap_median_ms": 16.659000000000106,
+2026-12-03T18:57:05.6096269Z     "pts_gap_p95_ms": 49.99200000000019,
+2026-12-03T18:57:05.6097236Z     "pts_gap_max_ms": 466.183,
+2026-12-03T18:57:05.6097965Z     "nonincreasing_pts": 1,
+2026-12-03T18:57:05.6098865Z     "gaps_over_1_5_nominal": 217,
+2026-12-03T18:57:05.6099590Z     "expected_frames": 840,
+2026-12-03T18:57:05.6100745Z     "exact_duplicate_reduced_frames": 1,
+2026-12-03T18:57:05.6101439Z     "rgb_mae_max": 52.8323125,
+2026-12-03T18:57:05.6102341Z     "rgb_mae_p95": 28.723854166666666
+2026-12-03T18:57:05.6103025Z   },
+2026-12-03T18:57:05.6103830Z   "validator": "FAIL",
+2026-12-03T18:57:05.6104620Z   "validation_error": "nonmonotonic/out-of-range frame timestamps"
+2026-12-03T18:57:05.6105687Z }
+2026-12-03T18:57:05.6559056Z ##[error]Process completed with exit code 1.
+2026-12-03T18:57:05.6647596Z ##[group]Run actions/upload-artifact@v4
+2026-12-03T18:57:05.6647923Z with:
+2026-12-03T18:57:05.6648142Z   name: native-cdp-trial-3
+2026-12-03T18:57:05.6648425Z   path: /home/runner/work/_temp/native-cdp/
+2026-12-03T18:57:05.6648723Z   retention-days: 2
+2026-12-03T18:57:05.6648951Z   if-no-files-found: warn
+2026-12-03T18:57:05.6649199Z   compression-level: 6
+2026-12-03T18:57:05.6649427Z   overwrite: false
+2026-12-03T18:57:05.6649649Z   include-hidden-files: false
+2026-12-03T18:57:05.6650170Z env:
+2026-12-03T18:57:05.6650467Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-03T18:57:05.6650917Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-03T18:57:05.6651357Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-03T18:57:05.6651751Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-03T18:57:05.6652160Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-03T18:57:05.6652601Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-03T18:57:05.6652936Z ##[endgroup]
+2026-12-03T18:57:05.8598194Z (node:5587) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-03T18:57:05.8605887Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-03T18:57:05.9363545Z With the provided path, there will be 26 files uploaded
+2026-12-03T18:57:05.9364647Z Artifact name is valid!
+2026-12-03T18:57:05.9365119Z Root directory input is valid!
+2026-12-03T18:57:06.4147355Z Beginning upload of artifact content to blob storage
+2026-12-03T18:57:06.7565753Z (node:5587) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-03T18:57:07.6267269Z Uploaded bytes 8388608
+2026-12-03T18:57:07.8811399Z Uploaded bytes 13665387
+2026-12-03T18:57:07.9548579Z Finished uploading artifact content to blob storage!
+2026-12-03T18:57:07.9550387Z SHA256 digest of uploaded artifact zip is 4b443f6484bd7e97cba38e930b8b94f1fec4eebe986127df9e3996ca500f0a4f
+2026-12-03T18:57:07.9551852Z Finalizing artifact upload
+2026-12-03T18:57:08.4779313Z Artifact native-cdp-trial-3.zip successfully finalized. Artifact ID 15762467364
+2026-12-03T18:57:08.4781390Z Artifact native-cdp-trial-3 has been successfully uploaded! Final size is 13665387 bytes. Artifact ID is 15762467364
+2026-12-03T18:57:08.4788857Z Artifact download URL: https://github.com/DarumaPPAP/DesignMemory/actions/runs/47179019313/artifacts/15762467364
+2026-12-03T18:57:08.5047841Z Post job cleanup.
+2026-12-03T18:57:08.6007184Z [command]/usr/bin/git version
+2026-12-03T18:57:08.6080600Z git version 2.56.1
+2026-12-03T18:57:08.6181071Z Temporarily overriding HOME='/home/runner/work/_temp/1404751d-b7b0-4cb9-8b2a-13664b87ba9e' before making global git config changes
+2026-12-03T18:57:08.6200905Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-03T18:57:08.6231220Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/DesignMemory/DesignMemory
+2026-12-03T18:57:08.6291212Z Removing SSH command configuration
+2026-12-03T18:57:08.6292189Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-03T18:57:08.6294775Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-03T18:57:08.6712395Z Removing HTTP extra header
+2026-12-03T18:57:08.6743371Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-03T18:57:08.6802217Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-03T18:57:08.7430643Z Removing includeIf entries pointing to credentials config files
+2026-12-03T18:57:08.7451116Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-03T18:57:08.7581225Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-03T18:57:08.8411735Z Cleaning up orphan processes
+2026-12-03T18:57:08.8829203Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/setup-python@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

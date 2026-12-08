@@ -1,0 +1,78 @@
+{
+  "source_repository": "DarumaPPAP/DesignMemory",
+  "pr": 38,
+  "files": [
+    {
+      "sha": "b2ff9c4b95085de3fc5d6ce90764f851cefad11a89f29b5c3c63a5f8556a978d",
+      "filename": ".agents/skills/designmemory-analyze/references/dynamic-observation.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "blob_url": "https://github.com/DarumaPPAP/DesignMemory/blob/5b4900f81b57ec4c716699e236a5abdebcc732fd7b2b2d6b6688703e57d817d4/.agents%2Fskills%2Fdesignmemory-analyze%2Freferences%2Fdynamic-observation.md",
+      "raw_url": "https://github.com/DarumaPPAP/DesignMemory/raw/5b4900f81b57ec4c716699e236a5abdebcc732fd7b2b2d6b6688703e57d817d4/.agents%2Fskills%2Fdesignmemory-analyze%2Freferences%2Fdynamic-observation.md",
+      "contents_url": "https://api.github.com/repos/DarumaPPAP/DesignMemory/contents/.agents%2Fskills%2Fdesignmemory-analyze%2Freferences%2Fdynamic-observation.md?ref=5b4900f81b57ec4c716699e236a5abdebcc732fd7b2b2d6b6688703e57d817d4",
+      "patch": "@@ -1,6 +1,6 @@\n # 動的観測手順\n \n-1. 固定HEAD、AGENTS.md、登録規約、動的分析規約、対象登録資料を確認する。録画は対象ページの正規UI操作によって取得する。Cookie案内・初回告知・認証・個人情報・保存権利を確認する。対象操作以外の映像や個人情報は含めない。録画開始・終了、Viewport、デバイス、操作の記録、実際の音声収録可否を明示する。未確認・未録画を成功としない。\n+1. 固定HEAD、AGENTS.md、登録規約、動的分析規約、対象登録資料を確認する。録画は対象ページの正規UI操作によって取得する。Cookie案内・初回告知・認証・個人情報・保存権利を確認する。静的登録と同じ専用一時ブラウザのCookie方針（拒否・必須Cookie優先、Cookie同意のみ accepted 可）を使用する。通常画面の実画像確認は必須。対象操作以外の映像や個人情報は含めない。録画開始・終了、Viewport、デバイス、操作の記録、実際の音声収録可否を明示する。未確認・未録画を成功としない。\n 2. 元動画を保存し、実際の動画を視聴する。音声を扱える場合は必要な区間を試聴する。静止フレームしか確認できない場合、連続的な挙動・音声は未観測とし、音声の記述をしない。動画取得・試聴の自動化は現行CLIにはない。\n 3. tools/dynamic_analysis.py --clip <local.mp4> --output <scratch> で実フレーム番号とPTS由来のmsを確認する。必要なら別の空のoutputに --frames を指定して開始前・途中・終了後・再操作等の重要なフレームを抽出する。元動画を加工・AI生成しない。\n 4. 各要素をLayout/UI/Effect/Visual Designのいずれかに割り当てる。実際の状態変化、操作との時刻関係、見える移動・Scale・Opacity・色・Mask・粒子等を記述する。時間は選択したフレームの観測区間。正確なDuration/Easing・Shader・音の内部パラメータは推定と明記する。Triggerは録画で見えた操作または同期済みの実操作ログのみ。因果関係が不明ならnull。"
+    },
+    {
+      "sha": "dd45c70c007b1aed0e9a4b17fb793b247573162fb3bb1db14e7fbc6c94bc01ba",
+      "filename": "docs/dynamic-analysis.md",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "changes": 2,
+      "blob_url": "https://github.com/DarumaPPAP/DesignMemory/blob/5b4900f81b57ec4c716699e236a5abdebcc732fd7b2b2d6b6688703e57d817d4/docs%2Fdynamic-analysis.md",
+      "raw_url": "https://github.com/DarumaPPAP/DesignMemory/raw/5b4900f81b57ec4c716699e236a5abdebcc732fd7b2b2d6b6688703e57d817d4/docs%2Fdynamic-analysis.md",
+      "contents_url": "https://api.github.com/repos/DarumaPPAP/DesignMemory/contents/docs%2Fdynamic-analysis.md?ref=5b4900f81b57ec4c716699e236a5abdebcc732fd7b2b2d6b6688703e57d817d4",
+      "patch": "@@ -11,6 +11,8 @@\n - Layout：操作に伴う領域構成の変化。\n - Visual Design：キービジュアルや背景等の時間的変化。\n \n+正常画面確認のCookie状態は静的登録と同じ absent / rejected / necessary-only / closed / accepted（Cookie同意のみ）を許容する。拒否・必須Cookie優先、専用一時ブラウザ内の正規UI操作に限り、同意操作だけでは正常画面承認としない。認証・規約等への同意は対象外。\n+\n 対象は録画済みローカル素材の取り込みと観測の記録。Playwrightや画面録画による取得自動化、音声収録の自動化、音声認識、Easingフィッティング、操作ログの自動同期、全画面の自動状態探索は行わない。時間軸は先頭動画フレームのbest effort PTSを0 msとする。整数msは丸め値であり、入力遅延・描画フレーム・音声時刻の精密測定ではない。\n \n ## 保存契約"
+    },
+    {
+      "sha": "d9f00284a666fe2e4db54a1d465209c2367965eb9c2fcdbfcc926aca0ebd5799",
+      "filename": "tools/dynamic_analysis.py",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "blob_url": "https://github.com/DarumaPPAP/DesignMemory/blob/5b4900f81b57ec4c716699e236a5abdebcc732fd7b2b2d6b6688703e57d817d4/tools%2Fdynamic_analysis.py",
+      "raw_url": "https://github.com/DarumaPPAP/DesignMemory/raw/5b4900f81b57ec4c716699e236a5abdebcc732fd7b2b2d6b6688703e57d817d4/tools%2Fdynamic_analysis.py",
+      "contents_url": "https://api.github.com/repos/DarumaPPAP/DesignMemory/contents/tools%2Fdynamic_analysis.py?ref=5b4900f81b57ec4c716699e236a5abdebcc732fd7b2b2d6b6688703e57d817d4",
+      "patch": "@@ -152,7 +152,7 @@ def validate_manifest(resource, m, info):\n             \"capture timestamp must include timezone\")\n     review = c[\"review\"]\n     require(fields(review,(\"state\",\"cookie\",\"overlay\",\"note\")) and review[\"state\"]==\"normal\"\n-            and review[\"cookie\"] in (\"absent\",\"rejected\",\"necessary-only\",\"closed\")\n+            and review[\"cookie\"] in (\"absent\",\"rejected\",\"necessary-only\",\"closed\",\"accepted\")\n             and review[\"overlay\"] in (\"absent\",\"dismissed\") and text(review[\"note\"]),\n             \"normal recording review required\")\n     require(not c[\"audio_reviewed\"] or info[\"audio\"], \"audio reviewed but recording has no audio\")"
+    },
+    {
+      "sha": "2be7b79c49dcdc397843ef4d70b485f5d40fb5b41a8be203b4f5c1a625792ec3",
+      "filename": "tools/tests/test_analyze.py",
+      "status": "modified",
+      "additions": 16,
+      "deletions": 0,
+      "changes": 16,
+      "blob_url": "https://github.com/DarumaPPAP/DesignMemory/blob/5b4900f81b57ec4c716699e236a5abdebcc732fd7b2b2d6b6688703e57d817d4/tools%2Ftests%2Ftest_analyze.py",
+      "raw_url": "https://github.com/DarumaPPAP/DesignMemory/raw/5b4900f81b57ec4c716699e236a5abdebcc732fd7b2b2d6b6688703e57d817d4/tools%2Ftests%2Ftest_analyze.py",
+      "contents_url": "https://api.github.com/repos/DarumaPPAP/DesignMemory/contents/tools%2Ftests%2Ftest_analyze.py?ref=5b4900f81b57ec4c716699e236a5abdebcc732fd7b2b2d6b6688703e57d817d4",
+      "patch": "@@ -650,6 +650,22 @@ def test_dynamic_rejects_invalid_timing_review_audio_and_hash(self):\n                 self.append_temporal(clip,bad)\n         self.assertFalse(self.analysis_path.exists())\n \n+    def test_dynamic_cookie_accepted_requires_normal_review(self):\n+        clip,m=self.temporal_fixture(audio=False,extension=\".webm\")\n+        m[\"capture\"][\"review\"][\"cookie\"]=\"accepted\"\n+        m[\"capture\"][\"review\"][\"note\"]=\"synthetic fixture: scoped cookie consent, normal screen\"\n+        self.assertEqual(self.append_temporal(clip,m,False)[\"status\"],\"PLAN\")\n+        for state,cookie,overlay in ((\"pending\",\"accepted\",\"absent\"),\n+                                     (\"normal\",\"unknown\",\"absent\"),\n+                                     (\"normal\",\"accepted\",\"unknown\")):\n+            import copy\n+            bad=copy.deepcopy(m)\n+            bad[\"capture\"][\"review\"].update(state=state,cookie=cookie,overlay=overlay)\n+            with self.assertRaises(ValueError):\n+                self.append_temporal(clip,bad,False)\n+        self.assertEqual(self.append_temporal(clip,m)[\"status\"],\"APPENDED\")\n+        self.assertEqual(validate_all(self.root)[\"runs\"],1)\n+\n     def test_dynamic_webm(self):\n         clip,m=self.temporal_fixture(audio=False,extension=\".webm\")\n         self.append_temporal(clip,m)"
+    }
+  ],
+  "comments": [
+    {
+      "url": "https://github.com/DarumaPPAP/DesignMemory/pull/38#issuecomment-7397494033",
+      "body": "#50と文書競合のため、最新mainを基点とした代替PR #51で同一の実装・回帰テストを移植しMerge済み。元PRは代替完了としてCloseします。Merge SHA: fa223a25ed2f3a7864241218e8e73aca2ab0a54abf8470c72f6b995e769bdd61",
+      "user": {
+        "login": "DarumaPPAP",
+        "name": "DarumaPPAP",
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/236393470?v=4",
+        "id": 236393470
+      },
+      "id": 7397494033,
+      "pull_request_review_id": null,
+      "in_reply_to_id": null,
+      "created_at": null,
+      "updated_at": null,
+      "review": null,
+      "side": null,
+      "line": null,
+      "start_line": null,
+      "path": null,
+      "body_html": "<p dir=\"auto\">#50と文書競合のため、最新mainを基点とした代替PR #51で同一の実装・回帰テストを移植しMerge済み。元PRは代替完了としてCloseします。Merge SHA: <a class=\"commit-link\" data-hovercard-type=\"commit\" data-hovercard-url=\"https://github.com/DarumaPPAP/DesignMemory/commit/fa223a25ed2f3a7864241218e8e73aca2ab0a54abf8470c72f6b995e769bdd61/hovercard\" href=\"https://github.com/DarumaPPAP/DesignMemory/commit/fa223a25ed2f3a7864241218e8e73aca2ab0a54abf8470c72f6b995e769bdd61\"><tt>fa223a2</tt></a></p>"
+    }
+  ]
+}

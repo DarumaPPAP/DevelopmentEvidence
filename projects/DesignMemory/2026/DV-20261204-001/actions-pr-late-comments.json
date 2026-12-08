@@ -1,0 +1,194 @@
+{
+  "source_repository": "DarumaPPAP/DesignMemory",
+  "pull_requests": [
+    {
+      "pr": 57,
+      "url": "https://github.com/DarumaPPAP/DesignMemory/pull/57",
+      "title": "DarumaPPAP/DesignMemory PR #57 comments",
+      "comments": [
+        {
+          "url": "https://github.com/DarumaPPAP/DesignMemory/pull/57#issuecomment-7404038715",
+          "body": "2026-12-04 JST再監査: run 47267881441の3 ZIPを取得し全SHA-256をGitHub digestと実バイト照合一致。15 capture.json、元MP4 9本のSHA-256とffprobe全フレームPTSを再照合、9/9 210frames、PTS最大34–38ms、構図7px、既存validator PASS、全往復1106px。下りrAF p95 / max / 近静止の各中央値(ms): B1 83.4/149.9/—、A1 116.6/316.7/100、B2 50.1/133.3/—、A2 100/150/101、S11 116.7/233.4/100。Encoder CPU秒中央値 A1 2.15/A2 3.48/S11 2.69。S11はA2よりrAF悪化・近静止に一貫した改善なし。A2維持。全9動画のPTSは品質Gate内だが実提示間隔/人間連続視聴は別。4/8CPU・実GPUは未検証。追加最適化は別検証PRで行い、正式素材・Skillは変更しない。",
+          "user": {
+            "login": "DarumaPPAP",
+            "name": "DarumaPPAP",
+            "email": null,
+            "avatar_url": "https://avatars.githubusercontent.com/u/236393470?v=4",
+            "id": 236393470
+          },
+          "id": 7404038715,
+          "pull_request_review_id": null,
+          "in_reply_to_id": null,
+          "created_at": "2026-12-04T06:54:58Z",
+          "updated_at": "2026-12-04T06:54:58Z",
+          "review": null,
+          "side": null,
+          "line": null,
+          "start_line": null,
+          "path": null,
+          "body_html": "<p dir=\"auto\">2026-12-04 JST再監査: run 47267881441の3 ZIPを取得し全SHA-256をGitHub digestと実バイト照合一致。15 capture.json、元MP4 9本のSHA-256とffprobe全フレームPTSを再照合、9/9 210frames、PTS最大34–38ms、構図7px、既存validator PASS、全往復1106px。下りrAF p95 / max / 近静止の各中央値(ms): B1 83.4/149.9/—、A1 116.6/316.7/100、B2 50.1/133.3/—、A2 100/150/101、S11 116.7/233.4/100。Encoder CPU秒中央値 A1 2.15/A2 3.48/S11 2.69。S11はA2よりrAF悪化・近静止に一貫した改善なし。A2維持。全9動画のPTSは品質Gate内だが実提示間隔/人間連続視聴は別。4/8CPU・実GPUは未検証。追加最適化は別検証PRで行い、正式素材・Skillは変更しない。</p>"
+        }
+      ]
+    },
+    {
+      "pr": 58,
+      "url": "https://github.com/DarumaPPAP/DesignMemory/pull/58",
+      "title": "DarumaPPAP/DesignMemory PR #58 comments",
+      "comments": [
+        {
+          "url": "https://github.com/DarumaPPAP/DesignMemory/pull/58#issuecomment-7404499234",
+          "body": "ユーザー連続視聴評価（提示した第1試行の元MP4）: E/F/CはAより目に見えて良い。一方、Filter=1の条件はスクロールが速く感じられ、他の条件では滑らかさ（ぬるっと感）が伝わるとの指摘。Filterが原因かは未確定。第1試行の下りrAF観測10→90%時間(ms)/最大位置step(px): A 116.7/541, E 166.6/398, F 266.6/514, EF 250/296, C 216.6/345。全条件入力4320px/s・1106px。FはEより観測時間が長く、速度そのものの増加は示さない。rAFは実提示フレームを保証しない。3反復のPTS<=40msはE/F各3/3、EF/C各2/3（EF 65ms、C 57msの失敗あり）。Eを次の比較の暫定第一候補とし、Filter=1の採用は保留。滑らかさ・移動時間・入力忠実性を別判定し、元MP4で最終判断する。正式採用やMergeは未実施。",
+          "user": {
+            "login": "DarumaPPAP",
+            "name": "DarumaPPAP",
+            "email": null,
+            "avatar_url": "https://avatars.githubusercontent.com/u/236393470?v=4",
+            "id": 236393470
+          },
+          "id": 7404499234,
+          "pull_request_review_id": null,
+          "in_reply_to_id": null,
+          "created_at": "2026-12-04T07:17:21Z",
+          "updated_at": "2026-12-04T07:17:21Z",
+          "review": null,
+          "side": null,
+          "line": null,
+          "start_line": null,
+          "path": null,
+          "body_html": "<p dir=\"auto\">ユーザー連続視聴評価（提示した第1試行の元MP4）: E/F/CはAより目に見えて良い。一方、Filter=1の条件はスクロールが速く感じられ、他の条件では滑らかさ（ぬるっと感）が伝わるとの指摘。Filterが原因かは未確定。第1試行の下りrAF観測10→90%時間(ms)/最大位置step(px): A 116.7/541, E 166.6/398, F 266.6/514, EF 250/296, C 216.6/345。全条件入力4320px/s・1106px。FはEより観測時間が長く、速度そのものの増加は示さない。rAFは実提示フレームを保証しない。3反復のPTS&lt;=40msはE/F各3/3、EF/C各2/3（EF 65ms、C 57msの失敗あり）。Eを次の比較の暫定第一候補とし、Filter=1の採用は保留。滑らかさ・移動時間・入力忠実性を別判定し、元MP4で最終判断する。正式採用やMergeは未実施。</p>"
+        }
+      ]
+    },
+    {
+      "pr": 59,
+      "url": "https://github.com/DarumaPPAP/DesignMemory/pull/59",
+      "title": "DarumaPPAP/DesignMemory PR #59 comments",
+      "comments": [
+        {
+          "url": "https://github.com/DarumaPPAP/DesignMemory/pull/59#issuecomment-7404654558",
+          "body": "事前再監査: #58の実Artifact 3 ZIP内のA/E/F/EF/R/C/S全21 MP4のSHA-256をcapture.jsonと照合一致。A/E/F/EF/Sのmultiple_raster_threadsは全反復disabled_off、R/Cは全反復enabled_force_on。従ってAutoとR1の同等性を確認する対照を残す。Eの下りrAF p95は50.0/83.3/66.6ms、最大step398/875/482px、PTS最大36/36/38ms。10→90%観測時間0msは閾値が同じrAFサンプルで横断されたことを示し、実時間0とは解釈しない。新比較は元MP4を優先、未観測の速度や滑らかさを定量値で断定しない。",
+          "user": {
+            "login": "DarumaPPAP",
+            "name": "DarumaPPAP",
+            "email": null,
+            "avatar_url": "https://avatars.githubusercontent.com/u/236393470?v=4",
+            "id": 236393470
+          },
+          "id": 7404654558,
+          "pull_request_review_id": null,
+          "in_reply_to_id": null,
+          "created_at": "2026-12-04T07:25:24Z",
+          "updated_at": "2026-12-04T07:25:24Z",
+          "review": null,
+          "side": null,
+          "line": null,
+          "start_line": null,
+          "path": null,
+          "body_html": "<p dir=\"auto\">事前再監査: #58の実Artifact 3 ZIP内のA/E/F/EF/R/C/S全21 MP4のSHA-256をcapture.jsonと照合一致。A/E/F/EF/Sのmultiple_raster_threadsは全反復disabled_off、R/Cは全反復enabled_force_on。従ってAutoとR1の同等性を確認する対照を残す。Eの下りrAF p95は50.0/83.3/66.6ms、最大step398/875/482px、PTS最大36/36/38ms。10→90%観測時間0msは閾値が同じrAFサンプルで横断されたことを示し、実時間0とは解釈しない。新比較は元MP4を優先、未観測の速度や滑らかさを定量値で断定しない。</p>"
+        },
+        {
+          "url": "https://github.com/DarumaPPAP/DesignMemory/pull/59#issuecomment-7405065121",
+          "body": "## 実測結果（2026-12-04 JST）\n固定HEAD cf89bd9f3754dd397b13adba0906b0a947e21286791f8ea1a9284c3f0adf75e1、run 47288939848の3 jobおよび回帰CI 47288939819 success。Artifacts 15819006346/15819507136/15819681980を実バイトでGitHub digestとSHA-256照合一致。元MP4 12本もcapture.jsonのSHA-256一致。ffprobe再計測で全210frames、1920×946、H264単一stream、非増加PTS0、全往復1106px、構図誤差7px（capture.json）、inspect全PASS。別途暫定PTS<=40ms GateはA 3/3、E 1/3、R1 2/3、R2 1/3。各PTS最大(ms) A 35/36/38、E 49/54/36、R1 37/50/36、R2 46/69/35。\n\n下りrAF p95 / max / 最大step / 途中位置数 / 近静止最大の中央値: A 66.7/216.7/529/2/67、E 83.4/200.1/550/3/167、R1 99.9/133.4/545/4/100、R2 100/199.9/472/3/116。Encoder CPU秒中央値 A3.67/E3.13/R1 3.05/R2 2.84。A/E/R1は全反復multiple_raster_threads=disabled_off、R2はenabled_force_on。R1の改善をRaster設定の因果と断定しない。第1/2反復EPYC7763、第3反復EPYC9V45で全方式のrAF p95約50ms、近静止33–34ms。CPU modelと他の環境差が交絡。Eの第1反復/R2の第2反復の10→90%は同一rAFサンプルで閾値通過、0msは実移動時間でなく観測不足。前回#58でのEの視聴評価を今回の動画へ転用しない。\n\n暫定: R1は追加視聴候補、R2強制は採用根拠不足。Aだけ今回PTS品質Gate全通過。E/R1とも正式採用条件未達。元MP4全12本をユーザーへ提示し、速度感と滑らかさの連続視聴評価を待つ。AIによる人間相当の連続視聴は未実施。正式設定・Skill・素材・予算変更なし、Mergeしない。",
+          "user": {
+            "login": "DarumaPPAP",
+            "name": "DarumaPPAP",
+            "email": null,
+            "avatar_url": "https://avatars.githubusercontent.com/u/236393470?v=4",
+            "id": 236393470
+          },
+          "id": 7405065121,
+          "pull_request_review_id": null,
+          "in_reply_to_id": null,
+          "created_at": "2026-12-04T07:46:25Z",
+          "updated_at": "2026-12-04T07:46:25Z",
+          "review": null,
+          "side": null,
+          "line": null,
+          "start_line": null,
+          "path": null,
+          "body_html": "<h2 dir=\"auto\">実測結果（2026-12-04 JST）</h2>\n<p dir=\"auto\">固定HEAD <a class=\"commit-link\" data-hovercard-type=\"commit\" data-hovercard-url=\"https://github.com/DarumaPPAP/DesignMemory/commit/cf89bd9f3754dd397b13adba0906b0a947e21286791f8ea1a9284c3f0adf75e1/hovercard\" href=\"https://github.com/DarumaPPAP/DesignMemory/commit/cf89bd9f3754dd397b13adba0906b0a947e21286791f8ea1a9284c3f0adf75e1\"><tt>cf89bd9</tt></a>、run 47288939848の3 jobおよび回帰CI 47288939819 success。Artifacts 15819006346/15819507136/15819681980を実バイトでGitHub digestとSHA-256照合一致。元MP4 12本もcapture.jsonのSHA-256一致。ffprobe再計測で全210frames、1920×946、H264単一stream、非増加PTS0、全往復1106px、構図誤差7px（capture.json）、inspect全PASS。別途暫定PTS&lt;=40ms GateはA 3/3、E 1/3、R1 2/3、R2 1/3。各PTS最大(ms) A 35/36/38、E 49/54/36、R1 37/50/36、R2 46/69/35。</p>\n<p dir=\"auto\">下りrAF p95 / max / 最大step / 途中位置数 / 近静止最大の中央値: A 66.7/216.7/529/2/67、E 83.4/200.1/550/3/167、R1 99.9/133.4/545/4/100、R2 100/199.9/472/3/116。Encoder CPU秒中央値 A3.67/E3.13/R1 3.05/R2 2.84。A/E/R1は全反復multiple_raster_threads=disabled_off、R2はenabled_force_on。R1の改善をRaster設定の因果と断定しない。第1/2反復EPYC7763、第3反復EPYC9V45で全方式のrAF p95約50ms、近静止33–34ms。CPU modelと他の環境差が交絡。Eの第1反復/R2の第2反復の10→90%は同一rAFサンプルで閾値通過、0msは実移動時間でなく観測不足。前回#58でのEの視聴評価を今回の動画へ転用しない。</p>\n<p dir=\"auto\">暫定: R1は追加視聴候補、R2強制は採用根拠不足。Aだけ今回PTS品質Gate全通過。E/R1とも正式採用条件未達。元MP4全12本をユーザーへ提示し、速度感と滑らかさの連続視聴評価を待つ。AIによる人間相当の連続視聴は未実施。正式設定・Skill・素材・予算変更なし、Mergeしない。</p>"
+        }
+      ]
+    },
+    {
+      "pr": 60,
+      "url": "https://github.com/DarumaPPAP/DesignMemory/pull/60",
+      "title": "DarumaPPAP/DesignMemory PR #60 comments",
+      "comments": [
+        {
+          "url": "https://github.com/DarumaPPAP/DesignMemory/pull/60#issuecomment-7405629667",
+          "body": "## 事前検証（ローカル診断。実サイトの新規録画ではない）\n- Chromium headed + Openbox + Browser.setWindowBounds fullscreen + Xvfb 1920×946で静的fixtureの実Viewport/root RGB MAE 0/0/0。\n- Xvfb -fbdir のXWD（header160、pixel offset3232、32bpp、stride7680）をmmapし、静的fixtureのBrowser/X11画像と比較。RGB MAE 0.01020/0.01002/0.00876。MAP_PRIVATE viewからlibyuvへ直接入力PASS。動的更新の同時読み取り・tearing・MP4・タイムスタンプは未検証。W1全録画ではない。\n- #58の元EF trial1 MP4 SHA256 aa02f45283f2c670791f82920be2a0e3c8557b579cf535ba4b5792692b60ddd1 を同じ8 BGRAフレームへdecode。2CPU affinity、120変換×5反復、順序交代、再利用buffer、swscale (sws_getContext bicubic, BGRA→yuv420p) / libyuv ARGBToI420直接呼出。CPU ms/frame中央値4.29646/0.44231、wall 4.29960/0.44235。色変換結果のY/U/V平均絶対誤差は全8入力の各成分で最大0.524、個別最大差11/255。約89.7%色変換単体削減だがFFmpeg実プロセスと同一のバージョン・設定を確認したものではなく、描画やEncoderを含まない。録画の改善率は未確定。\n- 比較run 47295133047、回帰CI 47295133014 success、確認時点voxlビルド中・録画成果物未取得。V3/W1の実録画は未実施。正式設定変更なし。",
+          "user": {
+            "login": "DarumaPPAP",
+            "name": "DarumaPPAP",
+            "email": null,
+            "avatar_url": "https://avatars.githubusercontent.com/u/236393470?v=4",
+            "id": 236393470
+          },
+          "id": 7405629667,
+          "pull_request_review_id": null,
+          "in_reply_to_id": null,
+          "created_at": "2026-12-04T08:12:13Z",
+          "updated_at": "2026-12-04T08:12:13Z",
+          "review": null,
+          "side": null,
+          "line": null,
+          "start_line": null,
+          "path": null,
+          "body_html": "<h2 dir=\"auto\">事前検証（ローカル診断。実サイトの新規録画ではない）</h2>\n<ul dir=\"auto\">\n<li>Chromium headed + Openbox + Browser.setWindowBounds fullscreen + Xvfb 1920×946で静的fixtureの実Viewport/root RGB MAE 0/0/0。</li>\n<li>Xvfb -fbdir のXWD（header160、pixel offset3232、32bpp、stride7680）をmmapし、静的fixtureのBrowser/X11画像と比較。RGB MAE 0.01020/0.01002/0.00876。MAP_PRIVATE viewからlibyuvへ直接入力PASS。動的更新の同時読み取り・tearing・MP4・タイムスタンプは未検証。W1全録画ではない。</li>\n<li>#58の元EF trial1 MP4 SHA256 aa02f45283f2c670791f82920be2a0e3c8557b579cf535ba4b5792692b60ddd1 を同じ8 BGRAフレームへdecode。2CPU affinity、120変換×5反復、順序交代、再利用buffer、swscale (sws_getContext bicubic, BGRA→yuv420p) / libyuv ARGBToI420直接呼出。CPU ms/frame中央値4.29646/0.44231、wall 4.29960/0.44235。色変換結果のY/U/V平均絶対誤差は全8入力の各成分で最大0.524、個別最大差11/255。約89.7%色変換単体削減だがFFmpeg実プロセスと同一のバージョン・設定を確認したものではなく、描画やEncoderを含まない。録画の改善率は未確定。</li>\n<li>比較run 47295133047、回帰CI 47295133014 success、確認時点voxlビルド中・録画成果物未取得。V3/W1の実録画は未実施。正式設定変更なし。</li>\n</ul>"
+        },
+        {
+          "url": "https://github.com/DarumaPPAP/DesignMemory/pull/60#issuecomment-7406050621",
+          "body": "## 実録画比較結果（修正後）\nHEAD bff6142603f45cdef1b0cceb863ffb9540591f74109e7d617383b04ec239be14 / [run 47297116585](https://github.com/DarumaPPAP/DesignMemory/actions/runs/47297116585)。voxl build success、回帰CI 47297116584 success。trial 2/3 success、trial1 EFのみ録画前viewport照合失敗（header MAE35.35、full MAE2.08、offset0/0）、原因の細部は未確定。V1/V2各3本、EF2本、計8本を回収。ZIP SHA-256はGitHub digestと一致、各元MP4もcapture.jsonとSHA-256一致、ffprobeでPTS・フレーム数・H264・1920x946・無音を再確認。既存inspect 8/8 PASS、移動往復1106px、構図誤差7px、20MiB以下。V1は3/3 MIT-SHM、V2は3/3 direct log確認。PTS非増加0。別途PTS<=40ms品質Gate EF2/2、V1/V2各0/3。\n\n同一Runner内で揃ったtrial2/3（EPYC7763）の中央値: EF/V1/V2の録画プロセスCPU秒3.135/1.58/1.785、下りrAF p95 ms100/91.65/125、max191.7/183.25/325、最大scroll step px594/570.5/1038、近静止ms149.5/78/93.5、PTS最大ms35.5/183.5/181、PTS p95 ms34/48/60.5。V1/V2全反復のPTS最大179〜184ms。VFRの長い間隔は静止時の設計動作も含むため、縮小160x100の隣接RGB MAE>=5の区間を補助診断: 40ms超の高変化区間数 EF0/0、V1 7/6、V2 11/9（trial2/3）。最大35/35,177/183,149/136ms。画面が変化した時点の厳密な時刻ではなく、知覚的優劣の証明ではない。raw decode診断では出力側timebase丸め警告あり、元MP4のffprobe時刻は単調、フレーム数照合済み。V1のCPU約49.6%減はvoxl全プロセスとFFmpegプロセスの比較（Xvfb/Chromium除く）。近静止指標はサンプリング方式差でバイアスがある。V2はV1よりCPU・rAF・stepが悪く、directが改善とは言えない。\n\n推奨: 現時点ではEF維持、V1は固定周期取得/時刻契約の改善候補、V2は保留。ユーザーへ元MP4 8本を先に提出。新規動画の人間による連続視聴評価は未取得で、知覚的優劣を断定しない。voxlのVFRは時刻の後加工なし、PTS Gate緩和なし。V3独自x264とW1の完全録画は未実施。正式設定・Skill・保存予算変更なし、Mergeしない。",
+          "user": {
+            "login": "DarumaPPAP",
+            "name": "DarumaPPAP",
+            "email": null,
+            "avatar_url": "https://avatars.githubusercontent.com/u/236393470?v=4",
+            "id": 236393470
+          },
+          "id": 7406050621,
+          "pull_request_review_id": null,
+          "in_reply_to_id": null,
+          "created_at": "2026-12-04T08:31:34Z",
+          "updated_at": "2026-12-04T08:31:34Z",
+          "review": null,
+          "side": null,
+          "line": null,
+          "start_line": null,
+          "path": null,
+          "body_html": "<h2 dir=\"auto\">実録画比較結果（修正後）</h2>\n<p dir=\"auto\">HEAD <a class=\"commit-link\" data-hovercard-type=\"commit\" data-hovercard-url=\"https://github.com/DarumaPPAP/DesignMemory/commit/bff6142603f45cdef1b0cceb863ffb9540591f74109e7d617383b04ec239be14/hovercard\" href=\"https://github.com/DarumaPPAP/DesignMemory/commit/bff6142603f45cdef1b0cceb863ffb9540591f74109e7d617383b04ec239be14\"><tt>bff6142</tt></a> / <a href=\"https://github.com/DarumaPPAP/DesignMemory/actions/runs/47297116585\">run 47297116585</a>。voxl build success、回帰CI 47297116584 success。trial 2/3 success、trial1 EFのみ録画前viewport照合失敗（header MAE35.35、full MAE2.08、offset0/0）、原因の細部は未確定。V1/V2各3本、EF2本、計8本を回収。ZIP SHA-256はGitHub digestと一致、各元MP4もcapture.jsonとSHA-256一致、ffprobeでPTS・フレーム数・H264・1920x946・無音を再確認。既存inspect 8/8 PASS、移動往復1106px、構図誤差7px、20MiB以下。V1は3/3 MIT-SHM、V2は3/3 direct log確認。PTS非増加0。別途PTS&lt;=40ms品質Gate EF2/2、V1/V2各0/3。</p>\n<p dir=\"auto\">同一Runner内で揃ったtrial2/3（EPYC7763）の中央値: EF/V1/V2の録画プロセスCPU秒3.135/1.58/1.785、下りrAF p95 ms100/91.65/125、max191.7/183.25/325、最大scroll step px594/570.5/1038、近静止ms149.5/78/93.5、PTS最大ms35.5/183.5/181、PTS p95 ms34/48/60.5。V1/V2全反復のPTS最大179〜184ms。VFRの長い間隔は静止時の設計動作も含むため、縮小160x100の隣接RGB MAE&gt;=5の区間を補助診断: 40ms超の高変化区間数 EF0/0、V1 7/6、V2 11/9（trial2/3）。最大35/35,177/183,149/136ms。画面が変化した時点の厳密な時刻ではなく、知覚的優劣の証明ではない。raw decode診断では出力側timebase丸め警告あり、元MP4のffprobe時刻は単調、フレーム数照合済み。V1のCPU約49.6%減はvoxl全プロセスとFFmpegプロセスの比較（Xvfb/Chromium除く）。近静止指標はサンプリング方式差でバイアスがある。V2はV1よりCPU・rAF・stepが悪く、directが改善とは言えない。</p>\n<p dir=\"auto\">推奨: 現時点ではEF維持、V1は固定周期取得/時刻契約の改善候補、V2は保留。ユーザーへ元MP4 8本を先に提出。新規動画の人間による連続視聴評価は未取得で、知覚的優劣を断定しない。voxlのVFRは時刻の後加工なし、PTS Gate緩和なし。V3独自x264とW1の完全録画は未実施。正式設定・Skill・保存予算変更なし、Mergeしない。</p>"
+        }
+      ]
+    },
+    {
+      "pr": 61,
+      "url": "https://github.com/DarumaPPAP/DesignMemory/pull/61",
+      "title": "DarumaPPAP/DesignMemory PR #61 comments",
+      "comments": [
+        {
+          "url": "https://github.com/DarumaPPAP/DesignMemory/pull/61#issuecomment-7406732120",
+          "body": "## 実測結果（2026-12-04 JST）\n固定HEAD eb82da44f66501fa730ce001959579b0545648fcc5ed6eadc0a7274877bbf1ce、run 47302085271の4 jobすべてsuccess、回帰CI 47302085090 success。Artifacts 15825330518/15823938270/15825511321/15825401526のZIP実SHA-256をGitHub digestと照合一致。11条件22方向すべて1106px。元MP4計7本のSHA-256/ffprobe時刻・フレーム数・H264単一stream・1920x946・20MiB以内・inspect PASS・構図誤差7pxを照合。全Runner EPYC7763、2 vCPU共有。通常3反復中央値 B/EF30/EF60: 下りrAF p95 50/100/150ms、最大133.4/200/366.6ms、最大step473/568/1034px、途中位置数3/2/1、上りrAF最大66.7/116.7/116.7ms。EF30/60: frames210/304、実FPS29.999/43.31、最大PTS35/75ms、近静止134/168ms、CPU秒2.95/5.04（+70.8%）、bytes2924094/3032661。EF30 PTS最大48/35/35ms（40ms Gate 2/3）、EF60 58/78/75ms（20ms Gate 0/3、40msでも0/3）。EF60 frames420/285/304、動きの大きい区間の40ms超gap 3/9/7 vs EF30 2/0/0。縮小フレーム差分は提示フレーム数の証明ではない。EF60は録画負荷と描画停滞の増大で不採用。EF30は暫定基準を維持、今回も全反復Gate未達。元MP4をユーザーへ提出し、新規の知覚評価は未取得。\n\n## Trace / Animation観測\nH(録画なし)/G30: trace 5,522,091/5,578,402 bytes、dataLoss=false、実提示FramePresented track未同定。下りrAF最大316.6/183.4ms、全区間LoAF最大284.6/169.7、BeginMainFrame最大65.035/48.174、DrawAndSwap最大78.148/77.712、SoftwareImageDecode最大69.695/45.487。各1診断、Trace負荷・順序の交絡あり、録画なしでも遅延することを確認したが録画による改善を主張しない。CSSAnimation heartbeat(800ms), wordsLoop(20000ms), run(500ms)のcurrentTime変化はdocument.timeline.currentTime変化と一致、playbackRate=1。カスタムJS・キャラクター演出・スクロールの実装は未同定、globals未露出を不使用証拠にしない。時間依存が確認できた対象をこの3 animationに限定。\n\n## 専用fixture（別環境、ZZZではない）\nChromium/Mesa llvmpipe、2CPU affinity、1920x946。rAFごとの12bit frame ID + 経過時間方式と固定step方式を表示、EF30/60・録画なし各1試行、120ms main thread停止付きEF30は初回timeout後の別試行を採用。rAF回数 B180/EF30 180/EF60 178/STALL30 171、最大gap16.8/16.8/33.4/116.7ms、動画114/228/114 frames、異なる観測ID90/171/88、PTS最大36/45/60ms。rawvideo診断のtimebase丸め警告あり、ID数と元PTSフレーム数は一致。元MP4 3本を提示済み。一般モデル検証でありZZZの内部実装証明ではない。\n\n正式Skill・設定・保存予算変更なし、Mergeしない。次の優先はBrowser側の描画遅延の原因の切り分けとEF30を基準にした改善。元MP4必須、入力/clock/animation変更・補間で品質を偽装しない。",
+          "user": {
+            "login": "DarumaPPAP",
+            "name": "DarumaPPAP",
+            "email": null,
+            "avatar_url": "https://avatars.githubusercontent.com/u/236393470?v=4",
+            "id": 236393470
+          },
+          "id": 7406732120,
+          "pull_request_review_id": null,
+          "in_reply_to_id": null,
+          "created_at": "2026-12-04T09:01:24Z",
+          "updated_at": "2026-12-04T09:01:24Z",
+          "review": null,
+          "side": null,
+          "line": null,
+          "start_line": null,
+          "path": null,
+          "body_html": "<h2 dir=\"auto\">実測結果（2026-12-04 JST）</h2>\n<p dir=\"auto\">固定HEAD <a class=\"commit-link\" data-hovercard-type=\"commit\" data-hovercard-url=\"https://github.com/DarumaPPAP/DesignMemory/commit/eb82da44f66501fa730ce001959579b0545648fcc5ed6eadc0a7274877bbf1ce/hovercard\" href=\"https://github.com/DarumaPPAP/DesignMemory/commit/eb82da44f66501fa730ce001959579b0545648fcc5ed6eadc0a7274877bbf1ce\"><tt>eb82da4</tt></a>、run 47302085271の4 jobすべてsuccess、回帰CI 47302085090 success。Artifacts 15825330518/15823938270/15825511321/15825401526のZIP実SHA-256をGitHub digestと照合一致。11条件22方向すべて1106px。元MP4計7本のSHA-256/ffprobe時刻・フレーム数・H264単一stream・1920x946・20MiB以内・inspect PASS・構図誤差7pxを照合。全Runner EPYC7763、2 vCPU共有。通常3反復中央値 B/EF30/EF60: 下りrAF p95 50/100/150ms、最大133.4/200/366.6ms、最大step473/568/1034px、途中位置数3/2/1、上りrAF最大66.7/116.7/116.7ms。EF30/60: frames210/304、実FPS29.999/43.31、最大PTS35/75ms、近静止134/168ms、CPU秒2.95/5.04（+70.8%）、bytes2924094/3032661。EF30 PTS最大48/35/35ms（40ms Gate 2/3）、EF60 58/78/75ms（20ms Gate 0/3、40msでも0/3）。EF60 frames420/285/304、動きの大きい区間の40ms超gap 3/9/7 vs EF30 2/0/0。縮小フレーム差分は提示フレーム数の証明ではない。EF60は録画負荷と描画停滞の増大で不採用。EF30は暫定基準を維持、今回も全反復Gate未達。元MP4をユーザーへ提出し、新規の知覚評価は未取得。</p>\n<h2 dir=\"auto\">Trace / Animation観測</h2>\n<p dir=\"auto\">H(録画なし)/G30: trace 5,522,091/5,578,402 bytes、dataLoss=false、実提示FramePresented track未同定。下りrAF最大316.6/183.4ms、全区間LoAF最大284.6/169.7、BeginMainFrame最大65.035/48.174、DrawAndSwap最大78.148/77.712、SoftwareImageDecode最大69.695/45.487。各1診断、Trace負荷・順序の交絡あり、録画なしでも遅延することを確認したが録画による改善を主張しない。CSSAnimation heartbeat(800ms), wordsLoop(20000ms), run(500ms)のcurrentTime変化はdocument.timeline.currentTime変化と一致、playbackRate=1。カスタムJS・キャラクター演出・スクロールの実装は未同定、globals未露出を不使用証拠にしない。時間依存が確認できた対象をこの3 animationに限定。</p>\n<h2 dir=\"auto\">専用fixture（別環境、ZZZではない）</h2>\n<p dir=\"auto\">Chromium/Mesa llvmpipe、2CPU affinity、1920x946。rAFごとの12bit frame ID + 経過時間方式と固定step方式を表示、EF30/60・録画なし各1試行、120ms main thread停止付きEF30は初回timeout後の別試行を採用。rAF回数 B180/EF30 180/EF60 178/STALL30 171、最大gap16.8/16.8/33.4/116.7ms、動画114/228/114 frames、異なる観測ID90/171/88、PTS最大36/45/60ms。rawvideo診断のtimebase丸め警告あり、ID数と元PTSフレーム数は一致。元MP4 3本を提示済み。一般モデル検証でありZZZの内部実装証明ではない。</p>\n<p dir=\"auto\">正式Skill・設定・保存予算変更なし、Mergeしない。次の優先はBrowser側の描画遅延の原因の切り分けとEF30を基準にした改善。元MP4必須、入力/clock/animation変更・補間で品質を偽装しない。</p>"
+        }
+      ]
+    }
+  ]
+}

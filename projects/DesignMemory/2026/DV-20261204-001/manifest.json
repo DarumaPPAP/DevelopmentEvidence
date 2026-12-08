@@ -32,7 +32,9 @@
     "library_path": "/designmemory-local-recording-benchmark-20261204-1911.zip",
     "member_prefix": "designmemory-local-recording-benchmark/",
     "member_hash_count": 381,
-    "storage_status": "existing_library_file; external GitHub/LFS durability not established"
+    "storage_status": "compact_member_storage_verified",
+    "archive_index": "compact-index.json",
+    "legacy_note": "元ZIPのSHA-256は出典記録。復元単位は原本メンバー。視聴用派生30件は生成手順と旧Hashのみ保持。"
   },
   "original_result": {
     "originalCount": 49,
@@ -70,7 +72,50 @@
     "後付け登録。事前の評価契約を再作成しない。",
     "異なる実行環境の差をGPU単独の効果と断定しない。",
     "実サイトの一意描画回数は未測定。",
-    "元ZIPと全381メンバーのハッシュは前回検証済み。今回は選択列を転記しており、元CSV全列・全メンバー一覧・動画はGitHub未登録。",
-    "動画の再デコード・再測定・視聴は未実施。"
-  ]
+    "元ZIPは非公開Driveから再取得・復元済み。元CSV全列、全ファイル、動画は復元ZIP内に保持。GitHubには選択列を保存。",
+    "動画の再デコード・再測定・視聴は未実施。",
+    "保管容量最適化後、元ZIPの外装・視聴用派生動画はバイト完全復元を保証しない。原本メンバー・測定値・独立画像は保持。"
+  ],
+  "archive_index": "archive-index.json",
+  "comparison_data": {
+    "schema_version": 1,
+    "kind": "comparison_data",
+    "name": "recording-benchmark.json",
+    "drive_id": "1EzjbAWz4-cemckeV4Fe3V_DZa_5ar-qI",
+    "url": "https://drive.google.com/file/d/1EzjbAWz4-cemckeV4Fe3V_DZa_5ar-qI/view?usp=drivesdk",
+    "bytes": 5103091,
+    "sha256": "9c1fd407e51c015475c024b2c71f92d8fc84f63d5a6e0dbb4a88923d6162cb9b",
+    "sources": 57,
+    "structured_member_refs": 415,
+    "unique_objects": 412,
+    "local_csv_trials": 53,
+    "verification": "各採用メンバーの元SHA-256・サイズを照合、JSON/CSV/NDJSONを構造化、Markdownを文字列として集約。生成ファイルとDrive SHA-256・サイズ一致。元JSON外装のバイト同一復元は非対象。生ログ・画像・動画は収録対象外。"
+  },
+  "representative_media": [
+    {
+      "role": "initial_playback_transcode",
+      "drive_id": "1jy_xbBJLiHqFUYXSNvQhHpKh07Oo558x",
+      "sha256": "d5eddb77b2e7c8e4a56182d1c6c93526cd3650a49117f94a93a2140a4ca25100",
+      "bytes": 1438015
+    },
+    {
+      "role": "actions_pr53",
+      "drive_id": "1mOvCKHWCwNzk8ohXitZ8OrOxFpRJ4EI3",
+      "sha256": "216c501265e439bfc19e4ef91422e9e7f09e802d7c9cbf8ac3cf3eb7b77ec4e9",
+      "bytes": 3216212
+    },
+    {
+      "role": "local_amd_amf",
+      "drive_id": "1XwcrJstj1V4gfrRGikk_dl8SDvKumlgL",
+      "sha256": "d356a1ab98ce6a6c76484f41a09a4d2c8dbccf8af10329169fc6545c23f42db6",
+      "bytes": 4244043
+    }
+  ],
+  "slides": "https://docs.google.com/presentation/d/14kaAcjbnCxYWe-B2qo1Ctz5WDL3XdNkGisJbnmzveJ8/edit",
+  "retention": {
+    "policy": "comparison_data_and_three_representative_videos",
+    "status": "comparison_verified_legacy_cleanup_pending",
+    "target_drive_bytes": 14001361,
+    "limits": "現行の31保全パック・旧70ファイルの永久削除は未実施。GitHubの履歴資料は維持。その他画像・動画を消すと独立した視覚再分析は不可。"
+  }
 }

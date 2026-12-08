@@ -1,0 +1,23 @@
+{
+  "id": 47263432262,
+  "jobs": [
+    {
+      "id": 144808212745,
+      "name": "cap-preflight",
+      "status": "completed",
+      "conclusion": "skipped",
+      "run_id": 47263432262,
+      "logs_url": null,
+      "steps": null
+    },
+    {
+      "id": 144808213572,
+      "name": "compare",
+      "status": "completed",
+      "conclusion": "skipped",
+      "run_id": 47263432262,
+      "logs_url": null,
+      "steps": null
+    }
+  ]
+}

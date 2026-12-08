@@ -1,0 +1,43 @@
+{
+  "source_repository": "DarumaPPAP/DesignMemory",
+  "pr": 42,
+  "files": [
+    {
+      "sha": "6560d6da8fed8884b68e870d683ec274379fe25217f24b0694cdc7ab0a19b8a2",
+      "filename": ".agents/skills/designmemory-analyze/SKILL.md",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "changes": 2,
+      "blob_url": "https://github.com/DarumaPPAP/DesignMemory/blob/e212ee5b5a62574247bbb1e61efda4b8214dffe841f69b0bb17b1499f25f8c39/.agents%2Fskills%2Fdesignmemory-analyze%2FSKILL.md",
+      "raw_url": "https://github.com/DarumaPPAP/DesignMemory/raw/e212ee5b5a62574247bbb1e61efda4b8214dffe841f69b0bb17b1499f25f8c39/.agents%2Fskills%2Fdesignmemory-analyze%2FSKILL.md",
+      "contents_url": "https://api.github.com/repos/DarumaPPAP/DesignMemory/contents/.agents%2Fskills%2Fdesignmemory-analyze%2FSKILL.md?ref=e212ee5b5a62574247bbb1e61efda4b8214dffe841f69b0bb17b1499f25f8c39",
+      "patch": "@@ -42,3 +42,5 @@ Layoutは全体・領域間の構成。UIは操作対象・情報表示・状態\n [動的観測手順](references/dynamic-observation.md) を使用する。静的v3はそのまま維持。元動画を実際に観測し、必要な場合に音声を試聴できる環境でのみ記述する。時系列の状態、Trigger、UI Motion、Feedback、画面演出、VFX、SFX、Transitionは実録画と操作記録に紐付ける。動画を直接取得できない環境ではフレーム観測の範囲を明示し、映像の連続挙動・音声の推定を禁止する。録画入力の許可変更は元動画・CLI生成フレーム・分析Index・ジャンル別資料・タイトルIndexのみ（初回分析リンクは既存規則）。登録Assets・静的取得範囲・本人評価は変更しない。\n \n 分析対象は `web/<device>/<source>/<page>`。端末別にRunと資料を作る。PC/Mobile比較を求められた場合も別Runを参照して比較する。静的Runのresponsive欄に別端末の観測を混在させない。録画deviceは登録先と一致させる。\n+\n+動的取得方式の選定・比較検証では [取得方式・AI分析品質の比較検証](../../../docs/dynamic-analysis.md#取得方式ai分析品質の比較検証) と[動的観測手順](references/dynamic-observation.md#取得方式解析品質の比較検証を行う場合)を使用する。入力操作の忠実性・録画品質・独立正解に対するAI精度・解析しやすさ・コストを別々に判定する。不採用素材を正式Runとして保存せず、未観測項目をPASSにしない。"
+    },
+    {
+      "sha": "8d1613f54ce158a12cf8d037b72af815191f9cad2efe1943282985f693bf0c4f",
+      "filename": ".agents/skills/designmemory-analyze/references/dynamic-observation.md",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 0,
+      "changes": 4,
+      "blob_url": "https://github.com/DarumaPPAP/DesignMemory/blob/e212ee5b5a62574247bbb1e61efda4b8214dffe841f69b0bb17b1499f25f8c39/.agents%2Fskills%2Fdesignmemory-analyze%2Freferences%2Fdynamic-observation.md",
+      "raw_url": "https://github.com/DarumaPPAP/DesignMemory/raw/e212ee5b5a62574247bbb1e61efda4b8214dffe841f69b0bb17b1499f25f8c39/.agents%2Fskills%2Fdesignmemory-analyze%2Freferences%2Fdynamic-observation.md",
+      "contents_url": "https://api.github.com/repos/DarumaPPAP/DesignMemory/contents/.agents%2Fskills%2Fdesignmemory-analyze%2Freferences%2Fdynamic-observation.md?ref=e212ee5b5a62574247bbb1e61efda4b8214dffe841f69b0bb17b1499f25f8c39",
+      "patch": "@@ -7,3 +7,7 @@\n 5. templates/dynamic-analysis-template.json をコピーし、実resource_id・固定source_commit・元動画SHA-256・実URL・録画日時・通常画面review・観測したサンプルと操作に置換。playback_reviewedは連続再生を確認できたときだけtrue。終了時URLを観測した場合はend_urlに同一originの実URL、未観測はnull。audio_reviewedは試聴できたときだけtrue。音声観測はUI/Effectのみ、開始・終了msと観測文（start_ms/end_ms/statement）を記録し、観測できなければnull。limitationsは必須。各サンプルは少なくとも一つの状態から参照する。\n 6. tools/analyze.py append --manifest <json> --clip <local.mp4> をdry-runし、--applyで保存。既存Run・登録Metadata・画像・本人評価を保持する。時系列の各フレームと原動画の対応、ジャンル資料、タイトルIndexの別録画Runを目視確認する。\n 7. 登録Validator、分析Validator、同一Manifest再適用、Git差分を確認し、確認した結果のみ報告してPRを作る。FFmpeg/ffprobeのVersionと録画・試聴・操作ログの実施状態を報告する。Mergeしない。\n+\n+## 取得方式・解析品質の比較検証を行う場合\n+\n+[比較検証規約](../../../../docs/dynamic-analysis.md#取得方式ai分析品質の比較検証) に従う。正解・評価単位・合格条件を先に固定し、取得方式とAI入力表現の比較を分離する。実操作の滑らかさ、実フレームの忠実性、Precision/Recall、状態順・時刻誤差、分析の再利用性、追加観測回数・時間・実トークン・容量を記録する。候補名と正解を隠した独立分析・根拠照合を行い、連続再生未確認・未同期・未計測の項目は未検証とする。#40/#41の不採用素材は負例としてのみ使用し、正式Runには登録しない。既存の保存・入力予算を変更しない。"
+    },
+    {
+      "sha": "765dd527cf950f542292c3fe9b46d596ac25b7d73f78c907b3389df6b0b79eca",
+      "filename": "docs/dynamic-analysis.md",
+      "status": "modified",
+      "additions": 37,
+      "deletions": 0,
+      "changes": 37,
+      "blob_url": "https://github.com/DarumaPPAP/DesignMemory/blob/e212ee5b5a62574247bbb1e61efda4b8214dffe841f69b0bb17b1499f25f8c39/docs%2Fdynamic-analysis.md",
+      "raw_url": "https://github.com/DarumaPPAP/DesignMemory/raw/e212ee5b5a62574247bbb1e61efda4b8214dffe841f69b0bb17b1499f25f8c39/docs%2Fdynamic-analysis.md",
+      "contents_url": "https://api.github.com/repos/DarumaPPAP/DesignMemory/contents/docs%2Fdynamic-analysis.md?ref=e212ee5b5a62574247bbb1e61efda4b8214dffe841f69b0bb17b1499f25f8c39",
+      "patch": "@@ -25,6 +25,43 @@ analysis_index.mdのrunsにanalysis_version:4、recipe_version:1、coverage:reco\n  \n 音声の有無はffprobeで確認する。音声観測は開始・終了msと観測文を持ち、試聴区間を示す。SFXの内容は実際の試聴が必須。audio_reviewedは人間または音声を扱えるAgentの申告であり、CLIは試聴そのものを検証しない。音声の厳密な同期・Mix・内部実装は断定しない。観測された時間区間と実装の正確なDuration/Easingを区別する。\n \n+## 取得方式・AI分析品質の比較検証\n+\n+動的取得方式の採用は、CLI/Validatorの成功とは別に判定する。スクロールの到達位置だけでなく、実際の操作感・録画の時間的忠実性・AIによる観測精度・実用コストを比較する。静的取得の高速な座標移動とは目的を分ける。以下は方式比較時の手順であり、既存のv4保存契約や通常分析の入力予算は変更しない。\n+\n+### 不採用Baseline\n+\n+2026-12-03 JST、ユーザーが実録画を確認し、[PR #41](https://github.com/DarumaPPAP/DesignMemory/pull/41) の3方式（720px×1、120px×6/160ms、24px×30/40ms）を全て不採用とした。途中位置数の改善は滑らかな操作・映像やAI分析精度の証明ではない。一括入力による[PR #40](https://github.com/DarumaPPAP/DesignMemory/pull/40) の動的Runも採用しない。両PRは検証履歴として残し、正式データには取り込まない。同じ3方式を既定値として再提案しない。比較時の負例としてのみ参照できる。\n+\n+### 比較条件と独立した正解\n+\n+1. 対象URL・端末・操作シナリオ・開始/終了状態・環境・モデル/Version・評価項目・合格条件を着手前に固定する。実操作による連続的な基準録画を優先し、既知の状態・時刻を持つ制御用fixtureでも計測系を校正する。Fixtureの成功を実サイトの成功と混同しない。\n+2. 入力方式比較は録画設定を固定し、録画設定比較は入力方式を固定する。録画なし/あり、計測なし/ありの対照で負荷を分離する。同一条件を原則3回以上繰り返し、順序を入れ替える。異なるサイト状態・内容・操作結果は同条件とせず、理由を報告する。\n+3. 正解は候補のAI出力とは独立に、基準録画・時刻付き実測・必要な人間レビューから作る。対象要素、発生順、表示変化、観測可能な開始/終了の区間、操作と反応の対応、未観測事項を記録する。内部実装やEasingの推測は正解にしない。実映像の連続再生を確認できなければ、連続Motionの評価を未検証とする。\n+4. 入力方式を比較するときは、同一の意図した操作と参照対象を使い、候補ごとに実際に観測できた状態との差も記録する。収録されなかった状態はCaptureの欠落であり、AIの誤りと分ける。AI入力表現の比較（元動画、時系列フレーム、両者の併用など）は同じ原動画を使い、入力以外を揃える。動画直接入力に対応しない環境はその条件を未検証とする。\n+\n+### 計測項目\n+\n+| 評価軸 | 指標・判定根拠 |\n+| --- | --- |\n+| 操作の忠実性 | 実位置の時系列、最大移動幅、速度変化、停止・再開、入力間隔とjitter、意図しない位置飛び、操作後の状態一致。基準操作との比較を行い、スクロール以外はHover/Click/Swipe等に適した指標を使う。 |\n+| 録画の忠実性 | 実フレーム間隔、重複/欠落フレーム、実効fps、フレーム時刻のばらつき、Viewport一致、映像の連続再生による目視評価。CFRのfps表記だけで滑らかさを判定しない。静止区間の重複は欠落と区別する。 |\n+| AIによる観測精度 | 独立正解に対する正しい観測TP・誤観測FP・見落としFN、Precision=TP/(TP+FP)、Recall=TP/(TP+FN)、F1。分母0はN/A。対象要素・状態変化の観測単位を事前に定義し、同義の記述は同一単位とする。 |\n+| 時系列の精度 | 状態遷移順の一致率、観測可能な開始/終了時刻の誤差（ms）、操作と反応の対応。時間許容幅は事前定義し、フレーム間隔・同期誤差・基準の不確実性より細かい精度は主張しない。未同期は時刻の対応をN/Aとする。 |\n+| 分析の再利用性 | 具体的な観測根拠との対応、演出構造の説明、応用手順・適用条件・制約。根拠なしの一般論や内部実装断定を減点。人間レビューは根拠付きの観点別判定とし、印象だけの総合点にしない。 |\n+| 解析しやすさ | 同一プロンプト・モデル・評価単位で、初回に正しく分析できた範囲、追加フレーム取得回数、再分析回数、実行時間、実トークン数（取得可能な場合）、入力画像数・動画容量、解析不能・中断率を比較する。 |\n+| コスト・再現性 | 元動画・派生素材のbytes、Runner時間、記録/計測負荷、試行別結果とばらつき。入力トークンは実測値と推定値を明確に分け、未取得を0にしない。 |\n+\n+AI比較は候補名・採用期待・正解を隠し、同じ分析課題と利用可能な根拠・操作ログ条件で独立実行する。候補の比較順を入れ替える。評価者は正解と実素材を照合し、同じ分析回答を自己採点しただけでは合格にしない。可能なら別の評価者または人間レビューを用い、評価不一致と根拠を残す。モデル・プロンプト・入力表現・試行別結果・未評価項目を明示する。\n+\n+### 採用判定\n+\n+- 正常画面・元素材整合・既存Validatorの合格は前提。人間の基準操作に対し不自然な飛び・停止・カクつきが残る場合は、到達位置が正しくても採用しない。実際に再生できない環境では連続再生GateをPASSとしない。\n+- 必須の動的要素・状態順の欠落、根拠のない重大な誤観測は採用を妨げる。Precision/Recall・時間誤差の数値閾値は対象シナリオごとに検証前に定める。滑らかな映像でもAI精度が低ければ採用しない。\n+- 品質Gate通過候補の中で、観測精度・解析しやすさ・実運用コストを比較する。単一の重み付き総合点で欠落や誤観測を相殺しない。用途別に優れる方式を区別する。\n+- 比較素材とログは期限付き検証Artifactを基本とし、正式libraryに複製しない。1 Runの30秒・20 MiB・1,800フレーム・2〜12サンプル等の既存予算を維持する。AI入力・保存予算の肥大化や新たな恒久取得基盤を必要とする場合は、実測と代替案を示してユーザー承認を得る。\n+- 結果は採用候補/不採用/未検証を分け、各Gate・比較表・固定SHA・CI・元動画/ログの参照・既知の限界をPRへ記録する。不採用案は検証証跡を保持してCloseし、正式分析には使用しない。\n+\n ## 検証\n \n 登録Validatorはファイル所有・SHA-256・フレーム寸法・Manifestとサンプルの対応を確認する。分析Validatorは元動画を再probeし、サンプル番号とPTS時刻を照合、同じフレームを再decodeしてRGBピクセルを比較する。FFmpegの異なるDecoder・バージョンでRGB変換差が生じる場合は同じ環境で再検証し、差を黙認しない。ツールのバージョンを検証報告に記載する。第三者メディアの処理は隔離環境で実施し、入力サイズ・時間上限を超えた場合はBLOCKED。これらはセキュリティサンドボックスの代替ではない。"
+    }
+  ],
+  "comments": []
+}

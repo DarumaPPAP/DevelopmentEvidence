@@ -1,0 +1,277 @@
+﻿2026-12-04T02:05:26.5614110Z Current runner version: '2.338.2'
+2026-12-04T02:05:26.5644016Z ##[group]Runner Image Provisioner
+2026-12-04T02:05:26.5645641Z Hosted Compute Agent
+2026-12-04T02:05:26.5646353Z Version: 20261111.635
+2026-12-04T02:05:26.5647209Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-04T02:05:26.5648113Z Build Date: 2026-11-11T01:49:01Z
+2026-12-04T02:05:26.5648935Z Worker ID: {4de0b498-9983-4c50-869c-6be6366af028}
+2026-12-04T02:05:26.5649967Z Region: westus3
+2026-12-04T02:05:26.5650625Z Cloud: Azure
+2026-12-04T02:05:26.5651324Z ##[endgroup]
+2026-12-04T02:05:26.5653371Z ##[group]Operating System
+2026-12-04T02:05:26.5654145Z Ubuntu
+2026-12-04T02:05:26.5655197Z 24.04.5
+2026-12-04T02:05:26.5655820Z LTS
+2026-12-04T02:05:26.5656482Z ##[endgroup]
+2026-12-04T02:05:26.5657175Z ##[group]Runner Image
+2026-12-04T02:05:26.5657970Z Image: ubuntu-24.04
+2026-12-04T02:05:26.5658741Z Version: 20261129.29.1
+2026-12-04T02:05:26.5660304Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+2026-12-04T02:05:26.5662412Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+2026-12-04T02:05:26.5663698Z ##[endgroup]
+2026-12-04T02:05:26.5665428Z ##[group]GITHUB_TOKEN Permissions
+2026-12-04T02:05:26.5667573Z Contents: read
+2026-12-04T02:05:26.5668366Z Metadata: read
+2026-12-04T02:05:26.5669034Z ##[endgroup]
+2026-12-04T02:05:26.5671518Z Secret source: Actions
+2026-12-04T02:05:26.5672783Z Cache mode: write
+2026-12-04T02:05:26.5673610Z Prepare workflow directory
+2026-12-04T02:05:26.6206764Z Prepare all required actions
+2026-12-04T02:05:26.6287698Z Getting action download info
+2026-12-04T02:05:26.9741916Z Download action repository 'actions/checkout@v6.0.3' (SHA:df4cb1c069e1874edd31b4311f1884172cec0e10)
+2026-12-04T02:05:27.1656569Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+2026-12-04T02:05:27.3217898Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-04T02:05:27.6411357Z Complete job name: capture (2)
+2026-12-04T02:05:27.7207073Z ##[group]Run actions/checkout@v6.0.3
+2026-12-04T02:05:27.7207830Z with:
+2026-12-04T02:05:27.7208366Z   ref: 5e9fc4211c1656232f6f9a95d58650560f791bd9a43500adf6223f32bdd57056
+2026-12-04T02:05:27.7209013Z   persist-credentials: false
+2026-12-04T02:05:27.7209490Z   repository: DarumaPPAP/DesignMemory
+2026-12-04T02:05:27.7212656Z   token: ***
+2026-12-04T02:05:27.7213033Z   ssh-strict: true
+2026-12-04T02:05:27.7213419Z   ssh-user: git
+2026-12-04T02:05:27.7213781Z   clean: true
+2026-12-04T02:05:27.7214165Z   sparse-checkout-cone-mode: true
+2026-12-04T02:05:27.7214931Z   fetch-depth: 1
+2026-12-04T02:05:27.7215311Z   fetch-tags: false
+2026-12-04T02:05:27.7215692Z   show-progress: true
+2026-12-04T02:05:27.7216082Z   lfs: false
+2026-12-04T02:05:27.7216446Z   submodules: false
+2026-12-04T02:05:27.7216840Z   set-safe-directory: true
+2026-12-04T02:05:27.7217487Z ##[endgroup]
+2026-12-04T02:05:28.0221203Z Syncing repository: DarumaPPAP/DesignMemory
+2026-12-04T02:05:28.0224785Z ##[group]Getting Git version info
+2026-12-04T02:05:28.0226743Z Working directory is '/home/runner/work/DesignMemory/DesignMemory'
+2026-12-04T02:05:28.0229401Z [command]/usr/bin/git version
+2026-12-04T02:05:28.0369720Z git version 2.56.1
+2026-12-04T02:05:28.0446907Z ##[endgroup]
+2026-12-04T02:05:28.0476799Z Temporarily overriding HOME='/home/runner/work/_temp/051383ee-4dbb-4191-852f-291e1d29b424' before making global git config changes
+2026-12-04T02:05:28.0495889Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-04T02:05:28.0521057Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/DesignMemory/DesignMemory
+2026-12-04T02:05:28.0525860Z Deleting the contents of '/home/runner/work/DesignMemory/DesignMemory'
+2026-12-04T02:05:28.0528341Z ##[group]Determining repository object format
+2026-12-04T02:05:28.0529823Z Detected SHA-256 repository object format
+2026-12-04T02:05:28.0531886Z ##[endgroup]
+2026-12-04T02:05:28.0533973Z ##[group]Initializing the repository
+2026-12-04T02:05:28.0536653Z [command]/usr/bin/git init --object-format=sha256 /home/runner/work/DesignMemory/DesignMemory
+2026-12-04T02:05:28.0732158Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-04T02:05:28.0735296Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-04T02:05:28.0737976Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-04T02:05:28.0739951Z hint: call:
+2026-12-04T02:05:28.0741041Z hint:
+2026-12-04T02:05:28.0742335Z hint: 	git config --global init.defaultBranch <name>
+2026-12-04T02:05:28.0743995Z hint:
+2026-12-04T02:05:28.0748805Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-04T02:05:28.0751242Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-04T02:05:28.0753180Z hint:
+2026-12-04T02:05:28.0754220Z hint: 	git branch -m <name>
+2026-12-04T02:05:28.0755749Z hint:
+2026-12-04T02:05:28.0757400Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-04T02:05:28.0760305Z Initialized empty Git repository in /home/runner/work/DesignMemory/DesignMemory/.git/
+2026-12-04T02:05:28.0764948Z [command]/usr/bin/git remote add origin https://github.com/DarumaPPAP/DesignMemory
+2026-12-04T02:05:28.0821065Z ##[endgroup]
+2026-12-04T02:05:28.0822807Z ##[group]Disabling automatic garbage collection
+2026-12-04T02:05:28.0845408Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-04T02:05:28.0892840Z ##[endgroup]
+2026-12-04T02:05:28.0894927Z ##[group]Setting up auth
+2026-12-04T02:05:28.0896452Z Removing SSH command configuration
+2026-12-04T02:05:28.0902313Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-04T02:05:28.1013376Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-04T02:05:28.1769452Z Removing HTTP extra header
+2026-12-04T02:05:28.1771658Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-04T02:05:28.1821585Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-04T02:05:28.2032456Z Removing includeIf entries pointing to credentials config files
+2026-12-04T02:05:28.2036866Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-04T02:05:28.2080062Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-04T02:05:28.2293512Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-0994b624-07c8-4195-b5e1-3732c3f9dd7a.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-04T02:05:28.2339493Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/DesignMemory/DesignMemory/.git.path /home/runner/work/_temp/git-credentials-0994b624-07c8-4195-b5e1-3732c3f9dd7a.config
+2026-12-04T02:05:28.2377634Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/DesignMemory/DesignMemory/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-0994b624-07c8-4195-b5e1-3732c3f9dd7a.config
+2026-12-04T02:05:28.2429102Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-0994b624-07c8-4195-b5e1-3732c3f9dd7a.config
+2026-12-04T02:05:28.2469637Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-0994b624-07c8-4195-b5e1-3732c3f9dd7a.config
+2026-12-04T02:05:28.2505334Z ##[endgroup]
+2026-12-04T02:05:28.2507330Z ##[group]Fetching the repository
+2026-12-04T02:05:28.2514082Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin 5e9fc4211c1656232f6f9a95d58650560f791bd9a43500adf6223f32bdd57056
+2026-12-04T02:05:31.1307312Z From https://github.com/DarumaPPAP/DesignMemory
+2026-12-04T02:05:31.1308522Z  * branch            5e9fc4211c1656232f6f9a95d58650560f791bd9a43500adf6223f32bdd57056 -> FETCH_HEAD
+2026-12-04T02:05:31.1313000Z [command]/usr/bin/git rev-parse --verify --quiet 5e9fc4211c1656232f6f9a95d58650560f791bd9a43500adf6223f32bdd57056^{object}
+2026-12-04T02:05:31.1353863Z 5e9fc4211c1656232f6f9a95d58650560f791bd9a43500adf6223f32bdd57056
+2026-12-04T02:05:31.1375539Z ##[endgroup]
+2026-12-04T02:05:31.1376191Z ##[group]Determining the checkout info
+2026-12-04T02:05:31.1376918Z ##[endgroup]
+2026-12-04T02:05:31.1377483Z [command]/usr/bin/git sparse-checkout disable
+2026-12-04T02:05:31.1473889Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-04T02:05:31.1615087Z ##[group]Checking out the ref
+2026-12-04T02:05:31.1616599Z [command]/usr/bin/git checkout --progress --force 5e9fc4211c1656232f6f9a95d58650560f791bd9a43500adf6223f32bdd57056
+2026-12-04T02:05:31.2936617Z Note: switching to '5e9fc4211c1656232f6f9a95d58650560f791bd9a43500adf6223f32bdd57056'.
+2026-12-04T02:05:31.2937445Z 
+2026-12-04T02:05:31.2937890Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-04T02:05:31.2938725Z changes and commit them, and you can discard any commits you make in this
+2026-12-04T02:05:31.2939618Z state without impacting any branches by switching back to a branch.
+2026-12-04T02:05:31.2940123Z 
+2026-12-04T02:05:31.2940482Z If you want to create a new branch to retain commits you create, you may
+2026-12-04T02:05:31.2941188Z do so (now or later) by using -c with the switch command. Example:
+2026-12-04T02:05:31.2941665Z 
+2026-12-04T02:05:31.2942017Z   git switch -c <new-branch-name>
+2026-12-04T02:05:31.2942635Z 
+2026-12-04T02:05:31.2942964Z Or undo this operation with:
+2026-12-04T02:05:31.2943307Z 
+2026-12-04T02:05:31.2943547Z   git switch -
+2026-12-04T02:05:31.2943887Z 
+2026-12-04T02:05:31.2944814Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-04T02:05:31.2945394Z 
+2026-12-04T02:05:31.2945928Z HEAD is now at 5e9fc42 Compare observed-landmark calibrated scroll endpoint with matched viewport control
+2026-12-04T02:05:31.2956819Z ##[endgroup]
+2026-12-04T02:05:31.3006561Z [command]/usr/bin/git log -1 --format=%H
+2026-12-04T02:05:31.3045555Z 5e9fc4211c1656232f6f9a95d58650560f791bd9a43500adf6223f32bdd57056
+2026-12-04T02:05:31.3049264Z ##[group]Removing auth
+2026-12-04T02:05:31.3049931Z Removing SSH command configuration
+2026-12-04T02:05:31.3053667Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-04T02:05:31.3093361Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-04T02:05:31.3305945Z Removing HTTP extra header
+2026-12-04T02:05:31.3309615Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-04T02:05:31.3350507Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-04T02:05:31.3559482Z Removing includeIf entries pointing to credentials config files
+2026-12-04T02:05:31.3562698Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-04T02:05:31.3600059Z includeif.gitdir:/home/runner/work/DesignMemory/DesignMemory/.git.path
+2026-12-04T02:05:31.3601124Z includeif.gitdir:/home/runner/work/DesignMemory/DesignMemory/.git/worktrees/*.path
+2026-12-04T02:05:31.3601914Z includeif.gitdir:/github/workspace/.git.path
+2026-12-04T02:05:31.3602624Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-04T02:05:31.3632769Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/DesignMemory/DesignMemory/.git.path
+2026-12-04T02:05:31.3654201Z /home/runner/work/_temp/git-credentials-0994b624-07c8-4195-b5e1-3732c3f9dd7a.config
+2026-12-04T02:05:31.3675718Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/DesignMemory/DesignMemory/.git.path /home/runner/work/_temp/git-credentials-0994b624-07c8-4195-b5e1-3732c3f9dd7a.config
+2026-12-04T02:05:31.3708550Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/DesignMemory/DesignMemory/.git/worktrees/*.path
+2026-12-04T02:05:31.3737382Z /home/runner/work/_temp/git-credentials-0994b624-07c8-4195-b5e1-3732c3f9dd7a.config
+2026-12-04T02:05:31.3756370Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/DesignMemory/DesignMemory/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-0994b624-07c8-4195-b5e1-3732c3f9dd7a.config
+2026-12-04T02:05:31.3788476Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+2026-12-04T02:05:31.3836139Z /github/runner_temp/git-credentials-0994b624-07c8-4195-b5e1-3732c3f9dd7a.config
+2026-12-04T02:05:31.3844525Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-0994b624-07c8-4195-b5e1-3732c3f9dd7a.config
+2026-12-04T02:05:31.3895249Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-04T02:05:31.3913218Z /github/runner_temp/git-credentials-0994b624-07c8-4195-b5e1-3732c3f9dd7a.config
+2026-12-04T02:05:31.3920554Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-0994b624-07c8-4195-b5e1-3732c3f9dd7a.config
+2026-12-04T02:05:31.3963636Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-04T02:05:31.4169555Z Removing credentials config '/home/runner/work/_temp/git-credentials-0994b624-07c8-4195-b5e1-3732c3f9dd7a.config'
+2026-12-04T02:05:31.4179479Z ##[endgroup]
+2026-12-04T02:05:31.5473806Z ##[group]Run actions/setup-python@v5
+2026-12-04T02:05:31.5474093Z with:
+2026-12-04T02:05:31.5474496Z   python-version: 3.12
+2026-12-04T02:05:31.5474714Z   check-latest: false
+2026-12-04T02:05:31.5476523Z   token: ***
+2026-12-04T02:05:31.5476707Z   update-environment: true
+2026-12-04T02:05:31.5476916Z   allow-prereleases: false
+2026-12-04T02:05:31.5477115Z   freethreaded: false
+2026-12-04T02:05:31.5477308Z ##[endgroup]
+2026-12-04T02:05:31.6614805Z ##[group]Installed versions
+2026-12-04T02:05:31.6692159Z (node:2114) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-04T02:05:31.6693043Z Successfully set up CPython (3.12.16)
+2026-12-04T02:05:31.6693797Z ##[endgroup]
+2026-12-04T02:05:31.6714066Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-04T02:05:31.6918860Z ##[group]Run python -m pip install -r tools/requirements.txt
+2026-12-04T02:05:31.6919548Z [36;1mpython -m pip install -r tools/requirements.txt[0m
+2026-12-04T02:05:31.7029902Z shell: /usr/bin/bash -e {0}
+2026-12-04T02:05:31.7030286Z env:
+2026-12-04T02:05:31.7030710Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-04T02:05:31.7031309Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-04T02:05:31.7031874Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-04T02:05:31.7032372Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-04T02:05:31.7032863Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-04T02:05:31.7033371Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-04T02:05:31.7033787Z ##[endgroup]
+2026-12-04T02:05:34.8569240Z Collecting PyYAML<7,>=6 (from -r tools/requirements.txt (line 1))
+2026-12-04T02:05:34.9170554Z   Downloading pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+2026-12-04T02:05:35.0944082Z Collecting Pillow<13,>=10 (from -r tools/requirements.txt (line 2))
+2026-12-04T02:05:35.1046496Z   Downloading pillow-12.3.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+2026-12-04T02:05:35.1459085Z Collecting playwright<2,>=1.50 (from -r tools/requirements.txt (line 3))
+2026-12-04T02:05:35.1566867Z   Downloading playwright-1.65.3-py3-none-manylinux1_x86_64.whl.metadata (3.3 kB)
+2026-12-04T02:05:35.2882071Z Collecting greenlet<4.0.0,>=3.1.1 (from playwright<2,>=1.50->-r tools/requirements.txt (line 3))
+2026-12-04T02:05:35.2976347Z   Downloading greenlet-3.5.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+2026-12-04T02:05:35.3122145Z Downloading pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (849 kB)
+2026-12-04T02:05:35.3587215Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 849.2/849.2 kB 37.1 MB/s  0:00:00
+2026-12-04T02:05:35.3705141Z Downloading pillow-12.3.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (6.9 MB)
+2026-12-04T02:05:35.4630077Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.9/6.9 MB 74.3 MB/s  0:00:00
+2026-12-04T02:05:35.4744584Z Downloading playwright-1.65.3-py3-none-manylinux1_x86_64.whl (54.4 MB)
+2026-12-04T02:05:36.1966193Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54.4/54.4 MB 76.5 MB/s  0:00:00
+2026-12-04T02:05:36.2065745Z Downloading greenlet-3.5.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (621 kB)
+2026-12-04T02:05:36.2110152Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 621.4/621.4 kB 140.1 MB/s  0:00:00
+2026-12-04T02:05:36.4401141Z Installing collected packages: PyYAML, Pillow, greenlet, playwright
+2026-12-04T02:05:37.6505046Z 
+2026-12-04T02:05:37.6506179Z Successfully installed Pillow-12.3.0 PyYAML-6.0.4 greenlet-3.5.6 playwright-1.65.3
+2026-12-04T02:05:37.7103018Z ##[group]Run python -m playwright install --with-deps chromium
+2026-12-04T02:05:37.7103433Z [36;1mpython -m playwright install --with-deps chromium[0m
+2026-12-04T02:05:37.7141648Z shell: /usr/bin/bash -e {0}
+2026-12-04T02:05:37.7141860Z env:
+2026-12-04T02:05:37.7142078Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-04T02:05:37.7142427Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-04T02:05:37.7142761Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-04T02:05:37.7143066Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-04T02:05:37.7143355Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-04T02:05:37.7143646Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-04T02:05:37.7143902Z ##[endgroup]
+2026-12-04T02:05:38.0361088Z Installing dependencies...
+2026-12-04T02:05:38.0462855Z Switching to root user to install dependencies...
+2026-12-04T02:05:38.2015666Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+2026-12-04T02:05:38.2450580Z Get:3 https://packages.microsoft.com/ubuntu/24.04/prod noble InRelease [3600 B]
+2026-12-04T02:05:38.3787421Z Get:7 https://packages.microsoft.com/ubuntu/24.04/prod noble/main amd64 Packages [898 kB]
+2026-12-04T02:05:38.4335759Z Get:8 https://packages.microsoft.com/ubuntu/24.04/prod noble/main arm64 Packages [821 kB]
+2026-12-04T02:05:53.5243654Z Ign:2 http://azure.archive.ubuntu.com/ubuntu noble InRelease
+2026-12-04T02:05:53.5244775Z Ign:4 http://azure.archive.ubuntu.com/ubuntu noble-updates InRelease
+2026-12-04T02:05:53.5245728Z Ign:5 http://azure.archive.ubuntu.com/ubuntu noble-backports InRelease
+2026-12-04T02:05:53.5246327Z Ign:6 http://azure.archive.ubuntu.com/ubuntu noble-security InRelease
+2026-12-04T02:05:54.5266120Z Ign:2 http://azure.archive.ubuntu.com/ubuntu noble InRelease
+2026-12-04T02:05:54.5341603Z Ign:4 http://azure.archive.ubuntu.com/ubuntu noble-updates InRelease
+2026-12-04T02:05:54.5342604Z Ign:5 http://azure.archive.ubuntu.com/ubuntu noble-backports InRelease
+2026-12-04T02:05:54.5343386Z Ign:6 http://azure.archive.ubuntu.com/ubuntu noble-security InRelease
+2026-12-04T02:05:55.2469364Z Hit:2 https://archive.ubuntu.com/ubuntu noble InRelease
+2026-12-04T02:05:55.3897534Z Get:4 https://archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+2026-12-04T02:05:55.8049492Z Ign:9 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages
+2026-12-04T02:05:55.8936816Z Get:5 https://archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+2026-12-04T02:05:56.1203557Z Get:6 https://archive.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+2026-12-04T02:14:38.2798865Z ##[error]The operation was canceled.
+2026-12-04T02:14:38.2902229Z ##[group]Run actions/upload-artifact@v4
+2026-12-04T02:14:38.2902461Z with:
+2026-12-04T02:14:38.2902636Z   name: composition-trial-2
+2026-12-04T02:14:38.2902861Z   path: /home/runner/work/_temp/composition/
+2026-12-04T02:14:38.2903093Z   retention-days: 2
+2026-12-04T02:14:38.2903269Z   if-no-files-found: warn
+2026-12-04T02:14:38.2903457Z   compression-level: 6
+2026-12-04T02:14:38.2903634Z   overwrite: false
+2026-12-04T02:14:38.2903819Z   include-hidden-files: false
+2026-12-04T02:14:38.2904009Z env:
+2026-12-04T02:14:38.2904204Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-04T02:14:38.2904880Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-04T02:14:38.2905208Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-04T02:14:38.2905504Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-04T02:14:38.2905792Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-04T02:14:38.2906116Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-04T02:14:38.2906371Z ##[endgroup]
+2026-12-04T02:14:38.9067448Z (node:2632) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-04T02:14:38.9093676Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-04T02:14:38.9106229Z ##[warning]No files were found with the provided path: /home/runner/work/_temp/composition/. No artifacts will be uploaded.
+2026-12-04T02:14:38.9182207Z Post job cleanup.
+2026-12-04T02:14:39.0016985Z [command]/usr/bin/git version
+2026-12-04T02:14:39.0053891Z git version 2.56.1
+2026-12-04T02:14:39.0170332Z Temporarily overriding HOME='/home/runner/work/_temp/4af141d9-5021-4ac0-8344-f5890de31214' before making global git config changes
+2026-12-04T02:14:39.0235050Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-04T02:14:39.0275117Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/DesignMemory/DesignMemory
+2026-12-04T02:14:39.0342876Z Removing SSH command configuration
+2026-12-04T02:14:39.0349855Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-04T02:14:39.0385389Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-04T02:14:39.0874949Z Removing HTTP extra header
+2026-12-04T02:14:39.0895260Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-04T02:14:39.0988727Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-04T02:14:39.1753009Z Removing includeIf entries pointing to credentials config files
+2026-12-04T02:14:39.1793661Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-04T02:14:39.1915255Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-04T02:14:39.2529337Z Cleaning up orphan processes
+2026-12-04T02:14:39.2685687Z Terminate orphan process: pid (2151) (python)
+2026-12-04T02:14:39.2707234Z Terminate orphan process: pid (2152) (node-MainThread)
+2026-12-04T02:14:39.2915997Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/setup-python@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

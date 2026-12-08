@@ -1,0 +1,72 @@
+[
+  {
+    "id": 144778180152,
+    "run": 47254475851,
+    "status": "skipped_no_log",
+    "chars": 0,
+    "path": null
+  },
+  {
+    "id": 144775298096,
+    "run": 47253619306,
+    "status": "archived",
+    "chars": 151820,
+    "path": "workflow-logs/run-47253619306/job-144775298096.txt"
+  },
+  {
+    "id": 144775298430,
+    "run": 47253619306,
+    "status": "archived",
+    "chars": 233171,
+    "path": "workflow-logs/run-47253619306/job-144775298430.txt"
+  },
+  {
+    "id": 144775298494,
+    "run": 47253619306,
+    "status": "archived",
+    "chars": 58267,
+    "path": "workflow-logs/run-47253619306/job-144775298494.txt"
+  },
+  {
+    "id": 144775298496,
+    "run": 47253619306,
+    "status": "archived",
+    "chars": 233196,
+    "path": "workflow-logs/run-47253619306/job-144775298496.txt"
+  },
+  {
+    "id": 144759030419,
+    "run": 47248852752,
+    "status": "archived",
+    "chars": 144214,
+    "path": "workflow-logs/run-47248852752/job-144759030419.txt"
+  },
+  {
+    "id": 144759030746,
+    "run": 47248852752,
+    "status": "archived",
+    "chars": 32204,
+    "path": "workflow-logs/run-47248852752/job-144759030746.txt"
+  },
+  {
+    "id": 144759030892,
+    "run": 47248852752,
+    "status": "archived",
+    "chars": 24891,
+    "path": "workflow-logs/run-47248852752/job-144759030892.txt"
+  },
+  {
+    "id": 144746924385,
+    "run": 47243681028,
+    "status": "archived",
+    "chars": 135011,
+    "path": "workflow-logs/run-47243681028/job-144746924385.txt"
+  },
+  {
+    "id": 144737076138,
+    "run": 47242675754,
+    "status": "archived",
+    "chars": 160612,
+    "path": "workflow-logs/run-47242675754/job-144737076138.txt"
+  }
+]

@@ -1,0 +1,892 @@
+{
+  "schema_version": 1,
+  "evidence_id": "DV-20261204-001",
+  "state": "compact_storage_active_legacy_trashed",
+  "storage": "非公開DriveのSHA-256単位の重複排除パック（compact-index.jsonが正本）",
+  "drive_folder": "https://drive.google.com/drive/folders/1J4dV7bwvVREFSh5azPx2IRcOZnfz-QoV",
+  "slides": "https://docs.google.com/presentation/d/14kaAcjbnCxYWe-B2qo1Ctz5WDL3XdNkGisJbnmzveJ8/edit",
+  "pptx_drive_id": "1EwdhCfNyJTyZ6xX6WeTDvSGe9YPf_k3L",
+  "initial_archive": {
+    "artifact_id": 15722281088,
+    "drive_id": "1eP_5AjU8TL5fVJsNE3z1KzQCrCzy2xrp",
+    "sha256": "3cbaf9dec22be8b0e1404db06cfc737b5b95a3d616736cb9bbac09646da6ce4f",
+    "bytes": 20922577
+  },
+  "local_archive": {
+    "filename": "designmemory-local-recording-benchmark-20261204-1911.zip",
+    "sha256": "e94daeb6bae3bfe5b621db2f52f5bde33860b9fa5cc8af1a0bc2a4f809a38234",
+    "bytes": 270175727,
+    "parts": [
+      {
+        "order": 1,
+        "name": "designmemory-local-recording-benchmark-20261204-1911.zip.part001",
+        "bytes": 33554432,
+        "drive_id": "1U5r2fp5NZ0Fyx9LsYSSfS09h2DZv3-TP",
+        "sha256": "e7b4ebadc8a2228470606e466c2facdc92a940fd40b8784e7f2643c47f4d18dd"
+      },
+      {
+        "order": 2,
+        "name": "designmemory-local-recording-benchmark-20261204-1911.zip.part002",
+        "bytes": 33554432,
+        "drive_id": "1kIPueeZ6fMY1Od6BXiHZ00seZqiboEju",
+        "sha256": "1a7b1a9da9b2e075e5781fa51039edbe283151deffbcc3d44bca3984726241e2"
+      },
+      {
+        "order": 3,
+        "name": "designmemory-local-recording-benchmark-20261204-1911.zip.part003",
+        "bytes": 33554432,
+        "drive_id": "1B8wpAadjTOtrrYXQmllz9h6A839O0boB",
+        "sha256": "af0a350960a4ee960c88c8391bf1b1ac772882758132e8066e21e5306927c17d"
+      },
+      {
+        "order": 4,
+        "name": "designmemory-local-recording-benchmark-20261204-1911.zip.part004",
+        "bytes": 33554432,
+        "drive_id": "1T-mjBz2Su1gBEQ1rOsLrForqyXchaEmW",
+        "sha256": "4698b72e12a0e22432314b7a45d01c90684f1947fc5710372525405ca361a922"
+      },
+      {
+        "order": 5,
+        "name": "designmemory-local-recording-benchmark-20261204-1911.zip.part005",
+        "bytes": 33554432,
+        "drive_id": "1IsYqA1oXxnFM96EbEpy1u5yaRDfvoVM9",
+        "sha256": "d3b5b2499d289495a627f85ea16e4c7f835207515174149fb109b913bab060d4"
+      },
+      {
+        "order": 6,
+        "name": "designmemory-local-recording-benchmark-20261204-1911.zip.part006",
+        "bytes": 33554432,
+        "drive_id": "1M7MTI6QUpz5wIEaXGWb1v24GFLacRHtH",
+        "sha256": "ebb9a2d00d56ce8aebe11a41a92a896e38bc1b4441025bb59c6ac50333f8d317"
+      },
+      {
+        "order": 7,
+        "name": "designmemory-local-recording-benchmark-20261204-1911.zip.part007",
+        "bytes": 33554432,
+        "drive_id": "1MplI-Pr3R4hjCcr1EOME4ZiabsYjxQkx",
+        "sha256": "bd362a5a17d06d8d3ccd83731df0b51c63e1a767d59cd881b19aa65acdc8a4f9"
+      },
+      {
+        "order": 8,
+        "name": "designmemory-local-recording-benchmark-20261204-1911.zip.part008",
+        "bytes": 33554432,
+        "drive_id": "1j-njHnWkeH2wBagI_Mp-mrkXaACiJy4j",
+        "sha256": "4f70778db7f0a2072570e67d4fe93d4c3ea8d16c90ffc7f60f83f9f922bfab4d"
+      },
+      {
+        "order": 9,
+        "name": "designmemory-local-recording-benchmark-20261204-1911.zip.part009",
+        "bytes": 1740271,
+        "drive_id": "1ijTMx3w7b4Rfd098uI8avgsplxUnqI9w",
+        "sha256": "31964d040ef1e5e351fc032ad3a82c4ece6ddf9df8fda97db5be4c8937e97df6"
+      }
+    ],
+    "restore": "指定順にバイト連結。SHA-256一致後にZIP解凍。"
+  },
+  "playback_media": [
+    {
+      "role": "initial_playback_transcode",
+      "drive_id": "1jy_xbBJLiHqFUYXSNvQhHpKh07Oo558x",
+      "sha256": "d5eddb77b2e7c8e4a56182d1c6c93526cd3650a49117f94a93a2140a4ca25100",
+      "bytes": 1438015
+    },
+    {
+      "role": "actions_pr53",
+      "drive_id": "1mOvCKHWCwNzk8ohXitZ8OrOxFpRJ4EI3",
+      "sha256": "216c501265e439bfc19e4ef91422e9e7f09e802d7c9cbf8ac3cf3eb7b77ec4e9",
+      "bytes": 3216212
+    },
+    {
+      "role": "local_amd_amf",
+      "drive_id": "1XwcrJstj1V4gfrRGikk_dl8SDvKumlgL",
+      "sha256": "d356a1ab98ce6a6c76484f41a09a4d2c8dbccf8af10329169fc6545c23f42db6",
+      "bytes": 4244043
+    }
+  ],
+  "source_snapshots": [
+    "actions-pr-early.json",
+    "actions-pr-middle.json",
+    "actions-pr-late.json",
+    "actions-pr-late-comments.json"
+  ],
+  "verified_artifacts": [
+    {
+      "pr": 40,
+      "id": 15722460619,
+      "name": "PR40-artifact-15722460619.zip",
+      "drive_id": "134nyltO_OC-8SYlh4yw7Q9oZmHzg3SLU",
+      "drive_url": "https://drive.google.com/file/d/134nyltO_OC-8SYlh4yw7Q9oZmHzg3SLU/view?usp=drivesdk",
+      "sha256": "32b4b14f8664feae4648254edfc092edcd6a36028b009e7b1660535aae02df8d",
+      "drive_sha256": "32b4b14f8664feae4648254edfc092edcd6a36028b009e7b1660535aae02df8d",
+      "bytes": "21559195",
+      "status": "verified"
+    },
+    {
+      "pr": 40,
+      "id": 15721858663,
+      "name": "PR40-artifact-15721858663.zip",
+      "drive_id": "1vMVnnX5EYz94MeDUwsqeizE0nrdr-yH_",
+      "drive_url": "https://drive.google.com/file/d/1vMVnnX5EYz94MeDUwsqeizE0nrdr-yH_/view?usp=drivesdk",
+      "sha256": "3c229f724147d2236b4f4786dfb285caa87033700204b9916b703f371e5bd905",
+      "drive_sha256": "3c229f724147d2236b4f4786dfb285caa87033700204b9916b703f371e5bd905",
+      "bytes": "8207649",
+      "status": "verified"
+    },
+    {
+      "pr": 41,
+      "id": 15730238663,
+      "name": "PR41-artifact-15730238663.zip",
+      "drive_id": "1U8e84BJDWgL6JNDG16fm9XQ3iMTR1wXS",
+      "drive_url": "https://drive.google.com/file/d/1U8e84BJDWgL6JNDG16fm9XQ3iMTR1wXS/view?usp=drivesdk",
+      "sha256": "35c8e17aa9969f969460acbbee59a4a259aadc7e834f980879b81791b4036908",
+      "drive_sha256": "35c8e17aa9969f969460acbbee59a4a259aadc7e834f980879b81791b4036908",
+      "bytes": "18910334",
+      "status": "verified"
+    },
+    {
+      "pr": 43,
+      "id": 15732972904,
+      "name": "PR43-artifact-15732972904.zip",
+      "drive_id": "1mLCxhw5ldA2UbmLeBpy0wkToJnIanXOG",
+      "drive_url": "https://drive.google.com/file/d/1mLCxhw5ldA2UbmLeBpy0wkToJnIanXOG/view?usp=drivesdk",
+      "sha256": "eb1a10bc2ef91f59cb61899442d5b76b969f5146d1e5be764c52ce8f01fbc5e7",
+      "drive_sha256": "eb1a10bc2ef91f59cb61899442d5b76b969f5146d1e5be764c52ce8f01fbc5e7",
+      "bytes": "18395590",
+      "status": "verified"
+    },
+    {
+      "pr": 43,
+      "id": 15733238224,
+      "name": "PR43-artifact-15733238224.zip",
+      "drive_id": "1iHxYlnw7ea50wAECEmAdRoCS7GQeQ7ur",
+      "drive_url": "https://drive.google.com/file/d/1iHxYlnw7ea50wAECEmAdRoCS7GQeQ7ur/view?usp=drivesdk",
+      "sha256": "4a10f674599038890349018e2b56df8228403abcc3136f92fb343fa82794ebdb",
+      "drive_sha256": "4a10f674599038890349018e2b56df8228403abcc3136f92fb343fa82794ebdb",
+      "bytes": "16176375",
+      "status": "verified"
+    },
+    {
+      "pr": 43,
+      "id": 15732793148,
+      "name": "PR43-artifact-15732793148.zip",
+      "drive_id": "1OjkmcMHf9GOYOsg5_LMkbPitWAvcPTzC",
+      "drive_url": "https://drive.google.com/file/d/1OjkmcMHf9GOYOsg5_LMkbPitWAvcPTzC/view?usp=drivesdk",
+      "sha256": "2a3e2597541b4993939d73364e3a66edc0033441adec0676ce3e7de666174e9d",
+      "drive_sha256": "2a3e2597541b4993939d73364e3a66edc0033441adec0676ce3e7de666174e9d",
+      "bytes": "16473120",
+      "status": "verified"
+    },
+    {
+      "pr": 44,
+      "id": 15739617432,
+      "name": "PR44-artifact-15739617432.zip",
+      "drive_id": "1TymTPE0z_3ePmIUfooCkijgh2Pk7NTss",
+      "drive_url": "https://drive.google.com/file/d/1TymTPE0z_3ePmIUfooCkijgh2Pk7NTss/view?usp=drivesdk",
+      "sha256": "c460cfd856e365ee0cba1cc08fbeeb1eb33bee5b9043814d6cd0ea70aec966ea",
+      "drive_sha256": "c460cfd856e365ee0cba1cc08fbeeb1eb33bee5b9043814d6cd0ea70aec966ea",
+      "bytes": "25967417",
+      "status": "verified"
+    },
+    {
+      "pr": 44,
+      "id": 15740196442,
+      "name": "PR44-artifact-15740196442.zip",
+      "drive_id": "1qXC4RUXWg8t9UvF-dCJ5QOs6Q1_qn7MI",
+      "drive_url": "https://drive.google.com/file/d/1qXC4RUXWg8t9UvF-dCJ5QOs6Q1_qn7MI/view?usp=drivesdk",
+      "sha256": "21beb12ee1439870b4946d2d725414dc38c8b77b415805f871b04b0dc05e7ba5",
+      "drive_sha256": "21beb12ee1439870b4946d2d725414dc38c8b77b415805f871b04b0dc05e7ba5",
+      "bytes": "27341111",
+      "status": "verified"
+    },
+    {
+      "pr": 53,
+      "id": 15796890402,
+      "name": "PR53-artifact-15796890402.zip",
+      "drive_id": "1LCGTrQXfvS3315R3AAzBdSkyT4jRaZbJ",
+      "drive_url": "https://drive.google.com/file/d/1LCGTrQXfvS3315R3AAzBdSkyT4jRaZbJ/view?usp=drivesdk",
+      "sha256": "2a2b9d541f8a4bbf014513d939cd1c395065832bde858f7a0f23758561a6fae1",
+      "drive_sha256": "2a2b9d541f8a4bbf014513d939cd1c395065832bde858f7a0f23758561a6fae1",
+      "bytes": "12147069",
+      "status": "verified"
+    },
+    {
+      "id": 15763911681,
+      "name": "deterministic-120",
+      "run_id": 47181958033,
+      "drive_id": "17JY8Q54h8dIcXuuFSiJM5BsFRKGGuj4y",
+      "drive_url": "https://drive.google.com/file/d/17JY8Q54h8dIcXuuFSiJM5BsFRKGGuj4y/view?usp=drivesdk",
+      "sha256": "a7a391be4c37bcd2c21573ac3c82d42a1a29caeffa62d98e4b8bf4a84f76ec2f",
+      "drive_sha256": "a7a391be4c37bcd2c21573ac3c82d42a1a29caeffa62d98e4b8bf4a84f76ec2f",
+      "bytes": 13488,
+      "status": "verified"
+    },
+    {
+      "id": 15763687151,
+      "name": "deterministic-60",
+      "run_id": 47181958033,
+      "drive_id": "1B7sxhDal6_CuUw1ifk87qR58rSFiHypg",
+      "drive_url": "https://drive.google.com/file/d/1B7sxhDal6_CuUw1ifk87qR58rSFiHypg/view?usp=drivesdk",
+      "sha256": "12495395b48359f9f4804a53d98b7cc7c1923c024a9099235029cc378874d54f",
+      "drive_sha256": "12495395b48359f9f4804a53d98b7cc7c1923c024a9099235029cc378874d54f",
+      "bytes": 8619,
+      "status": "verified"
+    },
+    {
+      "id": 15763510490,
+      "name": "deterministic-120",
+      "run_id": 47181358924,
+      "drive_id": "1R6RWCANCChbiJmPkXGoCzvfh-tytV-CR",
+      "drive_url": "https://drive.google.com/file/d/1R6RWCANCChbiJmPkXGoCzvfh-tytV-CR/view?usp=drivesdk",
+      "sha256": "66da43a3896d78ff21b319ecc2497dd6a41a4178de52cb0fed42255fc1c601f4",
+      "drive_sha256": "66da43a3896d78ff21b319ecc2497dd6a41a4178de52cb0fed42255fc1c601f4",
+      "bytes": 14165,
+      "status": "verified"
+    },
+    {
+      "id": 15762467364,
+      "name": "native-cdp-trial-3",
+      "run_id": 47179019313,
+      "drive_id": "1ZIyy5P6i8fhLLEL-JJXPzkhudEIAkUPP",
+      "drive_url": "https://drive.google.com/file/d/1ZIyy5P6i8fhLLEL-JJXPzkhudEIAkUPP/view?usp=drivesdk",
+      "sha256": "4b443f6484bd7e97cba38e930b8b94f1fec4eebe986127df9e3996ca500f0a4f",
+      "drive_sha256": "4b443f6484bd7e97cba38e930b8b94f1fec4eebe986127df9e3996ca500f0a4f",
+      "bytes": 13665387,
+      "status": "verified"
+    },
+    {
+      "id": 15762158035,
+      "name": "native-cdp-trial-2",
+      "run_id": 47179019313,
+      "drive_id": "1gn8RF_pGDtE2nrznI12228iSX_tAz3Jc",
+      "drive_url": "https://drive.google.com/file/d/1gn8RF_pGDtE2nrznI12228iSX_tAz3Jc/view?usp=drivesdk",
+      "sha256": "62daa9c83dd662d0d0b026e3a2f0992902e5b0b631d4b5041859d9437caf85fd",
+      "drive_sha256": "62daa9c83dd662d0d0b026e3a2f0992902e5b0b631d4b5041859d9437caf85fd",
+      "bytes": 14306549,
+      "status": "verified"
+    },
+    {
+      "id": 15749300624,
+      "name": "section02-trial-2",
+      "run_id": 47150363266,
+      "drive_id": "13512ucAKLBz5Nr85TdFMCCRMNBnTo189",
+      "drive_url": "https://drive.google.com/file/d/13512ucAKLBz5Nr85TdFMCCRMNBnTo189/view?usp=drivesdk",
+      "sha256": "e6ce5278b141b4b4744c758ef1ad53a5312b936872178956e9eda80623a3660d",
+      "drive_sha256": "e6ce5278b141b4b4744c758ef1ad53a5312b936872178956e9eda80623a3660d",
+      "bytes": 18824400,
+      "status": "verified"
+    },
+    {
+      "id": 15749250265,
+      "name": "section02-trial-3",
+      "run_id": 47150363266,
+      "drive_id": "1fiN3ZrfDj1l9gtILjpFWTZr3Yg670___",
+      "drive_url": "https://drive.google.com/file/d/1fiN3ZrfDj1l9gtILjpFWTZr3Yg670___/view?usp=drivesdk",
+      "sha256": "b3fd2c054140b6a7150d394c0a85b77e67276bbd15bc3a168ec436209af13091",
+      "drive_sha256": "b3fd2c054140b6a7150d394c0a85b77e67276bbd15bc3a168ec436209af13091",
+      "bytes": 19502299,
+      "status": "verified"
+    },
+    {
+      "id": 15748168775,
+      "name": "section02-trial-1",
+      "run_id": 47150363266,
+      "drive_id": "1kcGqDfLb6sDsGtcIe0F5ChAYrtif3tlS",
+      "drive_url": "https://drive.google.com/file/d/1kcGqDfLb6sDsGtcIe0F5ChAYrtif3tlS/view?usp=drivesdk",
+      "sha256": "b07077d3ba9fbfe05bce77757ae913c828388a9e2db554b960223e1cb9a861ae",
+      "drive_sha256": "b07077d3ba9fbfe05bce77757ae913c828388a9e2db554b960223e1cb9a861ae",
+      "bytes": 20195636,
+      "status": "verified"
+    },
+    {
+      "id": 15764072581,
+      "name": "deterministic-120",
+      "run_id": 47183974763,
+      "drive_id": "1W89Qy6WjyhEJ_v6dOWX7m5aBibfU54qp",
+      "drive_url": "https://drive.google.com/file/d/1W89Qy6WjyhEJ_v6dOWX7m5aBibfU54qp/view?usp=drivesdk",
+      "sha256": "0ce118965884e4c25101ef2f25ed2f69f2c7beb399b45421763400dcdaf43962",
+      "drive_sha256": "0ce118965884e4c25101ef2f25ed2f69f2c7beb399b45421763400dcdaf43962",
+      "bytes": 2606165,
+      "status": "verified"
+    },
+    {
+      "id": 15763159717,
+      "name": "native-scroll-speed",
+      "run_id": 47184954368,
+      "drive_id": "1V5bYxLry9NFGpA1fMc1s1mM4oWiMRqbj",
+      "drive_url": "https://drive.google.com/file/d/1V5bYxLry9NFGpA1fMc1s1mM4oWiMRqbj/view?usp=drivesdk",
+      "sha256": "d08ab8b0502d64f76b861143db5d301cfcdc555cf1ec495f5d2258d0fde3c8d4",
+      "drive_sha256": "d08ab8b0502d64f76b861143db5d301cfcdc555cf1ec495f5d2258d0fde3c8d4",
+      "bytes": 10820969,
+      "status": "verified"
+    },
+    {
+      "id": 15767100527,
+      "name": "human-reference-30fps-trial-1",
+      "run_id": 47187895028,
+      "drive_id": "1GD4YVDwR_s2MR7rWb4aCUFGlNVw1jNaz",
+      "drive_url": "https://drive.google.com/file/d/1GD4YVDwR_s2MR7rWb4aCUFGlNVw1jNaz/view?usp=drivesdk",
+      "sha256": "9fc4e9b1b2d3b0c82d063ada3ba88927053aec72130797a2541ae6a8f711eb48",
+      "drive_sha256": "9fc4e9b1b2d3b0c82d063ada3ba88927053aec72130797a2541ae6a8f711eb48",
+      "bytes": 7393,
+      "status": "verified"
+    },
+    {
+      "id": 15767225524,
+      "name": "human-reference-30fps-trial-2",
+      "run_id": 47187895028,
+      "drive_id": "11cGYWnbV0WcbkYUkjDRGoiSWG-hHXUGQ",
+      "drive_url": "https://drive.google.com/file/d/11cGYWnbV0WcbkYUkjDRGoiSWG-hHXUGQ/view?usp=drivesdk",
+      "sha256": "b56d708332b3e7936e0b2d288640a918da59bc7aa0017b3e99b40c71fa687d68",
+      "drive_sha256": "b56d708332b3e7936e0b2d288640a918da59bc7aa0017b3e99b40c71fa687d68",
+      "bytes": 7411,
+      "status": "verified"
+    },
+    {
+      "id": 15767275827,
+      "name": "human-reference-30fps-trial-2",
+      "run_id": 47188292605,
+      "drive_id": "1SDcSazi2lbb5iPH0sZJ0V9veVKLHZEGR",
+      "drive_url": "https://drive.google.com/file/d/1SDcSazi2lbb5iPH0sZJ0V9veVKLHZEGR/view?usp=drivesdk",
+      "sha256": "81781494ec5ff9ea4c710418ef57ffc2d291a60955bd4b46a9db754c5c5063dd",
+      "drive_sha256": "81781494ec5ff9ea4c710418ef57ffc2d291a60955bd4b46a9db754c5c5063dd",
+      "bytes": 2198,
+      "status": "verified"
+    },
+    {
+      "id": 15766044581,
+      "name": "human-reference-30fps-trial-2",
+      "run_id": 47188626367,
+      "drive_id": "12FJ03gN353KtOfagTYsSgWWL-wCdgjYC",
+      "drive_url": "https://drive.google.com/file/d/12FJ03gN353KtOfagTYsSgWWL-wCdgjYC/view?usp=drivesdk",
+      "sha256": "efd38915aa2103ef9a635064b85315809189d3c21f95d35bf0e09017b4a99990",
+      "drive_sha256": "efd38915aa2103ef9a635064b85315809189d3c21f95d35bf0e09017b4a99990",
+      "bytes": 11365927,
+      "status": "verified"
+    },
+    {
+      "id": 15765867395,
+      "name": "human-reference-30fps-trial-1",
+      "run_id": 47188626367,
+      "drive_id": "1JU73bIh82CeyMs4oyjAAXAEh9NE47N-8",
+      "drive_url": "https://drive.google.com/file/d/1JU73bIh82CeyMs4oyjAAXAEh9NE47N-8/view?usp=drivesdk",
+      "sha256": "59cf0fbef9383551cb579c7c0656092ccba615f3b971bbb4fc87908f3fe0f1c3",
+      "drive_sha256": "59cf0fbef9383551cb579c7c0656092ccba615f3b971bbb4fc87908f3fe0f1c3",
+      "bytes": 11264189,
+      "status": "verified"
+    },
+    {
+      "id": 15792610175,
+      "name": "dynamic-skill-capture",
+      "run_id": 47242675754,
+      "drive_id": "1yEjaI9iu8ulCtOeH4cNOyTT9mqXUBheN",
+      "drive_url": "https://drive.google.com/file/d/1yEjaI9iu8ulCtOeH4cNOyTT9mqXUBheN/view?usp=drivesdk",
+      "sha256": "236b5d836eb868ceea9da9b005531f34d68ce24493fcf766b2a9a16386174341",
+      "drive_sha256": "236b5d836eb868ceea9da9b005531f34d68ce24493fcf766b2a9a16386174341",
+      "bytes": 11075842,
+      "status": "verified"
+    },
+    {
+      "id": 15793253473,
+      "name": "dynamic-skill-analysis",
+      "run_id": 47243681028,
+      "drive_id": "14kh2I0mqeXFCi53r_yg_xfZfsdMe-f3A",
+      "drive_url": "https://drive.google.com/file/d/14kh2I0mqeXFCi53r_yg_xfZfsdMe-f3A/view?usp=drivesdk",
+      "sha256": "a6604e603a54ed06bfb1153f7fef36af6bf3edb0e740a5aa2782786812e485f5",
+      "drive_sha256": "a6604e603a54ed06bfb1153f7fef36af6bf3edb0e740a5aa2782786812e485f5",
+      "bytes": 9041343,
+      "status": "verified"
+    },
+    {
+      "id": 15801424701,
+      "name": "render-pacing-trace",
+      "run_id": 47253619306,
+      "drive_id": "1qeLhXj4t9imNW0Sm5_-OL9aKqBinlS9A",
+      "drive_url": "https://drive.google.com/file/d/1qeLhXj4t9imNW0Sm5_-OL9aKqBinlS9A/view?usp=drivesdk",
+      "sha256": "e2b709c32220110fadd120bfa1ee4a06a8c948e42ded25849ce62bee9f537de8",
+      "drive_sha256": "e2b709c32220110fadd120bfa1ee4a06a8c948e42ded25849ce62bee9f537de8",
+      "bytes": 8016365,
+      "status": "verified"
+    },
+    {
+      "id": 15802738464,
+      "name": "render-pacing-focused-trace",
+      "run_id": 47254475952,
+      "drive_id": "11LxEj5pqbzg534RnmIRi9s_LiyBj7zC7",
+      "drive_url": "https://drive.google.com/file/d/11LxEj5pqbzg534RnmIRi9s_LiyBj7zC7/view?usp=drivesdk",
+      "sha256": "574305f5478e38a1e6fb04d6330f3f288c3b20503239786b80e7d599ccc52b5a",
+      "drive_sha256": "574305f5478e38a1e6fb04d6330f3f288c3b20503239786b80e7d599ccc52b5a",
+      "bytes": 8340252,
+      "status": "verified"
+    },
+    {
+      "id": 15806677448,
+      "name": "backend-cap-preflight",
+      "run_id": 47262157846,
+      "drive_id": "17-pNlxmaCIyBIJpRshcG6LeccQspU3aT",
+      "drive_url": "https://drive.google.com/file/d/17-pNlxmaCIyBIJpRshcG6LeccQspU3aT/view?usp=drivesdk",
+      "sha256": "5524b7e1e3c903f6a268428678babde53c851320e1a60a1097c6e43db741f7d2",
+      "drive_sha256": "5524b7e1e3c903f6a268428678babde53c851320e1a60a1097c6e43db741f7d2",
+      "bytes": 3732,
+      "status": "verified"
+    },
+    {
+      "id": 15806422719,
+      "name": "backend-trial-2",
+      "run_id": 47262157846,
+      "drive_id": "1h3X3BMuzE_BshWYXIBcioIYzMCdkcp4q",
+      "drive_url": "https://drive.google.com/file/d/1h3X3BMuzE_BshWYXIBcioIYzMCdkcp4q/view?usp=drivesdk",
+      "sha256": "9d548067f91ef9acb5371c7258a86623aafcd0f2d5ea4d48093365fef1514790",
+      "drive_sha256": "9d548067f91ef9acb5371c7258a86623aafcd0f2d5ea4d48093365fef1514790",
+      "bytes": 8365282,
+      "status": "verified"
+    },
+    {
+      "id": 15806663216,
+      "name": "backend-trial-1",
+      "run_id": 47262501009,
+      "drive_id": "1sRUlpTiG-3bJdE4kFLelV2ykjz_PoDM9",
+      "drive_url": "https://drive.google.com/file/d/1sRUlpTiG-3bJdE4kFLelV2ykjz_PoDM9/view?usp=drivesdk",
+      "sha256": "e2bbeadb028ff7e3a35ad7bdc065de0c46d581ca0d349dddce5af02cac99aef4",
+      "drive_sha256": "e2bbeadb028ff7e3a35ad7bdc065de0c46d581ca0d349dddce5af02cac99aef4",
+      "bytes": 28336609,
+      "status": "verified"
+    },
+    {
+      "id": 15806338405,
+      "name": "backend-trial-1",
+      "run_id": 47262157846,
+      "drive_id": "1RCHE8-pL430dwgsznGHs5U4hcxI4F1iK",
+      "drive_url": "https://drive.google.com/file/d/1RCHE8-pL430dwgsznGHs5U4hcxI4F1iK/view?usp=drivesdk",
+      "sha256": "a972792fae27fd6f40c44aadf6f4e6c70a5894be26cd073b6c54c9e9a61519a9",
+      "drive_sha256": "a972792fae27fd6f40c44aadf6f4e6c70a5894be26cd073b6c54c9e9a61519a9",
+      "bytes": 8357080,
+      "status": "verified"
+    },
+    {
+      "id": 15807783476,
+      "name": "backend-trial-3",
+      "run_id": 47262501009,
+      "drive_id": "1uDNrovm7l27IsgyfU8q-yJxsZ2Q5qT8G",
+      "drive_url": "https://drive.google.com/file/d/1uDNrovm7l27IsgyfU8q-yJxsZ2Q5qT8G/view?usp=drivesdk",
+      "sha256": "ef69a3d2f4efd916ca0e95f80c4f2f6ab25b7b844d2f81bc57d53f3871cc92da",
+      "drive_sha256": "ef69a3d2f4efd916ca0e95f80c4f2f6ab25b7b844d2f81bc57d53f3871cc92da",
+      "bytes": 27531824,
+      "status": "verified"
+    },
+    {
+      "id": 15806898135,
+      "name": "backend-trial-2",
+      "run_id": 47262501009,
+      "drive_id": "1UadXM4TCcK_k3aETgvrHnrm4oXc_OBQF",
+      "drive_url": "https://drive.google.com/file/d/1UadXM4TCcK_k3aETgvrHnrm4oXc_OBQF/view?usp=drivesdk",
+      "sha256": "968795476eea5ad5e45ea8d3fa2b5ef8a600db079774100bff3ba6f420353f77",
+      "drive_sha256": "968795476eea5ad5e45ea8d3fa2b5ef8a600db079774100bff3ba6f420353f77",
+      "bytes": 27621066,
+      "status": "verified"
+    },
+    {
+      "id": 15806778455,
+      "name": "backend-cap-preflight",
+      "run_id": 47262501009,
+      "drive_id": "1nRulP2k74UvN7IZOGJgAQvaRXK9bGaV1",
+      "drive_url": "https://drive.google.com/file/d/1nRulP2k74UvN7IZOGJgAQvaRXK9bGaV1/view?usp=drivesdk",
+      "sha256": "1aedfd152842b8dee2607de0a01ae2206a30991ca08bd6e6b625ece691e33e06",
+      "drive_sha256": "1aedfd152842b8dee2607de0a01ae2206a30991ca08bd6e6b625ece691e33e06",
+      "bytes": 2939,
+      "status": "verified"
+    },
+    {
+      "id": 15807562600,
+      "name": "cap-native-result",
+      "run_id": 47263432338,
+      "drive_id": "1w3PsA7xVJX4Iiof5zupEUaGudwaDOr7d",
+      "drive_url": "https://drive.google.com/file/d/1w3PsA7xVJX4Iiof5zupEUaGudwaDOr7d/view?usp=drivesdk",
+      "sha256": "5fd9f39113d6bd87d7f91d8c2992689d7b09a8aba98015d91d138d74a70d90c6",
+      "drive_sha256": "5fd9f39113d6bd87d7f91d8c2992689d7b09a8aba98015d91d138d74a70d90c6",
+      "bytes": 3350177,
+      "status": "verified"
+    },
+    {
+      "id": 15809931682,
+      "name": "zzz-environment-trial-3",
+      "run_id": 47267881441,
+      "drive_id": "1Zl7aYBGvwEKMOcgjdJ2zam29axMGrX8r",
+      "drive_url": "https://drive.google.com/file/d/1Zl7aYBGvwEKMOcgjdJ2zam29axMGrX8r/view?usp=drivesdk",
+      "sha256": "2a624c14368882093c9e507440be7db0c1e2e3e8160b3aebff82f4e034289563",
+      "drive_sha256": "2a624c14368882093c9e507440be7db0c1e2e3e8160b3aebff82f4e034289563",
+      "bytes": 22780852,
+      "status": "verified"
+    },
+    {
+      "id": 15808809751,
+      "name": "zzz-environment-trial-1",
+      "run_id": 47267881441,
+      "drive_id": "1za6cGE7-5EqCcu8LRBsHA4rjsv0zhv24",
+      "drive_url": "https://drive.google.com/file/d/1za6cGE7-5EqCcu8LRBsHA4rjsv0zhv24/view?usp=drivesdk",
+      "sha256": "2d6a72f44ded29cbbd5d575cc34e15cab1120f8a94dff52dda53f15a3eee5579",
+      "drive_sha256": "2d6a72f44ded29cbbd5d575cc34e15cab1120f8a94dff52dda53f15a3eee5579",
+      "bytes": 22388275,
+      "status": "verified"
+    },
+    {
+      "id": 15808818804,
+      "name": "zzz-environment-trial-2",
+      "run_id": 47267881441,
+      "drive_id": "1HunKSGUq0dNxHA4FU-COiKHFgc0EruHz",
+      "drive_url": "https://drive.google.com/file/d/1HunKSGUq0dNxHA4FU-COiKHFgc0EruHz/view?usp=drivesdk",
+      "sha256": "c0b7da9fc74e2c37efc6e05ed56bdf6dd90fe6387d01e6ce5150282db874270c",
+      "drive_sha256": "c0b7da9fc74e2c37efc6e05ed56bdf6dd90fe6387d01e6ce5150282db874270c",
+      "bytes": 22635151,
+      "status": "verified"
+    },
+    {
+      "id": 15819681980,
+      "name": "zzz-raster-trial-3",
+      "run_id": 47288939848,
+      "drive_id": "1A2XBvfItaQg5N2b9sjc4XsYghaRq0ZYm",
+      "drive_url": "https://drive.google.com/file/d/1A2XBvfItaQg5N2b9sjc4XsYghaRq0ZYm/view?usp=drivesdk",
+      "sha256": "5f1fe775cb2f32355650f0dbc8f5de50fa2d22729f8af7634e66ca977db0efa4",
+      "drive_sha256": "5f1fe775cb2f32355650f0dbc8f5de50fa2d22729f8af7634e66ca977db0efa4",
+      "bytes": 25396361,
+      "status": "verified"
+    },
+    {
+      "id": 15819507136,
+      "name": "zzz-raster-trial-2",
+      "run_id": 47288939848,
+      "drive_id": "1mtpOIAozcRJGAqnWSiAAXu7x2Itbq7W3",
+      "drive_url": "https://drive.google.com/file/d/1mtpOIAozcRJGAqnWSiAAXu7x2Itbq7W3/view?usp=drivesdk",
+      "sha256": "0119b89c8abd44365c9d6ee3f1097dc65f7a74dad25cad62683efd2057a35233",
+      "drive_sha256": "0119b89c8abd44365c9d6ee3f1097dc65f7a74dad25cad62683efd2057a35233",
+      "bytes": 24953274,
+      "status": "verified"
+    },
+    {
+      "id": 15819006346,
+      "name": "zzz-raster-trial-1",
+      "run_id": 47288939848,
+      "drive_id": "1kqEtH-tlzgnvOEwGM-tqKKRxP_UoYBhW",
+      "drive_url": "https://drive.google.com/file/d/1kqEtH-tlzgnvOEwGM-tqKKRxP_UoYBhW/view?usp=drivesdk",
+      "sha256": "8d8bd99c8be26509df212d20dcba17e1e0ca329c7cdcd2b9a1a1f865f1a0fe59",
+      "drive_sha256": "8d8bd99c8be26509df212d20dcba17e1e0ca329c7cdcd2b9a1a1f865f1a0fe59",
+      "bytes": 25175397,
+      "status": "verified"
+    },
+    {
+      "id": 15823400447,
+      "name": "voxl-build",
+      "run_id": 47297116585,
+      "drive_id": "1qnwIm_39HUUWeUDH-syJ4MYsQP2iAcll",
+      "drive_url": "https://drive.google.com/file/d/1qnwIm_39HUUWeUDH-syJ4MYsQP2iAcll/view?usp=drivesdk",
+      "sha256": "f04e406da8c2c6d521089f122f2a9a30652fdeec33814477d7f34a8af253d871",
+      "drive_sha256": "f04e406da8c2c6d521089f122f2a9a30652fdeec33814477d7f34a8af253d871",
+      "bytes": 10689869,
+      "status": "verified"
+    },
+    {
+      "id": 15822718606,
+      "name": "zzz-voxl-trial-1",
+      "run_id": 47297116585,
+      "drive_id": "1UGnrV-BqS4-kdyGGLZp3c50FUxSLVB8A",
+      "drive_url": "https://drive.google.com/file/d/1UGnrV-BqS4-kdyGGLZp3c50FUxSLVB8A/view?usp=drivesdk",
+      "sha256": "118621503c2f31212cce8e11f17f92af76f2b40587bd6d629bc543de1e88963c",
+      "drive_sha256": "118621503c2f31212cce8e11f17f92af76f2b40587bd6d629bc543de1e88963c",
+      "bytes": 14462106,
+      "status": "verified"
+    },
+    {
+      "id": 15823142967,
+      "name": "zzz-voxl-trial-3",
+      "run_id": 47297116585,
+      "drive_id": "1xphO7IE6zIahwKVggQaMjdyAbzybhj2i",
+      "drive_url": "https://drive.google.com/file/d/1xphO7IE6zIahwKVggQaMjdyAbzybhj2i/view?usp=drivesdk",
+      "sha256": "d6486d8e8584b06da37b415d14214f28244b8430d5d6978cc3be3919298b3572",
+      "drive_sha256": "d6486d8e8584b06da37b415d14214f28244b8430d5d6978cc3be3919298b3572",
+      "bytes": 18776352,
+      "status": "verified"
+    },
+    {
+      "id": 15822088971,
+      "name": "zzz-voxl-trial-2",
+      "run_id": 47297116585,
+      "drive_id": "1qR44Rx9tN3P5OnO_oMaZIBmJBJ4Cyro3",
+      "drive_url": "https://drive.google.com/file/d/1qR44Rx9tN3P5OnO_oMaZIBmJBJ4Cyro3/view?usp=drivesdk",
+      "sha256": "37a4c57b94bd0e255bbf9bb7ec643eb9e1fd7c1312e6c7f119063a33c91396bf",
+      "drive_sha256": "37a4c57b94bd0e255bbf9bb7ec643eb9e1fd7c1312e6c7f119063a33c91396bf",
+      "bytes": 18771764,
+      "status": "verified"
+    },
+    {
+      "id": 15825401526,
+      "name": "zzz-pacing-trial-4",
+      "run_id": 47302085271,
+      "drive_id": "1KEQqcG31_3FRs50kV-dCmz3Up03y9ykz",
+      "drive_url": "https://drive.google.com/file/d/1KEQqcG31_3FRs50kV-dCmz3Up03y9ykz/view?usp=drivesdk",
+      "sha256": "ae86828765f0ca543f4925b7c9a28490171cb5e8576bf0b1cf654b01012d3e34",
+      "drive_sha256": "ae86828765f0ca543f4925b7c9a28490171cb5e8576bf0b1cf654b01012d3e34",
+      "bytes": 8014360,
+      "status": "verified"
+    },
+    {
+      "id": 15825330518,
+      "name": "zzz-pacing-trial-1",
+      "run_id": 47302085271,
+      "drive_id": "1gZcnftKBosWro5LlCNfVEJWvLVDPRX_t",
+      "drive_url": "https://drive.google.com/file/d/1gZcnftKBosWro5LlCNfVEJWvLVDPRX_t/view?usp=drivesdk",
+      "sha256": "5ceac1508fd65a422fd857755b00f56ac85f31abc52c2733b7794d4fbf6ce435",
+      "drive_sha256": "5ceac1508fd65a422fd857755b00f56ac85f31abc52c2733b7794d4fbf6ce435",
+      "bytes": 14437510,
+      "status": "verified"
+    },
+    {
+      "id": 15823938270,
+      "name": "zzz-pacing-trial-2",
+      "run_id": 47302085271,
+      "drive_id": "1phN0OYhJg93Qade0DPMczq6OeYdq2lrV",
+      "drive_url": "https://drive.google.com/file/d/1phN0OYhJg93Qade0DPMczq6OeYdq2lrV/view?usp=drivesdk",
+      "sha256": "bcb3e1c7e9bd15323f7b0379aa2f67de0dfec2933057516d54f736c373c10c00",
+      "drive_sha256": "bcb3e1c7e9bd15323f7b0379aa2f67de0dfec2933057516d54f736c373c10c00",
+      "bytes": 14142957,
+      "status": "verified"
+    },
+    {
+      "id": 15825511321,
+      "name": "zzz-pacing-trial-3",
+      "run_id": 47302085271,
+      "drive_id": "17Bl4tXTcHMIjVtgmxeLE86U47K0yCwgX",
+      "drive_url": "https://drive.google.com/file/d/17Bl4tXTcHMIjVtgmxeLE86U47K0yCwgX/view?usp=drivesdk",
+      "sha256": "4037cf662a699b0f56e7949c13f3383a6ede18af7bc923ab23a37f5c5d949aa7",
+      "drive_sha256": "4037cf662a699b0f56e7949c13f3383a6ede18af7bc923ab23a37f5c5d949aa7",
+      "bytes": 14058208,
+      "status": "verified"
+    },
+    {
+      "id": 15818155176,
+      "name": "zzz-tuning-trial-3",
+      "run_id": 47285204340,
+      "sha256": "378602573ed56b7905e86aa27c3547df31cd0e3d2a2bbdca41e43dcdd06c14ec",
+      "bytes": 46653901,
+      "parts": [
+        {
+          "order": 1,
+          "name": "artifact-15818155176.zip.part001",
+          "drive_id": "1MxhiEk1Fa8uMSozeVF_0BV5-GHaIOSdl",
+          "drive_url": "https://drive.google.com/file/d/1MxhiEk1Fa8uMSozeVF_0BV5-GHaIOSdl/view?usp=drivesdk",
+          "sha256": "1383656497393103b25ab9e7dd3bbe733a84ba9acb7b4d33df2d63d63a6c9ac5",
+          "bytes": 33554432
+        },
+        {
+          "order": 2,
+          "name": "artifact-15818155176.zip.part002",
+          "drive_id": "1eMbrug4mpys6ddm_oLCbw8Bfnvg79yR7",
+          "drive_url": "https://drive.google.com/file/d/1eMbrug4mpys6ddm_oLCbw8Bfnvg79yR7/view?usp=drivesdk",
+          "sha256": "dbf4ed9ec433ebfbe1c2cad820268c719a584eda7e1c59b008e7c101bcad4ab7",
+          "bytes": 13099469
+        }
+      ],
+      "storage": "ordered_binary_parts",
+      "status": "verified"
+    },
+    {
+      "id": 15817492401,
+      "name": "zzz-tuning-trial-1",
+      "run_id": 47285204340,
+      "sha256": "afda2526f3bc95fb98b451829098d2502509f1430650e50f5399b7d5a694f97a",
+      "bytes": 46157506,
+      "parts": [
+        {
+          "order": 1,
+          "name": "artifact-15817492401.zip.part001",
+          "drive_id": "1krwfOpO2hgTB-dPODhjedvmE9PY6af_v",
+          "drive_url": "https://drive.google.com/file/d/1krwfOpO2hgTB-dPODhjedvmE9PY6af_v/view?usp=drivesdk",
+          "sha256": "0cff74ee63bfb53de9f7c32830faf040027d4c3f8c3a478a5e3db0f1f491fa39",
+          "bytes": 33554432
+        },
+        {
+          "order": 2,
+          "name": "artifact-15817492401.zip.part002",
+          "drive_id": "1uPrIKabP_X7-pFo7yiShBN9TmwZooOVS",
+          "drive_url": "https://drive.google.com/file/d/1uPrIKabP_X7-pFo7yiShBN9TmwZooOVS/view?usp=drivesdk",
+          "sha256": "47bbf2f5f8ebece2aac1f0e6e9433086775ad0fb751e3f87bebcfce72186b659",
+          "bytes": 12603074
+        }
+      ],
+      "storage": "ordered_binary_parts",
+      "status": "verified"
+    },
+    {
+      "id": 15816802641,
+      "name": "zzz-tuning-trial-2",
+      "run_id": 47285204340,
+      "sha256": "d1d260e3734e9ef83a2347da594b7592e31608073f7928dfba994d5ddda0ffa8",
+      "bytes": 45115951,
+      "parts": [
+        {
+          "order": 1,
+          "name": "artifact-15816802641.zip.part001",
+          "drive_id": "14tH3Vf39wsMPZLGVpmcNhyc6SdA-APLk",
+          "drive_url": "https://drive.google.com/file/d/14tH3Vf39wsMPZLGVpmcNhyc6SdA-APLk/view?usp=drivesdk",
+          "sha256": "5a5260c7696c485b924b2b772c2917e3d5aeb38125c4207087875e3a679824ea",
+          "bytes": 33554432
+        },
+        {
+          "order": 2,
+          "name": "artifact-15816802641.zip.part002",
+          "drive_id": "1vIeEcpLhOIzjYqajSgekjlFAMG0CjEo7",
+          "drive_url": "https://drive.google.com/file/d/1vIeEcpLhOIzjYqajSgekjlFAMG0CjEo7/view?usp=drivesdk",
+          "sha256": "c340dd830b092de33d7f1a5e5f99812583f8ff9e1eacbb78b5d620c140c35ce6",
+          "bytes": 11561519
+        }
+      ],
+      "storage": "ordered_binary_parts",
+      "status": "verified"
+    },
+    {
+      "id": 15802614818,
+      "name": "render-pacing-1",
+      "run_id": 47253619306,
+      "sha256": "b73ff44f1886ad90ddfe587f6cf9d8ac811aa0200614181cde67a62f9310841c",
+      "bytes": 34089545,
+      "parts": [
+        {
+          "order": 1,
+          "name": "artifact-15802614818.zip.part001",
+          "drive_id": "1Vo22wn8S3ICTXNG1MR6pCpHNwQ1ys49U",
+          "drive_url": "https://drive.google.com/file/d/1Vo22wn8S3ICTXNG1MR6pCpHNwQ1ys49U/view?usp=drivesdk",
+          "sha256": "fa4382763333696568f57267025289ddc18efaf8f931d53884a13f1ce17f5e3b",
+          "bytes": 33554432
+        },
+        {
+          "order": 2,
+          "name": "artifact-15802614818.zip.part002",
+          "drive_id": "1UsHqvEs9QMsv2yn89qOSo0BmECH9O4nj",
+          "drive_url": "https://drive.google.com/file/d/1UsHqvEs9QMsv2yn89qOSo0BmECH9O4nj/view?usp=drivesdk",
+          "sha256": "5a77d038bd3de46a1c69f7c1e862101aadb705b61633e73eec07cee6ca74a20d",
+          "bytes": 535113
+        }
+      ],
+      "storage": "ordered_binary_parts",
+      "status": "verified"
+    },
+    {
+      "id": 15801978181,
+      "name": "render-pacing-2",
+      "run_id": 47253619306,
+      "sha256": "9ee0b30c6e0dead88d6cd79f899d7314ca201b38a6196eefe6297835cc4b4737",
+      "bytes": 34163665,
+      "parts": [
+        {
+          "order": 1,
+          "name": "artifact-15801978181.zip.part001",
+          "drive_id": "14FLHnQIsUOKigbYtHTiHiA13PFJURJpQ",
+          "drive_url": "https://drive.google.com/file/d/14FLHnQIsUOKigbYtHTiHiA13PFJURJpQ/view?usp=drivesdk",
+          "sha256": "3b13a14c6bc444597afbb6d5c70f2ed13c9d90dbc055bc889f0c1c67b7a24fa0",
+          "bytes": 33554432
+        },
+        {
+          "order": 2,
+          "name": "artifact-15801978181.zip.part002",
+          "drive_id": "1qU4Y1wn15us6mrZwVUB-d15ps3t89zEg",
+          "drive_url": "https://drive.google.com/file/d/1qU4Y1wn15us6mrZwVUB-d15ps3t89zEg/view?usp=drivesdk",
+          "sha256": "2fcfa6ce3727051cee72af9c4374d6c7e40f99a929e66b6ebeec62d8ebe21721",
+          "bytes": 609233
+        }
+      ],
+      "storage": "ordered_binary_parts",
+      "status": "verified"
+    }
+  ],
+  "pending_explicit_artifact_ids": [],
+  "limitations": [
+    "過去に消失済みのArtifact・実行は復元対象外。PR差分はGitHub APIが返した内容を保存。全ソースリポジトリのGit履歴の複製ではない。",
+    "バイナリは非公開Google Driveに依存しGitHub単独では復元できない。",
+    "全56件のDriveからの独立再ダウンロードは未実施（15件実施）。",
+    "Google Slides上の動画オブジェクトは確認済み。再生はユーザー環境で確認。",
+    "DesignMemoryの実験ブランチ・PRは移管PRのレビュー完了まで削除しない。",
+    "重複排除後はcompact-index.jsonが取得先の正本。元ZIP外装の同一バイト復元および視聴用派生MP4の元バイト復元は非対象。"
+  ],
+  "artifact_inventory_scope": {
+    "source": "全2ページ・PR head branchによる照合",
+    "repository_run_count": 159,
+    "repository_artifact_count": 109,
+    "pr_count": 27,
+    "run_count": 71,
+    "artifact_count": 56,
+    "missing": [],
+    "extra_verified_ids": [],
+    "not_complete_reason": "既に削除された実行・ArtifactはAPIから確認不能。現存する対象27 PR・71実行の照合は完了。"
+  },
+  "verification": {
+    "artifact_count": 56,
+    "artifact_bytes": 911610747,
+    "source_pr_count": 27,
+    "workflow_runs": 71,
+    "job_inventory_files": 72,
+    "job_logs_archived": 106,
+    "skipped_jobs": 4,
+    "log_batch_files": 14,
+    "all_artifact_zip_crc": "PASS（56件の取得済みZIP）",
+    "provider_sha256": "PASS（全56件、分割ファイルは全パート）",
+    "readback_restore": {
+      "local_archive": {
+        "bytes": 270175727,
+        "sha256": "e94daeb6bae3bfe5b621db2f52f5bde33860b9fa5cc8af1a0bc2a4f809a38234",
+        "zip_entries": 382,
+        "mp4": 67,
+        "status": "PASS"
+      },
+      "split_artifact_ids": [
+        15802614818,
+        15801978181,
+        15818155176,
+        15817492401,
+        15816802641
+      ],
+      "early_unsplit_artifact_ids": [
+        15722281088,
+        15722460619,
+        15721858663,
+        15730238663,
+        15732972904,
+        15733238224,
+        15732793148,
+        15739617432,
+        15740196442,
+        15796890402
+      ],
+      "result": "15 ArtifactとローカルZIPをDriveから再取得しSHA-256・CRCを確認。残41件は取得時原本のCRCとDrive SHA-256照合。"
+    },
+    "pr40_missing_patch_files": "7 PNG・WebM・分析Indexの9ファイルをArtifact 15721858663から読み出し、元PRのGit SHA-256 blob IDと一致。"
+  },
+  "active_storage": {
+    "index": "compact-index.json",
+    "mode": "member_content_addressed",
+    "restore_tool": "tools/restore_evidence.py"
+  },
+  "legacy_storage": {
+    "state": "superseded_trashed_recoverable",
+    "note": "旧Drive ZIP IDは過去の原本保全記録。新規取得はcompact-indexを使用。元ZIPのバイト同一復元ではなく原本メンバー単位の復元。旧ZIPを再保存しない。 旧70ファイルはゴミ箱へ移動済み。永久削除は未実施。ゴミ箱内の容量は引き続き割当を消費する。",
+    "trashed_files": 70,
+    "trashed_bytes": 1181786474
+  },
+  "comparison_data": {
+    "schema_version": 1,
+    "kind": "comparison_data",
+    "name": "recording-benchmark.json",
+    "drive_id": "1EzjbAWz4-cemckeV4Fe3V_DZa_5ar-qI",
+    "url": "https://drive.google.com/file/d/1EzjbAWz4-cemckeV4Fe3V_DZa_5ar-qI/view?usp=drivesdk",
+    "bytes": 5103091,
+    "sha256": "9c1fd407e51c015475c024b2c71f92d8fc84f63d5a6e0dbb4a88923d6162cb9b",
+    "sources": 57,
+    "structured_member_refs": 415,
+    "unique_objects": 412,
+    "local_csv_trials": 53,
+    "verification": "各採用メンバーの元SHA-256・サイズを照合、JSON/CSV/NDJSONを構造化、Markdownを文字列として集約。生成ファイルとDrive SHA-256・サイズ一致。元JSON外装のバイト同一復元は非対象。生ログ・画像・動画は収録対象外。"
+  },
+  "retention_target": {
+    "policy": "comparison_data_and_three_representative_videos",
+    "status": "comparison_verified_legacy_cleanup_pending",
+    "target_drive_bytes": 14001361,
+    "limits": "現行の31保全パック・旧70ファイルの永久削除は未実施。GitHubの履歴資料は維持。その他画像・動画を消すと独立した視覚再分析は不可。"
+  }
+}
