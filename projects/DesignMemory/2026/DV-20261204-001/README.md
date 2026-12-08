@@ -1,6 +1,13 @@
 # DesignMemory 録画検証証跡（DV-20261204-001）
 
-## 現行の保管先（重複排除済み）
+## 比較結果の正本（最小保全方式）
+
+- [recording-benchmark.json](https://drive.google.com/file/d/1EzjbAWz4-cemckeV4Fe3V_DZa_5ar-qI/view?usp=drivesdk)：57元ZIP由来の計測JSON・CSV・NDJSON・Markdown 415参照（412固有オブジェクト）を1ファイルに集約。ローカル53試行のCSV全列を含む。5,103,091 bytes、SHA-256 `9c1fd407e51c015475c024b2c71f92d8fc84f63d5a6e0dbb4a88923d6162cb9b`。
+- [発表資料（Google Slides）](https://docs.google.com/presentation/d/14kaAcjbnCxYWe-B2qo1Ctz5WDL3XdNkGisJbnmzveJ8/edit) と参照動画3本は維持（合計8,898,270 bytes）。比較JSONとの合計は14,001,361 bytes。これは最小保全へ移行した場合の対象容量であり、現在のDrive使用量ではない。
+- JSONには元パス・出典Archive ID・元SHA-256を収録。元データの判定を変更しない。画像・動画・生ログは収録しないため、その他の録画を用いた再分析は将来の削除後には不可。GitHubのPR・Workflow・Job履歴と生ログは残している。
+- 旧31パックと旧ZIP・分割片の永久削除は未実施。以下は既存の詳細保全記録と復元手順であり、削除承認まで利用可能な補助資料。
+
+## 詳細保全の記録（重複排除済み）
 
 - [重複排除索引](compact-index.json)：元ZIPの出典、パック名・Drive ID・SHA-256・サイズ。
 - [メンバー索引（非公開Drive）](https://drive.google.com/file/d/1m57OQDsg6306TQBQDZQSLD-uOWvv3GZt/view?usp=drivesdk)：元のパスとSHA-256から保存パックを検索。

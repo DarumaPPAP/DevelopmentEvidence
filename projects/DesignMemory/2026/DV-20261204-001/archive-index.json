@@ -868,5 +868,25 @@
     "note": "旧Drive ZIP IDは過去の原本保全記録。新規取得はcompact-indexを使用。元ZIPのバイト同一復元ではなく原本メンバー単位の復元。旧ZIPを再保存しない。 旧70ファイルはゴミ箱へ移動済み。永久削除は未実施。ゴミ箱内の容量は引き続き割当を消費する。",
     "trashed_files": 70,
     "trashed_bytes": 1181786474
+  },
+  "comparison_data": {
+    "schema_version": 1,
+    "kind": "comparison_data",
+    "name": "recording-benchmark.json",
+    "drive_id": "1EzjbAWz4-cemckeV4Fe3V_DZa_5ar-qI",
+    "url": "https://drive.google.com/file/d/1EzjbAWz4-cemckeV4Fe3V_DZa_5ar-qI/view?usp=drivesdk",
+    "bytes": 5103091,
+    "sha256": "9c1fd407e51c015475c024b2c71f92d8fc84f63d5a6e0dbb4a88923d6162cb9b",
+    "sources": 57,
+    "structured_member_refs": 415,
+    "unique_objects": 412,
+    "local_csv_trials": 53,
+    "verification": "各採用メンバーの元SHA-256・サイズを照合、JSON/CSV/NDJSONを構造化、Markdownを文字列として集約。生成ファイルとDrive SHA-256・サイズ一致。元JSON外装のバイト同一復元は非対象。生ログ・画像・動画は収録対象外。"
+  },
+  "retention_target": {
+    "policy": "comparison_data_and_three_representative_videos",
+    "status": "comparison_verified_legacy_cleanup_pending",
+    "target_drive_bytes": 14001361,
+    "limits": "現行の31保全パック・旧70ファイルの永久削除は未実施。GitHubの履歴資料は維持。その他画像・動画を消すと独立した視覚再分析は不可。"
   }
 }
