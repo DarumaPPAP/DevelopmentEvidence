@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "id": "DV-20261209-001",
+  "project": "DesignMemory",
+  "title": "CDP Inspector / State Explorer 改善PoC・独立検証",
+  "source_date": "2026-12-09",
+  "ingest_date": "2026-12-09",
+  "ingest_mode": "retrospective",
+  "skill_used_for_original": false,
+  "tags": [
+    "state-explorer",
+    "CDP",
+    "Playwright",
+    "interaction",
+    "state graph",
+    "motion",
+    "replay",
+    "holdout",
+    "DesignMemory"
+  ],
+  "decision": "CONDITIONAL",
+  "reason": "修正後GoalのPoC完了。Capture Plan設計に移行可能。正式CLI/Skillへの採用・Mergeは未確定。",
+  "source_repository": "https://github.com/DarumaPPAP/DesignMemory",
+  "source_prs": [
+    64
+  ],
+  "related_prs": [
+    65
+  ],
+  "source_head": "5319aafa03e54a7acf0e9d22f2254d0390b50179dba82c99d7d1b46bf6be4510",
+  "code_verification_head": "3ccfe2a885eed14eaf0364f1bda3a52c439d37989d73a7a4d5e75b213c752f29",
+  "baseline_head": "52480eebe81c27d46f57c7ca2f81c7631470f97273c677e0759f2c865d5bef63",
+  "original_result": {
+    "goal": "COMPLETE",
+    "scope": "修正後Goal、PoC限定",
+    "workflow_success": 3,
+    "graph_job_success": 37,
+    "graph_fixture_pc": {
+      "pass": 87,
+      "total": 87
+    },
+    "graph_fixture_mobile": {
+      "pass": 82,
+      "total": 82
+    }
+  },
+  "archive": {
+    "filename": "DV-20261209-001-state-explorer-evidence.zip",
+    "drive_id": "1uI34T5H_eytDWp9ua6Oy_Z_P6_TKNplw",
+    "url": "https://drive.google.com/file/d/1uI34T5H_eytDWp9ua6Oy_Z_P6_TKNplw/view?usp=drivesdk",
+    "bytes": 2762633,
+    "sha256": "fdf302e23de980b4d80a2a342d3e01c47006c8f4cf247dcb4c111685300ab975",
+    "source_zip_count": 53,
+    "source_zip_bytes": 2867862,
+    "member_refs": 198,
+    "unique_members": 190,
+    "member_index": "compact-index.json",
+    "restoration": "元ZIP外装は復元対象外。展開メンバー単位で元パス・サイズ・SHA-256を保持。全メンバーCRCとSHA-256を照合、DriveメタデータSHA-256/サイズ一致。"
+  },
+  "comparison_data": {
+    "filename": "DV-20261209-001-comparison.json",
+    "drive_id": "13HRVK86_IRDXsTHaNz2GrpCXdHgO3xHI",
+    "url": "https://drive.google.com/file/d/13HRVK86_IRDXsTHaNz2GrpCXdHgO3xHI/view?usp=drivesdk",
+    "bytes": 198122,
+    "sha256": "fcd033dcab2e5ff93dabc14fcc183519a1c5dac141fd0d15e1d2d8497c6f3b6d",
+    "graphs": 75,
+    "oracles": 14,
+    "fixture_json_checks": 36,
+    "derived_result": {
+      "final_after_cases": 35,
+      "observed": 17,
+      "inconclusive": 14,
+      "blocked": 4
+    }
+  },
+  "reports": [
+    {
+      "format": "Markdown",
+      "drive_id": "17ti0-kzv-qhWTMrVajJCrGwVUKLN12jT",
+      "bytes": 7578,
+      "sha256": "a5e7ab42a47d35661c1d48291cbc2259fea9734629d3b1cae12f55d52e0c96df"
+    },
+    {
+      "format": "PPTX",
+      "drive_id": "1m1MjjAgHqXByQPYT50nU-EmVh39fYHS5",
+      "url": "https://docs.google.com/presentation/d/1m1MjjAgHqXByQPYT50nU-EmVh39fYHS5/edit?usp=drivesdk",
+      "bytes": 338066,
+      "sha256": "37cce44ca6874b6ce501019ff17e92bf6807ddba943e2e3f3f3c2f37487b7cdf"
+    }
+  ],
+  "drive_folder": "https://drive.google.com/drive/folders/1SEZo8BAf9D9AeiAYvj0-pkP4r70l3_7U",
+  "source_history": "workflow-history.json",
+  "source_files": "source-files.json",
+  "retention": {
+    "status": "selected_archive_verified_source_cleanup_pending",
+    "scope": "最終Graph 37件+Inspector 1件、収束時GOV.UK 2件、直前比較代表8件、初期Library 5件。全過去原本ではない。",
+    "cleanup": "未退避の過去Artifact、元コード、正式Library、PR #65は削除対象外。登録PR承認後に検証専用PRの整理。永久削除は別途承認。"
+  },
+  "limits": [
+    "ライブサイト全体のRecall未測定。Job成功と探索成功は別。",
+    "非リンク実操作は4つの明示検証サイトで有効、任意登録サイトの正式CLI未対応。",
+    "three.js AnimationのReadiness遅延、鳴潮等の変動、OOPIF/closed Shadow、任意Canvas/WebGL内部、通信必須UIを未解決として保持。",
+    "89 Workflowの履歴メタデータを保存するが、全過去生ログ・全過去Artifactのバイト保全は未実施。",
+    "元ZIP外装はバイト完全復元しない。元メンバーは保全。",
+    "外部状態を固定できないため検証キャッシュのHitに昇格しない。"
+  ]
+}

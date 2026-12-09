@@ -1,0 +1,279 @@
+{
+  "source_head": "5319aafa03e54a7acf0e9d22f2254d0390b50179dba82c99d7d1b46bf6be4510",
+  "source_base": "2edc0a8787f329efa9f7c6998135b4b5286e657a59401fbe90a2939ceab0526c",
+  "files": [
+    {
+      "path": ".github/workflows/test-cdp-graph.yml",
+      "git_blob_sha": "341d46189cc1bc35c5eef51a1eb9aed275e8bfdbed15ba8f7363bc0c3a846ea2",
+      "status": "added",
+      "additions": 166,
+      "deletions": 0,
+      "blob_url": "https://github.com/DarumaPPAP/DesignMemory/blob/5319aafa03e54a7acf0e9d22f2254d0390b50179dba82c99d7d1b46bf6be4510/.github%2Fworkflows%2Ftest-cdp-graph.yml"
+    },
+    {
+      "path": ".github/workflows/test-cdp-inspector.yml",
+      "git_blob_sha": "2030b1e98902b68291a44d9bd0a37a73087ca6b832d42e5a1000d12ed30d0f24",
+      "status": "added",
+      "additions": 44,
+      "deletions": 0,
+      "blob_url": "https://github.com/DarumaPPAP/DesignMemory/blob/5319aafa03e54a7acf0e9d22f2254d0390b50179dba82c99d7d1b46bf6be4510/.github%2Fworkflows%2Ftest-cdp-inspector.yml"
+    },
+    {
+      "path": "docs/cdp-inspector-poc.md",
+      "git_blob_sha": "5c65bf967577490ae00cff91cc222fe3e1645682c460a70fea17cfb3914cc62a",
+      "status": "added",
+      "additions": 60,
+      "deletions": 0,
+      "blob_url": "https://github.com/DarumaPPAP/DesignMemory/blob/5319aafa03e54a7acf0e9d22f2254d0390b50179dba82c99d7d1b46bf6be4510/docs%2Fcdp-inspector-poc.md"
+    },
+    {
+      "path": "docs/cdp-state-graph-poc.md",
+      "git_blob_sha": "77071b9ad4f6e80da7d7d69bb7bec3ab59c28cc6162b6a9e3c0e21f9ba77b1e1",
+      "status": "added",
+      "additions": 98,
+      "deletions": 0,
+      "blob_url": "https://github.com/DarumaPPAP/DesignMemory/blob/5319aafa03e54a7acf0e9d22f2254d0390b50179dba82c99d7d1b46bf6be4510/docs%2Fcdp-state-graph-poc.md"
+    },
+    {
+      "path": "docs/state-explorer-validation.md",
+      "git_blob_sha": "3295b6a49a637c0dc29cf1e8d2ad45f12e53b7bbea5c447246791059c52c4499",
+      "status": "added",
+      "additions": 230,
+      "deletions": 0,
+      "blob_url": "https://github.com/DarumaPPAP/DesignMemory/blob/5319aafa03e54a7acf0e9d22f2254d0390b50179dba82c99d7d1b46bf6be4510/docs%2Fstate-explorer-validation.md"
+    },
+    {
+      "path": "tools/cdp_explorer_fixture.py",
+      "git_blob_sha": "80a32d0a11ef5a3e52f2fe74ccccbbcb2bfd0202c2c8bd0a56eba01b02f19e60",
+      "status": "added",
+      "additions": 164,
+      "deletions": 0,
+      "blob_url": "https://github.com/DarumaPPAP/DesignMemory/blob/5319aafa03e54a7acf0e9d22f2254d0390b50179dba82c99d7d1b46bf6be4510/tools%2Fcdp_explorer_fixture.py"
+    },
+    {
+      "path": "tools/cdp_graph_diagnostics.py",
+      "git_blob_sha": "8df9b1c8e8be89fcb3ecc3e3c962c9f6d023c8793b5300f62d44b7253e51bbb7",
+      "status": "added",
+      "additions": 209,
+      "deletions": 0,
+      "blob_url": "https://github.com/DarumaPPAP/DesignMemory/blob/5319aafa03e54a7acf0e9d22f2254d0390b50179dba82c99d7d1b46bf6be4510/tools%2Fcdp_graph_diagnostics.py"
+    },
+    {
+      "path": "tools/cdp_graph_expanded_fixture.py",
+      "git_blob_sha": "e33b59d606478e8132bfc3ac403c3c52ccdc3cdcf5161c153ff47d4c36439260",
+      "status": "added",
+      "additions": 154,
+      "deletions": 0,
+      "blob_url": "https://github.com/DarumaPPAP/DesignMemory/blob/5319aafa03e54a7acf0e9d22f2254d0390b50179dba82c99d7d1b46bf6be4510/tools%2Fcdp_graph_expanded_fixture.py"
+    },
+    {
+      "path": "tools/cdp_graph_fixture.py",
+      "git_blob_sha": "f5f24d2722efc2ee759c9f4a3aeca4469930db86de9edc6ab4b1c02869a6fbb2",
+      "status": "added",
+      "additions": 63,
+      "deletions": 0,
+      "blob_url": "https://github.com/DarumaPPAP/DesignMemory/blob/5319aafa03e54a7acf0e9d22f2254d0390b50179dba82c99d7d1b46bf6be4510/tools%2Fcdp_graph_fixture.py"
+    },
+    {
+      "path": "tools/cdp_graph_fragment_fixture.py",
+      "git_blob_sha": "9911d48d4630dea8f893a6167dc9da8e52be91a55f9c0770adccefd589eb7d0d",
+      "status": "added",
+      "additions": 67,
+      "deletions": 0,
+      "blob_url": "https://github.com/DarumaPPAP/DesignMemory/blob/5319aafa03e54a7acf0e9d22f2254d0390b50179dba82c99d7d1b46bf6be4510/tools%2Fcdp_graph_fragment_fixture.py"
+    },
+    {
+      "path": "tools/cdp_graph_motion_fixture.py",
+      "git_blob_sha": "69c771614bae58dc8229ce8b169b0dc373b0143b02fc55b414aeb16fe79e9071",
+      "status": "added",
+      "additions": 92,
+      "deletions": 0,
+      "blob_url": "https://github.com/DarumaPPAP/DesignMemory/blob/5319aafa03e54a7acf0e9d22f2254d0390b50179dba82c99d7d1b46bf6be4510/tools%2Fcdp_graph_motion_fixture.py"
+    },
+    {
+      "path": "tools/cdp_graph_public_oracle.py",
+      "git_blob_sha": "86347d62cbdaa0172134bb21f587c9b19b27a159409d3ce83df35be6f80adc24",
+      "status": "added",
+      "additions": 41,
+      "deletions": 0,
+      "blob_url": "https://github.com/DarumaPPAP/DesignMemory/blob/5319aafa03e54a7acf0e9d22f2254d0390b50179dba82c99d7d1b46bf6be4510/tools%2Fcdp_graph_public_oracle.py"
+    },
+    {
+      "path": "tools/cdp_graph_quality_fixture.py",
+      "git_blob_sha": "0621633575f9537e1bbcb3430aa8a0f225f2ef5b05deca32f46b8e59584e9911",
+      "status": "added",
+      "additions": 74,
+      "deletions": 0,
+      "blob_url": "https://github.com/DarumaPPAP/DesignMemory/blob/5319aafa03e54a7acf0e9d22f2254d0390b50179dba82c99d7d1b46bf6be4510/tools%2Fcdp_graph_quality_fixture.py"
+    },
+    {
+      "path": "tools/cdp_graph_real.py",
+      "git_blob_sha": "fec4d2f929fe597de1e963fcd49dcda45bae43f401b3b0ff32b7c3d87a31a105",
+      "status": "added",
+      "additions": 383,
+      "deletions": 0,
+      "blob_url": "https://github.com/DarumaPPAP/DesignMemory/blob/5319aafa03e54a7acf0e9d22f2254d0390b50179dba82c99d7d1b46bf6be4510/tools%2Fcdp_graph_real.py"
+    },
+    {
+      "path": "tools/cdp_graph_ui_fixture.py",
+      "git_blob_sha": "a2df947bbf465bfc1717b0c494c983ab2ef088002985d259286f6710f4583042",
+      "status": "added",
+      "additions": 205,
+      "deletions": 0,
+      "blob_url": "https://github.com/DarumaPPAP/DesignMemory/blob/5319aafa03e54a7acf0e9d22f2254d0390b50179dba82c99d7d1b46bf6be4510/tools%2Fcdp_graph_ui_fixture.py"
+    },
+    {
+      "path": "tools/cdp_inspector_fixture.py",
+      "git_blob_sha": "ed3293ae297733877abf8e9da1d2b2bfe649e65a05bf9a236d87b3d07dad595f",
+      "status": "added",
+      "additions": 122,
+      "deletions": 0,
+      "blob_url": "https://github.com/DarumaPPAP/DesignMemory/blob/5319aafa03e54a7acf0e9d22f2254d0390b50179dba82c99d7d1b46bf6be4510/tools%2Fcdp_inspector_fixture.py"
+    },
+    {
+      "path": "tools/cdp_interaction_fixture.py",
+      "git_blob_sha": "9c91c8317ca4b1956e03ae89a21c5f36dfc890b998982aa3b5ab9abc1da92556",
+      "status": "added",
+      "additions": 84,
+      "deletions": 0,
+      "blob_url": "https://github.com/DarumaPPAP/DesignMemory/blob/5319aafa03e54a7acf0e9d22f2254d0390b50179dba82c99d7d1b46bf6be4510/tools%2Fcdp_interaction_fixture.py"
+    },
+    {
+      "path": "tools/tests/test_web_explore.py",
+      "git_blob_sha": "0685835d8116a4486c7242b5022394e0a3a0d9fe384b331b8916f1adbbdeab63",
+      "status": "added",
+      "additions": 33,
+      "deletions": 0,
+      "blob_url": "https://github.com/DarumaPPAP/DesignMemory/blob/5319aafa03e54a7acf0e9d22f2254d0390b50179dba82c99d7d1b46bf6be4510/tools%2Ftests%2Ftest_web_explore.py"
+    },
+    {
+      "path": "tools/tests/test_web_graph_benchmark.py",
+      "git_blob_sha": "9fe2beb38baaaef144cd158c6de1e785619e850c85365fdfeae24b293072eb53",
+      "status": "added",
+      "additions": 31,
+      "deletions": 0,
+      "blob_url": "https://github.com/DarumaPPAP/DesignMemory/blob/5319aafa03e54a7acf0e9d22f2254d0390b50179dba82c99d7d1b46bf6be4510/tools%2Ftests%2Ftest_web_graph_benchmark.py"
+    },
+    {
+      "path": "tools/tests/test_web_graph_discovery.py",
+      "git_blob_sha": "1873ebf3586e52b7fe36725692f69fa6c8828268f91d557d8a854a8b963e81d9",
+      "status": "added",
+      "additions": 58,
+      "deletions": 0,
+      "blob_url": "https://github.com/DarumaPPAP/DesignMemory/blob/5319aafa03e54a7acf0e9d22f2254d0390b50179dba82c99d7d1b46bf6be4510/tools%2Ftests%2Ftest_web_graph_discovery.py"
+    },
+    {
+      "path": "tools/tests/test_web_graph_ui.py",
+      "git_blob_sha": "ca72af219edf6c6ce730ecac89d226a6b2d7b35a77d9496750142e282058ab6f",
+      "status": "added",
+      "additions": 74,
+      "deletions": 0,
+      "blob_url": "https://github.com/DarumaPPAP/DesignMemory/blob/5319aafa03e54a7acf0e9d22f2254d0390b50179dba82c99d7d1b46bf6be4510/tools%2Ftests%2Ftest_web_graph_ui.py"
+    },
+    {
+      "path": "tools/tests/test_web_inspect.py",
+      "git_blob_sha": "8a817c9f99428c88ed1a9a4e44c97c58b320aba8e6c2a5ea4ac79666d7b86d86",
+      "status": "added",
+      "additions": 85,
+      "deletions": 0,
+      "blob_url": "https://github.com/DarumaPPAP/DesignMemory/blob/5319aafa03e54a7acf0e9d22f2254d0390b50179dba82c99d7d1b46bf6be4510/tools%2Ftests%2Ftest_web_inspect.py"
+    },
+    {
+      "path": "tools/tests/test_web_state_graph.py",
+      "git_blob_sha": "78a43ff8bf02fcdad7d637cf3288ebf2ee9688f1fd0d7e6b01b766f59e0d3001",
+      "status": "added",
+      "additions": 148,
+      "deletions": 0,
+      "blob_url": "https://github.com/DarumaPPAP/DesignMemory/blob/5319aafa03e54a7acf0e9d22f2254d0390b50179dba82c99d7d1b46bf6be4510/tools%2Ftests%2Ftest_web_state_graph.py"
+    },
+    {
+      "path": "tools/web_explore.py",
+      "git_blob_sha": "8300b4f36a773132015ebdfd359e39e2bd7ebae00f50bb21d50ac2cf0acbac13",
+      "status": "added",
+      "additions": 296,
+      "deletions": 0,
+      "blob_url": "https://github.com/DarumaPPAP/DesignMemory/blob/5319aafa03e54a7acf0e9d22f2254d0390b50179dba82c99d7d1b46bf6be4510/tools%2Fweb_explore.py"
+    },
+    {
+      "path": "tools/web_graph_discovery.py",
+      "git_blob_sha": "37f5c5b70a8c1bbef4bc9e0b55f1e109cf0790337f671e8a1d5d3b2469083e1d",
+      "status": "added",
+      "additions": 164,
+      "deletions": 0,
+      "blob_url": "https://github.com/DarumaPPAP/DesignMemory/blob/5319aafa03e54a7acf0e9d22f2254d0390b50179dba82c99d7d1b46bf6be4510/tools%2Fweb_graph_discovery.py"
+    },
+    {
+      "path": "tools/web_graph_interaction.py",
+      "git_blob_sha": "c926c320bbe13c69c4a886d077f0a6530ef50a91e7f5c0caffd298758f5f86a4",
+      "status": "added",
+      "additions": 142,
+      "deletions": 0,
+      "blob_url": "https://github.com/DarumaPPAP/DesignMemory/blob/5319aafa03e54a7acf0e9d22f2254d0390b50179dba82c99d7d1b46bf6be4510/tools%2Fweb_graph_interaction.py"
+    },
+    {
+      "path": "tools/web_graph_motion.py",
+      "git_blob_sha": "e755fdd1ab16dfa226440992e36acedff378db598ec7a2075fb9a15b429a394e",
+      "status": "added",
+      "additions": 170,
+      "deletions": 0,
+      "blob_url": "https://github.com/DarumaPPAP/DesignMemory/blob/5319aafa03e54a7acf0e9d22f2254d0390b50179dba82c99d7d1b46bf6be4510/tools%2Fweb_graph_motion.py"
+    },
+    {
+      "path": "tools/web_graph_readiness.py",
+      "git_blob_sha": "02f4d6a74a80bc6fbc3030e5587e9cb393ffb5f958243e563904addbf614751b",
+      "status": "added",
+      "additions": 119,
+      "deletions": 0,
+      "blob_url": "https://github.com/DarumaPPAP/DesignMemory/blob/5319aafa03e54a7acf0e9d22f2254d0390b50179dba82c99d7d1b46bf6be4510/tools%2Fweb_graph_readiness.py"
+    },
+    {
+      "path": "tools/web_graph_scan.py",
+      "git_blob_sha": "d88231d50987bbe07d4d2ec36eb9e8ccbc56d40a095b363c1995498529f38f4a",
+      "status": "added",
+      "additions": 515,
+      "deletions": 0,
+      "blob_url": "https://github.com/DarumaPPAP/DesignMemory/blob/5319aafa03e54a7acf0e9d22f2254d0390b50179dba82c99d7d1b46bf6be4510/tools%2Fweb_graph_scan.py"
+    },
+    {
+      "path": "tools/web_graph_scroll_transition.py",
+      "git_blob_sha": "594b7a3c41b2d1de4f9b3930a5da8d783686a917c47aa09e266cdd732e55d149",
+      "status": "added",
+      "additions": 105,
+      "deletions": 0,
+      "blob_url": "https://github.com/DarumaPPAP/DesignMemory/blob/5319aafa03e54a7acf0e9d22f2254d0390b50179dba82c99d7d1b46bf6be4510/tools%2Fweb_graph_scroll_transition.py"
+    },
+    {
+      "path": "tools/web_graph_ui.py",
+      "git_blob_sha": "8d9c036e9eba2724c0a48d8da93205dcb71c0f84892e118bd217828cc45fdbd5",
+      "status": "added",
+      "additions": 238,
+      "deletions": 0,
+      "blob_url": "https://github.com/DarumaPPAP/DesignMemory/blob/5319aafa03e54a7acf0e9d22f2254d0390b50179dba82c99d7d1b46bf6be4510/tools%2Fweb_graph_ui.py"
+    },
+    {
+      "path": "tools/web_graph_visual.py",
+      "git_blob_sha": "c092f85cbafb630e1d8a97428c167c1710871305143332289076c3dedde08e5d",
+      "status": "added",
+      "additions": 31,
+      "deletions": 0,
+      "blob_url": "https://github.com/DarumaPPAP/DesignMemory/blob/5319aafa03e54a7acf0e9d22f2254d0390b50179dba82c99d7d1b46bf6be4510/tools%2Fweb_graph_visual.py"
+    },
+    {
+      "path": "tools/web_inspect.py",
+      "git_blob_sha": "434b94b35e5c8b2d02cdba53a04ec17019784fdd1f57ea9fabe7769b9b1db99e",
+      "status": "added",
+      "additions": 175,
+      "deletions": 0,
+      "blob_url": "https://github.com/DarumaPPAP/DesignMemory/blob/5319aafa03e54a7acf0e9d22f2254d0390b50179dba82c99d7d1b46bf6be4510/tools%2Fweb_inspect.py"
+    },
+    {
+      "path": "tools/web_state_graph.py",
+      "git_blob_sha": "2b7bcc5343669ccfa71109da6acc2d21ad6becded272a21d6bbd816a5220576b",
+      "status": "added",
+      "additions": 622,
+      "deletions": 0,
+      "blob_url": "https://github.com/DarumaPPAP/DesignMemory/blob/5319aafa03e54a7acf0e9d22f2254d0390b50179dba82c99d7d1b46bf6be4510/tools%2Fweb_state_graph.py"
+    }
+  ],
+  "note": "元コードは固定HEADで保持。検証専用PRをmainへMergeしない。"
+}
