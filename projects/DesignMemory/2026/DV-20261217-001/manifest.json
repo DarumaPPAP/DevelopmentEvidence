@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "DV-20261217-001",
+  "project": "DesignMemory",
+  "title": "Phase 4 学マスHomeの実運用検証・PC/MobileとOBS WGC",
+  "source_date": "2026-12-17",
+  "ingest_date": "2026-12-17",
+  "ingest_mode": "prospective",
+  "skill_used_for_original": true,
+  "tags": [
+    "DesignMemory",
+    "web-workflow",
+    "state-explorer",
+    "OBS WGC",
+    "material-gate",
+    "Distill"
+  ],
+  "decision": "CONDITIONAL",
+  "reason": "本人承認r2の非公開範囲でA〜D合格。再訪差と固定導線の重なりがあり、手動経路を含む。",
+  "limits": [
+    "外部可変。サイト全体・Mobile実機や録画、別ページ、全Variant、音声、入力遅延、配布権を対象外とする。",
+    "生Graph・ログ・動画・画像・圧縮物はローカルのみ。長期保存は条件・比較数値・指紋を再読可能。視覚再審査には原本が必要。",
+    "PC Fullは合成で固定UIが反復。Mobileはnative。細部はDetailを優先。"
+  ],
+  "source_head": "80bf29605b1e512d8509bfa2de9699e010371f5e5815449e5ad93bbeb6fb1dcc",
+  "source_repository": "https://github.com/DarumaPPAP/DesignMemory",
+  "source_prs": [
+    70
+  ],
+  "baseline_head": "657c103ac1575078b38064e727d2a955cf07dcbf353f6ae08b5f41ae98e2c569",
+  "code_verification_head": "5965c645132091476de476c3da22698cb50a0a99023d2a2b18518164bfd172c5",
+  "original_result": {
+    "A": "PASS 学マスで静的PC/Mobile兼用",
+    "B": "PASS 通常HomeのPCスクロール限定",
+    "C": "PASS 別コピーの録画欠落と同じ原本の復旧",
+    "D": "PASS 非公開分析限定"
+  },
+  "comparison_data": {
+    "filename": "DV-20261217-001-workflow.json",
+    "bytes": 51324,
+    "sha256": "0eb171e2bf83079ac676313ff8d70a0e680e7162dfb444028c0bf181dd87bb1c",
+    "status": "verified",
+    "drive_id": "194667Hd5s4UvMzMQu4mYMvc-mGFQ_ZPv",
+    "url": "https://drive.google.com/file/d/194667Hd5s4UvMzMQu4mYMvc-mGFQ_ZPv/view"
+  },
+  "retention": {
+    "primary_material_bytes": 25512528,
+    "preserved": "集約JSONのみ。画像・動画・ログ等は非公開の作業域限定。"
+  },
+  "drive_folder": "https://drive.google.com/drive/folders/18kj3GpQiL8xupbETeJBmz_zGx92FpOEa"
+}
