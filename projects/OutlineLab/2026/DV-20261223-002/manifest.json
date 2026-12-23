@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "project": "OutlineLab",
+  "source_date": "2026-12-23",
+  "tags": [
+    "GPU",
+    "Unity",
+    "URP",
+    "Outline",
+    "HLSL",
+    "Texture Gather",
+    "Wavefront",
+    "Warp",
+    "cache",
+    "RX 5700 XT",
+    "DX11"
+  ],
+  "decision": "CONDITIONAL",
+  "environment": {
+    "unity": "6000.0.59f2",
+    "build": "Player",
+    "os": "Windows 11 64bit",
+    "gpu": "AMD Radeon RX 5700 XT",
+    "api": "Direct3D 11.0 FL11.1",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "max_width_px": 2,
+    "vsync": 0,
+    "timing_enabled": true,
+    "urp": "17.0.3 requested, resolved version unknown"
+  },
+  "id": "DV-20261223-002",
+  "title": "GatherLab の取得一致・2×2探索と棄却・参照局所性の比較",
+  "ingest_mode": "retrospective",
+  "limits": [
+    "固定視点・単一GPU・各2巡のフレーム全体。ドライバーとビルド同一性は未確認。",
+    "対象パス時間・ISA・キャッシュカウンター未取得。性能の事前合格基準なし。"
+  ],
+  "protocol": {
+    "warmup_frames": 90,
+    "captures_per_trial": 180,
+    "rounds": [
+      "forward",
+      "reverse"
+    ],
+    "metric": "GPU frame ms"
+  },
+  "result": {
+    "path": "summary.csv",
+    "bytes": 14986,
+    "sha256": "a9809f10c4f593e009ec1af7e1dcd2a77d9d9789d4941a92c913e6fae062c798",
+    "p1_pass": 71,
+    "p2_valid": 23621,
+    "p3_pass": 32,
+    "p3_valid": 23040
+  },
+  "sources": {
+    "validation.csv": {
+      "bytes": 2016,
+      "sha256": "b25d3d688d77dbc987045e8c17c723b5752287ee6857d6b3f0b0d4cf57a39d05"
+    },
+    "P3/validation.csv": {
+      "bytes": 1327,
+      "sha256": "fe024adf7b35803106eab9aeb36c6d0a931cf68f09b29316883b03f7347de6ba"
+    },
+    "status.txt": {
+      "bytes": 268,
+      "sha256": "eacdd00163ce3b79dbf78338a5bbd87b121cd3301924b89cd6e19715d5956d7e"
+    },
+    "P2/frames.csv": {
+      "bytes": 1092281,
+      "sha256": "9cb1feeeaaefa31bdb4524ad347f6e865f751827801324e5ddb3f27be2f511b8"
+    },
+    "P2/summary.csv": {
+      "bytes": 5784,
+      "sha256": "a8fa288ce4f47903dd55f2a28f6af63a24df9b6fc8c14e3f532a402be8791dbd"
+    },
+    "P2/machine.txt": {
+      "bytes": 197,
+      "sha256": "f09de7d91e5e391140011cfe4154528002cb80a8306ea1e991b7d7bb06955675"
+    },
+    "P3/frames.csv": {
+      "bytes": 1584073,
+      "sha256": "de586223b021cd056ed6fd2680bba74349d35e0d64236e12571798ef793a990f"
+    },
+    "P3/summary.csv": {
+      "bytes": 8518,
+      "sha256": "a50b82d7e18a3c95e506ed561fdaa4fdf6c856cc01bf24e0b2b6e5493de9eacc"
+    },
+    "P3/machine.txt": {
+      "bytes": 197,
+      "sha256": "f09de7d91e5e391140011cfe4154528002cb80a8306ea1e991b7d7bb06955675"
+    },
+    "GatherLab.zip": {
+      "bytes": 63886,
+      "sha256": "28fff6b07b1b4952811b6f2cd6f24e1b1ac5a1b03e82f0951a6d7a617941f8cf"
+    }
+  },
+  "source_access": "実験者提供の非公開資料。登録時に読取確認。公開取得先と保持期限は未設定。",
+  "retention": {
+    "input_bytes": 2758547,
+    "unit": "入力は列挙した検証・計測ファイルと配布物。公開する実測表は試行ごとの集計のみ。フレーム時系列と画像の再解析には非公開原本が必要。"
+  }
+}
