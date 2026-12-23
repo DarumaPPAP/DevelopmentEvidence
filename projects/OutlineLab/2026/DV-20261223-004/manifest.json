@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "DV-20261223-004",
+  "project": "OutlineLab",
+  "source_date": "2026-12-23",
+  "title": "GatherLab P01〜04のRGPキャッシュ要求数・ミス数と静的ISA比較",
+  "tags": [
+    "GPU",
+    "RGP",
+    "RX 5700 XT",
+    "DX12",
+    "GatherLab",
+    "cache",
+    "Texture Gather"
+  ],
+  "ingest_mode": "retrospective",
+  "decision": "CONDITIONAL",
+  "limits": [
+    "各条件1回。プリセットはファイル名で対応付け。",
+    "QueueEventで区間を推定。個別Drawへの帰属、動的命令数と待ち時間は未確認。"
+  ],
+  "sources": {
+    "P01.rgp": {
+      "bytes": 9183827,
+      "sha256": "e11ee0013e84a13d422ba6deacfd6ab27207bc3d3c8154257477886017be7ac5"
+    },
+    "P02.rgp": {
+      "bytes": 9474827,
+      "sha256": "4df9a612bd4bda9df0af23b433c2b86ef4eb7418780b2eb833cc6cea2fd7fc09"
+    },
+    "P04.rgp": {
+      "bytes": 8345747,
+      "sha256": "f7e95257f1819bf6ec4ff2d398abde495c2b8a0787d7884e3eedc76d694d63e3"
+    },
+    "P03.rgp": {
+      "bytes": 9608515,
+      "sha256": "f01b08b0c54a0536ee5a8c01297b3e7f2c583bfd8c7959b6e8b491caea314da5"
+    }
+  },
+  "source_access": "提供された非公開原本4件を読取確認。公開URLと保持期限は未設定。",
+  "result": {
+    "path": "cache.csv",
+    "bytes": 632,
+    "sha256": "f18b8b66054c4ee257aa95b20203157c23698c8ea3085cc37209a8d303e111ca"
+  },
+  "retention": {
+    "input_bytes": 36612916,
+    "unit": "条件・階層別集計のみ。端末情報を含みうる原本を除外。再区間集計やISA再解析には原本が必要。"
+  }
+}
