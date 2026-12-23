@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "id": "DV-20261223-001",
+  "project": "OutlineLab",
+  "title": "URP 背景輪郭の GPU 時間比較と Gather・ブロック棄却の切り分け",
+  "source_date": "2026-12-23",
+  "ingest_mode": "retrospective",
+  "tags": [
+    "GPU",
+    "Unity",
+    "URP",
+    "Outline",
+    "HLSL",
+    "Texture Gather",
+    "Wavefront",
+    "Warp",
+    "cache",
+    "RX 5700 XT",
+    "DX11"
+  ],
+  "decision": "CONDITIONAL",
+  "limits": [
+    "単一GPU・固定視点・各条件2巡。事前の合否閾値なし。",
+    "フレーム全体の時間。Pass単体、実機の画質差、キャッシュミスや分岐効率は未計測。",
+    "配布プロジェクトと実行バイナリの同一性は未確認。再利用は履歴参照のみ。"
+  ],
+  "environment": {
+    "unity": "6000.0.59f2",
+    "build": "Player",
+    "os": "Windows 11 64bit",
+    "gpu": "AMD Radeon RX 5700 XT",
+    "api": "Direct3D 11.0 FL11.1",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "max_width_px": 2,
+    "vsync": 0,
+    "timing_enabled": true,
+    "urp": "17.0.3 requested, resolved version unknown"
+  },
+  "protocol": {
+    "warmup_frames": 90,
+    "captures_per_trial": 180,
+    "order": [
+      "OFF A B C D",
+      "D C B A OFF"
+    ],
+    "trial_key": [
+      "scene",
+      "normal_requested",
+      "variant",
+      "round"
+    ],
+    "units": "ms",
+    "metric": "GPU frame time",
+    "aggregation": "mean of two trial medians",
+    "p95": "nearest rank within trial"
+  },
+  "result": {
+    "path": "summary.csv",
+    "sha256": "2f1eb5229239b01af68e28e1a67a3c2b254f8e526e8a32fcb8c46e747f6fe514",
+    "trials": 60,
+    "valid_gpu": 10606,
+    "invalid_gpu": 194,
+    "missing": 0,
+    "duplicate": 0
+  },
+  "sources": {
+    "frames.csv": {
+      "bytes": 487041,
+      "sha256": "3a7b5be0b59bb83b8d539cd23522640563c1bb294cf4c8619c93098bb076d60f"
+    },
+    "summary(1).csv": {
+      "bytes": 2701,
+      "sha256": "2f1eb5229239b01af68e28e1a67a3c2b254f8e526e8a32fcb8c46e747f6fe514"
+    },
+    "machine.txt": {
+      "bytes": 185,
+      "sha256": "5f799080a4aecc31279d588f810bc7e75dbf7192b6f5a7b386ceb84d868adfb8"
+    },
+    "OutlineLab.zip": {
+      "bytes": 32090,
+      "sha256": "c633250ae99d1bc49fb2f0b88daa1eb8fcf2f6beab703732f43cffb4ec1c4646"
+    }
+  },
+  "source_access": "実験者の元資料。登録時に全4点を読取確認。公開取得先・保持期限なし。summary.csv は元集計をLFに統一。",
+  "distributed_source_sha256": {
+    "OutlineLab/Assets/BackgroundOutlineFeature.cs": "adeba1eac2cbc93154f628849168fe8fc6e28a3e2347ee554b8d702fff19ba7e",
+    "OutlineLab/Assets/Editor/LabSetup.cs": "8bbc40233fecfa4933d2cae08189d8596e099bce2dd29bb140e6f5cd741be8cf",
+    "OutlineLab/Assets/Editor/WindowsBuild.cs": "7a57ad3979c4380ea526b54d1ca2d23cc5c5ffa9b02bee34731fd43ba32d1892",
+    "OutlineLab/Assets/Shaders/OutlineA.shader": "ade8ba33fdd4414b2c66e3a699af37e7fbe59d38eb8918c6716fc8f6fd5858e3",
+    "OutlineLab/Assets/Shaders/OutlineB.shader": "daa3f0cfe9d35e3af955370372ff9a2c35f68a2f16f57741e7f1ed492d4af102",
+    "OutlineLab/Assets/Shaders/OutlineC.shader": "1b300eeee43b47523fc92c92dd2a193c3f8c0becb1dc3b37f409340bf005e9ef",
+    "OutlineLab/Assets/Shaders/OutlineD.shader": "e6e6dc91e93b31e9d338c087dc84da610570ced8751be825d02509b68bb0ef85",
+    "OutlineLab/Assets/TrialController.cs": "cff66b451fb39bb00bd87622aaa8dd8611c22f1245bc55b5eece95b9f178c7c6",
+    "OutlineLab/Assets/TrialReport.cs": "da1ad2d5fc7de390e8edb78391a79cc35aadbca01b54e2e688064296541ec002"
+  }
+}
