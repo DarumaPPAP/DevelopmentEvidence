@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "project": "OutlineLab",
+  "source_date": "2026-12-23",
+  "tags": [
+    "GPU",
+    "Unity",
+    "URP",
+    "Outline",
+    "HLSL",
+    "Texture Gather",
+    "Wavefront",
+    "Warp",
+    "cache",
+    "RX 5700 XT",
+    "DX12"
+  ],
+  "decision": "CONDITIONAL",
+  "environment": {
+    "unity": "6000.0.59f2",
+    "build": "Player",
+    "os": "Windows 11 64bit",
+    "gpu": "AMD Radeon RX 5700 XT",
+    "api": "Direct3D 12 FL12.1",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "max_width_px": 2,
+    "vsync": 0,
+    "timing_enabled": true,
+    "urp": "17.0.3 requested, resolved version unknown"
+  },
+  "ingest_mode": "retrospective",
+  "id": "DV-20261223-003",
+  "title": "GatherLab DX12 通常計測での参照局所性・棄却・展開効果の追試",
+  "limits": [
+    "単一GPUのフレーム全体。ドライバーとビルド同一性は未確認。",
+    "前回と試行構成・巡数が異なる。API自体の優劣は判定しない。性能の事前合格基準なし。",
+    "RGP・ハードウェアカウンター未取得。"
+  ],
+  "protocol": {
+    "warmup_frames": 90,
+    "captures_per_trial": 180,
+    "rounds": [
+      "forward",
+      "reverse",
+      "forward",
+      "reverse"
+    ]
+  },
+  "result": {
+    "path": "summary.csv",
+    "bytes": 2544,
+    "sha256": "a067e2abade550d2c602602082b35a1b76909e24697403d33a346a75992a474d",
+    "image_pass": 71,
+    "cache_pass": 2,
+    "valid": 8561,
+    "invalid": 79
+  },
+  "sources": {
+    "Baseline/frames.csv": {
+      "bytes": 464561,
+      "sha256": "d9ffa6e8a615016c0f965ad74f1130e2d63c0a4a41e12b64cf4a09ee7b0df53e"
+    },
+    "Baseline/summary.csv": {
+      "bytes": 2544,
+      "sha256": "a067e2abade550d2c602602082b35a1b76909e24697403d33a346a75992a474d"
+    },
+    "Baseline/machine.txt": {
+      "bytes": 195,
+      "sha256": "43b8bd612d3c4406b944e6f6ab11c2ad2abbce02af50cb898a8927807f8a35e5"
+    },
+    "validation.csv": {
+      "bytes": 2016,
+      "sha256": "b25d3d688d77dbc987045e8c17c723b5752287ee6857d6b3f0b0d4cf57a39d05"
+    },
+    "Cache/validation.csv": {
+      "bytes": 170,
+      "sha256": "5cb0d2e2e92ac7682df8979920eabf4a09df964ea498eb442c71a70f0346d83e"
+    },
+    "retries.txt": {
+      "bytes": 66,
+      "sha256": "e5f0106baa60a2084d1388396a691f95f6093e2f0f8f67714b4966a558c5d7ba"
+    },
+    "status.txt": {
+      "bytes": 203,
+      "sha256": "d792294530c7fd38856dda57bc071386adfda8344bcdcf8e88004e2e423207fa"
+    },
+    "GatherLabP4Retry.zip": {
+      "bytes": 65909,
+      "sha256": "3ebaa22fe19f200232432ffd2cbbd6aec756b0d8c1697b45ebee8ebb6fbd8122"
+    }
+  },
+  "source_access": "実験者の非公開資料。登録時に全点を読取確認。公開取得先・保持期限は未設定。",
+  "retention": {
+    "input_bytes": 535664,
+    "unit": "列挙した入力と配布物。公開するのは試行単位の集計と検証条件のみ。フレーム時系列・画像は非公開原本でのみ再解析可能。"
+  }
+}

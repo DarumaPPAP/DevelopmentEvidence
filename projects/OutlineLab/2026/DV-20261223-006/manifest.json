@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "DV-20261223-006",
+  "project": "OutlineLab",
+  "source_date": "2026-12-23",
+  "title": "GatherLab 法線ありのループ展開と背景別の性能逆転",
+  "tags": [
+    "GPU",
+    "RGP",
+    "RX 5700 XT",
+    "DX12",
+    "GatherLab",
+    "cache",
+    "Texture Gather"
+  ],
+  "ingest_mode": "retrospective",
+  "decision": "CONDITIONAL",
+  "limits": [
+    "各条件1回。プリセットはファイル名で対応付け。",
+    "QueueEventで区間を推定。個別Drawへの帰属、動的命令数と待ち時間は未確認。"
+  ],
+  "sources": {
+    "P09.rgp": {
+      "bytes": 9080932,
+      "sha256": "e3724b4595eb4b1e12bab546f4469dd7279e7e82ff8b2980e9eafc05ce24c189"
+    },
+    "P10.rgp": {
+      "bytes": 9058304,
+      "sha256": "b31d858041ee854cc552a4d7672c274e7d069f6ae55b49ac3ce00438f74fa11f"
+    },
+    "P11.rgp": {
+      "bytes": 9095368,
+      "sha256": "529a6f6ad63762e42f1a24b612543721751ae9efe6092fc5cda6e0894889a56b"
+    },
+    "P12.rgp": {
+      "bytes": 8972072,
+      "sha256": "7d107e19568280753486f8c6dbf6e330e6e279ba57d9c9005b0e7b152f05bf45"
+    }
+  },
+  "source_access": "提供された非公開原本4件を読取確認。公開URLと保持期限は未設定。",
+  "result": {
+    "path": "cache.csv",
+    "bytes": 1038,
+    "sha256": "0a597a077affe93b93f0b4389d5a02e214d4a0027b1a694698beba0d2cb85661"
+  },
+  "retention": {
+    "input_bytes": 36206676,
+    "unit": "条件・階層別集計のみ。端末情報を含みうる原本を除外。再区間集計やISA再解析には原本が必要。"
+  }
+}

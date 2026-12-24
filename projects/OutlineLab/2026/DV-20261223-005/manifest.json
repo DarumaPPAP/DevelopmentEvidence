@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "DV-20261223-005",
+  "project": "OutlineLab",
+  "source_date": "2026-12-23",
+  "title": "GatherLab 背景輪郭 B〜E のキャッシュ要求・ブロック棄却・静的ISA比較",
+  "tags": [
+    "GPU",
+    "RGP",
+    "RX 5700 XT",
+    "DX12",
+    "GatherLab",
+    "cache",
+    "Texture Gather"
+  ],
+  "ingest_mode": "retrospective",
+  "decision": "CONDITIONAL",
+  "limits": [
+    "各条件1回。プリセットはファイル名で対応付け。",
+    "QueueEventで区間を推定。個別Drawへの帰属、動的命令数と待ち時間は未確認。"
+  ],
+  "sources": {
+    "P05.rgp": {
+      "bytes": 6968736,
+      "sha256": "e96b2d9aa71004a3d613e782006f315dc46953b2231f7b26d3e6ab4fe4b1ba88"
+    },
+    "P07.rgp": {
+      "bytes": 7725136,
+      "sha256": "c3295faf8dc9660ad3adcbfe2f6559b2afe9d6f5bdd421e47fbca43f74d9719f"
+    },
+    "P06.rgp": {
+      "bytes": 6757432,
+      "sha256": "594cb03ff097293ff3a55775ac995c04e676073c813f742a551358a541dc999b"
+    },
+    "P08.rgp": {
+      "bytes": 9197912,
+      "sha256": "81ff4352be20a004336f8b340c814c3aa905da24613b643facaaf9261f053920"
+    }
+  },
+  "source_access": "提供された非公開原本4件を読取確認。公開URLと保持期限は未設定。",
+  "result": {
+    "path": "cache.csv",
+    "bytes": 608,
+    "sha256": "48e919766f2c1316f7c22332941602e9b1d7434904aeb87f4a877b968c8647b1"
+  },
+  "retention": {
+    "input_bytes": 30649216,
+    "unit": "条件・階層別集計のみ。端末情報を含みうる原本を除外。再区間集計やISA再解析には原本が必要。"
+  }
+}
